@@ -1,0 +1,77 @@
+{
+  "id": "fpt",
+  "name": "FPT",
+  "kind": "organization",
+  "asOf": "2026-11-30",
+  "sources": [
+    {
+      "title": "State capital at FPT Telecom transferred to Vietnam's Ministry of Public Security（The Investor）",
+      "url": "https://theinvestor.vn/state-capital-at-fpt-telecom-transferred-to-vietnams-ministry-of-public-security-d16344.html",
+      "note": "核 2025 年 7 月 16 日国家资本投资公司把 FPT 电信 50.17% 的国有股份移交公安部，FPT 集团持股 45.66%。"
+    },
+    {
+      "title": "Vietnam's MobiFone now under umbrella of public security ministry（Tuoi Tre News）",
+      "url": "https://news.tuoitre.vn/vietnams-mobifone-now-under-umbrella-of-public-security-ministry-10384901.htm",
+      "note": "核 2025 年 2 月 MobiFone 划归公安部管理。"
+    },
+    {
+      "title": "Vietnam: 5 Arrested for Ho Chi Minh Book（Human Rights Watch，2026-07-21）",
+      "url": "https://www.hrw.org/news/2026/07/21/vietnam-5-arrested-for-ho-chi-minh-book",
+      "note": "核 6 月 27 日被拘、共五人被捕、作者 65 岁。"
+    }
+  ],
+  "summary": "FPT 是越南最大的民营科技集团之一，做软件外包、电信和教育。EP244 里它的联合创始人阮成南因书获罪，旗下 FPT 电信的国有股份早一年划给了公安部。",
+  "description": "FPT 1988 年在河内创办，从电脑和软件起家，现在业务分科技、电信、教育三块，软件外包在日本和欧美市场有名。它旗下的 FPT 电信是越南主要的宽带运营商之一，原来的大股东是国家资本投资公司，2025 年 7 月这 50.17% 的国有股份移交给公安部，FPT 集团自己持股约 45.66%。",
+  "positionNotes": [
+    "越南民营科技企业的标杆，常被拿来代表越南的新经济。",
+    "电信业务的国有股份归了公安部之后，集团的一块主业跟执法部门绑在了一起。"
+  ],
+  "exposureNotes": [
+    "联合创始人阮成南 2026 年因书获罪，FPT 大学随即撇清跟这本书的关系。",
+    "电信、数据这类业务落进安全审查范围，经营要看公安部门的态度。"
+  ],
+  "programAssociations": [
+    {
+      "title": "民企标杆也没有安全感",
+      "episodes": [
+        "EP244"
+      ],
+      "note": "EP244 说公安的手伸进了核心经济领域，越南第二大电信运营商划归公安部，FPT 电信的股份也转给了公安。原话把股份转移讲成书案之后的切割，公开报道显示转移发生在 2025 年，在书案之前。连这样的顶级企业都没有安全感，外资和中小资本要先想清楚。"
+    }
+  ],
+  "signalNotes": [
+    "越南民营大企业的股权或业务转到执法部门名下，说明执法者经商在扩大。",
+    "企业高层出事后集团切割的速度，能看出它跟权力贴得有多紧。"
+  ],
+  "extensionNotes": [
+    {
+      "title": "阮成南",
+      "note": "联合创始人，2026 年因讲胡志明的书被拘押。"
+    },
+    {
+      "title": "MobiFone",
+      "note": "2025 年 2 月划归公安部的电信运营商，跟 FPT 电信是同一轮调整。"
+    },
+    {
+      "title": "越南",
+      "note": "FPT 的处境是越南营商环境变化的一个窗口。"
+    }
+  ],
+  "aliases": [
+    "FPT集团",
+    "FPT Corporation",
+    "FPT电信",
+    "FPT Telecom"
+  ],
+  "relatedKeywords": [
+    "阮成南",
+    "越南",
+    "苏林"
+  ],
+  "episodes": [
+    {
+      "id": "EP244",
+      "note": "联合创始人阮成南因书获罪，FPT 电信的国有股份 2025 年已划给公安部，民企标杆都没有安全感。"
+    }
+  ]
+}

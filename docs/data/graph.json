@@ -2,14 +2,14 @@
   "meta": {
     "title": "颖响力知识图谱",
     "subtitle": "节目、概念、模型、人物、主题之间的可视化连接网络",
-    "nodeCount": 812,
-    "linkCount": 3161,
+    "nodeCount": 814,
+    "linkCount": 3170,
     "typeCounts": {
       "model": 85,
-      "concept": 265,
+      "concept": 266,
       "live": 62,
       "theme": 92,
-      "episode": 243,
+      "episode": 244,
       "person": 65
     }
   },
@@ -939,6 +939,17 @@
       "degree": 18
     },
     {
+      "id": "theme:southeast-asia-fragmentation-and-bloc-competition",
+      "key": "southeast-asia-fragmentation-and-bloc-competition",
+      "label": "东南亚裂变与集团竞争",
+      "fullLabel": "东南亚裂变与集团竞争",
+      "type": "theme",
+      "route": "themes/southeast-asia-fragmentation-and-bloc-competition",
+      "summary": "讨论东南亚如何从缓冲地带变成各方拉扯、重新站队和内部裂变并行发生的高风险区域。",
+      "status": null,
+      "degree": 18
+    },
+    {
       "id": "model:value-capture",
       "key": "value-capture",
       "label": "价值捕获",
@@ -946,6 +957,17 @@
       "type": "model",
       "route": "models/value-capture",
       "summary": "一条商业链条上，创造了价值和留下了价值是两回事，要看钱最后落在谁手里。",
+      "status": null,
+      "degree": 18
+    },
+    {
+      "id": "theme:state-business-entanglement",
+      "key": "state-business-entanglement",
+      "label": "政企嵌入与企业存续",
+      "fullLabel": "政企嵌入与企业存续",
+      "type": "theme",
+      "route": "themes/state-business-entanglement",
+      "summary": "讨论企业如何依赖地方政府、国资平台或关系结构续命，以及这种绑定如何反过来改写企业目标。",
       "status": null,
       "degree": 18
     },
@@ -972,17 +994,6 @@
       "degree": 17
     },
     {
-      "id": "theme:southeast-asia-fragmentation-and-bloc-competition",
-      "key": "southeast-asia-fragmentation-and-bloc-competition",
-      "label": "东南亚裂变与集团竞争",
-      "fullLabel": "东南亚裂变与集团竞争",
-      "type": "theme",
-      "route": "themes/southeast-asia-fragmentation-and-bloc-competition",
-      "summary": "讨论东南亚如何从缓冲地带变成各方拉扯、重新站队和内部裂变并行发生的高风险区域。",
-      "status": null,
-      "degree": 17
-    },
-    {
       "id": "model:identity-stratification",
       "key": "identity-stratification",
       "label": "身份型分层",
@@ -990,17 +1001,6 @@
       "type": "model",
       "route": "models/identity-stratification",
       "summary": "身份型分层说明阶层排序从收入和资产，转向编制、合规位置、圈层资源和稳定预期。",
-      "status": null,
-      "degree": 17
-    },
-    {
-      "id": "theme:state-business-entanglement",
-      "key": "state-business-entanglement",
-      "label": "政企嵌入与企业存续",
-      "fullLabel": "政企嵌入与企业存续",
-      "type": "theme",
-      "route": "themes/state-business-entanglement",
-      "summary": "讨论企业如何依赖地方政府、国资平台或关系结构续命，以及这种绑定如何反过来改写企业目标。",
       "status": null,
       "degree": 17
     },
@@ -1753,6 +1753,17 @@
       "degree": 12
     },
     {
+      "id": "model:political-embedded-enterprise",
+      "key": "political-embedded-enterprise",
+      "label": "政企嵌入企业模型",
+      "fullLabel": "政企嵌入企业模型",
+      "type": "model",
+      "route": "models/political-embedded-enterprise",
+      "summary": "企业一旦把自身命运深嵌进地方政府或国资体系，短期会更能续命，长期却更容易沦为政策工具。",
+      "status": null,
+      "degree": 12
+    },
+    {
       "id": "episode:EP040",
       "key": "EP040",
       "label": "EP040",
@@ -2017,6 +2028,17 @@
       "degree": 11
     },
     {
+      "id": "model:stability-over-growth-trap",
+      "key": "stability-over-growth-trap",
+      "label": "稳定替代增长陷阱",
+      "fullLabel": "稳定替代增长陷阱",
+      "type": "model",
+      "route": "models/stability-over-growth-trap",
+      "summary": "当系统把稳定当作增长的替代品，短期秩序会被保住，长期造血、流动和创新却会被压低。",
+      "status": null,
+      "degree": 11
+    },
+    {
       "id": "theme:ev-safety-and-consumer-testing",
       "key": "ev-safety-and-consumer-testing",
       "label": "新能源安全边界与消费者测试",
@@ -2024,17 +2046,6 @@
       "type": "theme",
       "route": "themes/ev-safety-and-consumer-testing",
       "summary": "讨论新能源车与相关电池系统如何把安全验证不足的代价，转移到真实用户和真实事故里。",
-      "status": null,
-      "degree": 11
-    },
-    {
-      "id": "model:political-embedded-enterprise",
-      "key": "political-embedded-enterprise",
-      "label": "政企嵌入企业模型",
-      "fullLabel": "政企嵌入企业模型",
-      "type": "model",
-      "route": "models/political-embedded-enterprise",
-      "summary": "企业一旦把自身命运深嵌进地方政府或国资体系，短期会更能续命，长期却更容易沦为政策工具。",
       "status": null,
       "degree": 11
     },
@@ -2200,17 +2211,6 @@
       "type": "model",
       "route": "models/time-arbitrage-model",
       "summary": "两方比的不只是眼下谁强，还有谁拖得起。能把时间拉长的一方，往往不用抢先出手。",
-      "status": null,
-      "degree": 10
-    },
-    {
-      "id": "model:stability-over-growth-trap",
-      "key": "stability-over-growth-trap",
-      "label": "稳定替代增长陷阱",
-      "fullLabel": "稳定替代增长陷阱",
-      "type": "model",
-      "route": "models/stability-over-growth-trap",
-      "summary": "当系统把稳定当作增长的替代品，短期秩序会被保住，长期造血、流动和创新却会被压低。",
       "status": null,
       "degree": 10
     },
@@ -2886,6 +2886,17 @@
       "degree": 9
     },
     {
+      "id": "episode:EP244",
+      "key": "EP244",
+      "label": "EP244",
+      "fullLabel": "EP244 · 东南亚火药桶之越南篇：苏林公安系掌权，给越南埋下哪些长期不确定性？",
+      "type": "episode",
+      "route": "episodes/EP244",
+      "summary": "越南经济在涨，跟西方处得也好，很多人觉得它前景不错。FPT 联合创始人阮成南写了一本讲胡志明早年的书，就被按反国家宣传立案拘押，出版社的人和帮着推广的博主一共五人被抓。书里没有新史料，错在把官方神圣化的领袖讲得太世俗。这件事碰上的是苏林集权后收紧的意识形态红线。苏林一辈子干公安，他把公安系的人铺进组织、纪检和电信、数据这些经济要害，用公安系去对冲军队。权力集中让高铁、港口推得更快，可执法的人下场做生意，规则就模糊了，越南换来秩序，代价可能是活力。",
+      "status": "curated",
+      "degree": 9
+    },
+    {
       "id": "concept:refuge-premium",
       "key": "refuge-premium",
       "label": "避险溢价",
@@ -2941,6 +2952,17 @@
       "degree": 8
     },
     {
+      "id": "concept:toolified-history",
+      "key": "toolified-history",
+      "label": "工具化历史",
+      "fullLabel": "工具化历史",
+      "type": "concept",
+      "route": "concepts/toolified-history",
+      "summary": "历史被拿来给当下划敌我、聚人心、证明自己的立场时，就从理解过去变成了动员工具。",
+      "status": null,
+      "degree": 8
+    },
+    {
       "id": "model:regulatory-cost-arbitrage",
       "key": "regulatory-cost-arbitrage",
       "label": "合规成本套利模型",
@@ -2992,6 +3014,17 @@
       "type": "model",
       "route": "models/ex-post-accountability-governance",
       "summary": "治理可以事前管住每个人，也可以先给自由、事后让违规者付出扛不起的代价。后一条往往更省钱，也更管用。",
+      "status": null,
+      "degree": 8
+    },
+    {
+      "id": "theme:authoritarian-succession-and-state-fragility",
+      "key": "authoritarian-succession-and-state-fragility",
+      "label": "威权继承与国家裂缝",
+      "fullLabel": "威权继承与国家裂缝",
+      "type": "theme",
+      "route": "themes/authoritarian-succession-and-state-fragility",
+      "summary": "强人或神权体制在换人的时候，平时压住的合法性、宗教权威和族群矛盾会一起翻出来。",
       "status": null,
       "degree": 8
     },
@@ -3579,17 +3612,6 @@
       "degree": 7
     },
     {
-      "id": "concept:toolified-history",
-      "key": "toolified-history",
-      "label": "工具化历史",
-      "fullLabel": "工具化历史",
-      "type": "concept",
-      "route": "concepts/toolified-history",
-      "summary": "历史被拿来给当下划敌我、聚人心、证明自己的立场时，就从理解过去变成了动员工具。",
-      "status": null,
-      "degree": 7
-    },
-    {
       "id": "concept:compliance-cost-gap",
       "key": "compliance-cost-gap",
       "label": "合规成本落差",
@@ -3685,17 +3707,6 @@
       "type": "concept",
       "route": "concepts/identity-over-wealth",
       "summary": "身份压倒财富指稳定身份、编制和圈层位置开始比账面收入更能决定社会评价和生活安全感。",
-      "status": null,
-      "degree": 7
-    },
-    {
-      "id": "theme:authoritarian-succession-and-state-fragility",
-      "key": "authoritarian-succession-and-state-fragility",
-      "label": "威权继承与国家裂缝",
-      "fullLabel": "威权继承与国家裂缝",
-      "type": "theme",
-      "route": "themes/authoritarian-succession-and-state-fragility",
-      "summary": "强人或神权体制在换人的时候，平时压住的合法性、宗教权威和族群矛盾会一起翻出来。",
       "status": null,
       "degree": 7
     },
@@ -6846,6 +6857,17 @@
       "degree": 2
     },
     {
+      "id": "person:ho-chi-minh",
+      "key": "ho-chi-minh",
+      "label": "胡志明",
+      "fullLabel": "胡志明",
+      "type": "person",
+      "route": "people/ho-chi-minh",
+      "summary": "胡志明是越南共产党创建者、越南民主共和国首任国家主席。EP117 拿他那时的分工当参照，说明苏林一肩挑是越南几十年来少见的一人时代。",
+      "status": null,
+      "degree": 2
+    },
+    {
       "id": "concept:gray-layoff",
       "key": "gray-layoff",
       "label": "灰色裁员",
@@ -7205,6 +7227,17 @@
       "type": "concept",
       "route": "concepts/sample-production-gap",
       "summary": "送检、展示和量产版本一旦分裂，合格证据就不再能代表消费者真正拿到的产品。",
+      "status": null,
+      "degree": 2
+    },
+    {
+      "id": "person:to-lam",
+      "key": "to-lam",
+      "label": "苏林",
+      "fullLabel": "苏林",
+      "type": "person",
+      "route": "people/to-lam",
+      "summary": "苏林是越共中央总书记兼越南国家主席，公安系统出身。EP117 借他把三个最高职位收进一人手里，讲越南从集体领导回到强人统治的风险。",
       "status": null,
       "degree": 2
     },
@@ -7880,17 +7913,6 @@
       "degree": 1
     },
     {
-      "id": "person:ho-chi-minh",
-      "key": "ho-chi-minh",
-      "label": "胡志明",
-      "fullLabel": "胡志明",
-      "type": "person",
-      "route": "people/ho-chi-minh",
-      "summary": "胡志明是越南共产党创建者、越南民主共和国首任国家主席。EP117 拿他那时的分工当参照，说明苏林一肩挑是越南几十年来少见的一人时代。",
-      "status": null,
-      "degree": 1
-    },
-    {
       "id": "concept:cosmetic-war-imagery",
       "key": "cosmetic-war-imagery",
       "label": "化妆品式战争形象",
@@ -8441,17 +8463,6 @@
       "degree": 1
     },
     {
-      "id": "person:to-lam",
-      "key": "to-lam",
-      "label": "苏林",
-      "fullLabel": "苏林",
-      "type": "person",
-      "route": "people/to-lam",
-      "summary": "苏林是越共中央总书记兼越南国家主席，公安系统出身。EP117 借他把三个最高职位收进一人手里，讲越南从集体领导回到强人统治的风险。",
-      "status": null,
-      "degree": 1
-    },
-    {
       "id": "concept:leadership-pipeline",
       "key": "leadership-pipeline",
       "label": "梯队接班制",
@@ -8866,6 +8877,17 @@
       "type": "concept",
       "route": "concepts/policy-veneer",
       "summary": "把真实的国家战略、政策文件和城市建设认领成自己的成果，用别人的可信度给一件私事背书。",
+      "status": null,
+      "degree": 1
+    },
+    {
+      "id": "concept:enforcer-turned-merchant",
+      "key": "enforcer-turned-merchant",
+      "label": "执法者经商",
+      "fullLabel": "执法者经商",
+      "type": "concept",
+      "route": "concepts/enforcer-turned-merchant",
+      "summary": "负责执法和安全审查的机关自己下场做生意，同一拨人既定规矩、查别人，又在市场里跟别人争利，规则跟着变得可以谈。",
       "status": null,
       "degree": 1
     },
@@ -17766,6 +17788,51 @@
     {
       "source": "episode:EP243",
       "target": "theme:narrative-speculation-and-retail-traps",
+      "kind": "episode-theme"
+    },
+    {
+      "source": "episode:EP244",
+      "target": "concept:enforcer-turned-merchant",
+      "kind": "episode-concept"
+    },
+    {
+      "source": "episode:EP244",
+      "target": "concept:toolified-history",
+      "kind": "episode-concept"
+    },
+    {
+      "source": "episode:EP244",
+      "target": "model:stability-over-growth-trap",
+      "kind": "episode-model"
+    },
+    {
+      "source": "episode:EP244",
+      "target": "model:political-embedded-enterprise",
+      "kind": "episode-model"
+    },
+    {
+      "source": "episode:EP244",
+      "target": "person:to-lam",
+      "kind": "episode-person"
+    },
+    {
+      "source": "episode:EP244",
+      "target": "person:ho-chi-minh",
+      "kind": "episode-person"
+    },
+    {
+      "source": "episode:EP244",
+      "target": "theme:southeast-asia-fragmentation-and-bloc-competition",
+      "kind": "episode-theme"
+    },
+    {
+      "source": "episode:EP244",
+      "target": "theme:authoritarian-succession-and-state-fragility",
+      "kind": "episode-theme"
+    },
+    {
+      "source": "episode:EP244",
+      "target": "theme:state-business-entanglement",
       "kind": "episode-theme"
     },
     {

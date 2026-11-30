@@ -1,0 +1,74 @@
+{
+  "id": "nguyen-thanh-nam",
+  "name": "阮成南",
+  "kind": "person",
+  "asOf": "2026-11-30",
+  "sources": [
+    {
+      "title": "Vietnam: 5 Arrested for Ho Chi Minh Book（Human Rights Watch，2026-07-21）",
+      "url": "https://www.hrw.org/news/2026/07/21/vietnam-5-arrested-for-ho-chi-minh-book",
+      "note": "核 6 月 27 日被拘、共五人被捕、作者 65 岁。"
+    },
+    {
+      "title": "Vietnam arrests author of book on Communist Party founder on anti-state charges（The Star，2026-07-08）",
+      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/07/08/vietnam-arrests-author-of-book-on-communist-party-founder-on-anti-state-charges",
+      "note": "核 7 月 7 日河内警方通报立案拘押，书名 Chuyện với Thanh，5 月出版后被出版社收回，推广的 Spiderum 创始人陈越英同时被拘。"
+    }
+  ],
+  "summary": "阮成南是越南 FPT 集团的联合创始人和前首席执行官，有人叫他越南的马云。2026 年他因为写了一本讲胡志明早年的书被立案拘押，EP244 拿这桩案子看苏林时代的越南。",
+  "description": "阮成南（Nguyễn Thành Nam）是 FPT 的联合创始人之一，做过集团首席执行官，后来在 FPT 大学任职，是越南民营经济的标杆人物。2026 年 5 月他出版了一本用生活化语言讲胡志明早年革命经历的书，6 月 27 日被拘，7 月 7 日河内警方通报以歪曲革命历史、侮辱胡志明等理由立案。出版社三名负责人和推广的博主也被抓，一共五人，书被收回。",
+  "basicIntro": "FPT 联合创始人，曾任集团首席执行官，后任 FPT 大学理事会副主席，案发后辞去这一职务。2026 年 6 月因 Chuyện với Thanh 一书被拘押，适用越南刑法第 117 条，至今未判。",
+  "programRole": "EP244 用他开头。书里没有颠覆性的史料，毛病在把官方神圣化的领袖讲得太世俗，碰上苏林集权后收紧的意识形态红线。他是商界顶流，正好拿来杀鸡儆猴，连他都没有安全感，中小资本和外资更得掂量。",
+  "programAssociations": [
+    {
+      "title": "一本书引出的越南变局",
+      "episodes": [
+        "LIVE022",
+        "EP244"
+      ],
+      "note": "LIVE022 先提到他写书讲胡志明被立案拘捕，说越南的变化已经来了。EP244 整期从这桩案子讲起，把领袖比作班长、把出海革命讲成背包旅行，判断问题出在讲法而不是史实，背后是公安出身的苏林掌权后收口历史叙事。"
+    }
+  ],
+  "styleNotes": [
+    "喜欢用商业眼光和生活化的语言讲历史。",
+    "在越南科技圈和年轻人里影响很大。"
+  ],
+  "methodNotes": [
+    "把革命历史讲成年轻人读得进去的故事，这种写法在苏林时代被当成去崇高化。"
+  ],
+  "extensionNotes": [
+    {
+      "title": "FPT",
+      "note": "他参与创办的科技集团，案发后旗下大学公开撇清跟这本书的关系。"
+    },
+    {
+      "title": "胡志明",
+      "note": "书写的对象，越南执政合法性的根基，谁乱说谁撞枪口。"
+    },
+    {
+      "title": "苏林",
+      "note": "案子碰上的是苏林一肩挑之后收紧的意识形态红线。"
+    }
+  ],
+  "aliases": [
+    "Nguyễn Thành Nam",
+    "Nguyen Thanh Nam",
+    "阮城南"
+  ],
+  "relatedKeywords": [
+    "FPT",
+    "胡志明",
+    "苏林",
+    "越南"
+  ],
+  "episodes": [
+    {
+      "id": "LIVE022",
+      "note": "写书讲胡志明早年被立案拘捕，有人叫他越南的马云，越南的变化已经来了。"
+    },
+    {
+      "id": "EP244",
+      "note": "一本讲胡志明的书让他被按反国家宣传立案拘押，五人被抓，EP244 拿它当苏林时代收口历史叙事的信号。"
+    }
+  ]
+}
