@@ -2,14 +2,14 @@
   "meta": {
     "title": "颖响力知识图谱",
     "subtitle": "节目、概念、模型、人物、主题之间的可视化连接网络",
-    "nodeCount": 814,
-    "linkCount": 3170,
+    "nodeCount": 817,
+    "linkCount": 3175,
     "typeCounts": {
-      "model": 85,
-      "concept": 266,
+      "model": 86,
+      "concept": 267,
       "live": 62,
       "theme": 92,
-      "episode": 244,
+      "episode": 245,
       "person": 65
     }
   },
@@ -199,7 +199,7 @@
       "route": "themes/rule-of-law-boundaries-and-social-trust",
       "summary": "法律管到哪里、管不到哪里。规则被钻空子、被权力压过，或者根本没写进法条时，人和人之间的信任会怎么变。",
       "status": null,
-      "degree": 27
+      "degree": 28
     },
     {
       "id": "model:narrative-instrumentalization",
@@ -785,6 +785,17 @@
       "degree": 20
     },
     {
+      "id": "theme:southeast-asia-fragmentation-and-bloc-competition",
+      "key": "southeast-asia-fragmentation-and-bloc-competition",
+      "label": "东南亚裂变与集团竞争",
+      "fullLabel": "东南亚裂变与集团竞争",
+      "type": "theme",
+      "route": "themes/southeast-asia-fragmentation-and-bloc-competition",
+      "summary": "讨论东南亚如何从缓冲地带变成各方拉扯、重新站队和内部裂变并行发生的高风险区域。",
+      "status": null,
+      "degree": 19
+    },
+    {
       "id": "concept:pan-institutional-middle-class",
       "key": "pan-institutional-middle-class",
       "label": "泛体制中产",
@@ -935,17 +946,6 @@
       "type": "model",
       "route": "models/proxy-containment-ring",
       "summary": "大国靠盟友、代理人和通道控制分摊成本，把对手围在里面，用不着每个节点都亲自出手。",
-      "status": null,
-      "degree": 18
-    },
-    {
-      "id": "theme:southeast-asia-fragmentation-and-bloc-competition",
-      "key": "southeast-asia-fragmentation-and-bloc-competition",
-      "label": "东南亚裂变与集团竞争",
-      "fullLabel": "东南亚裂变与集团竞争",
-      "type": "theme",
-      "route": "themes/southeast-asia-fragmentation-and-bloc-competition",
-      "summary": "讨论东南亚如何从缓冲地带变成各方拉扯、重新站队和内部裂变并行发生的高风险区域。",
       "status": null,
       "degree": 18
     },
@@ -5196,6 +5196,17 @@
       "degree": 5
     },
     {
+      "id": "episode:EP245",
+      "key": "EP245",
+      "label": "EP245",
+      "fullLabel": "EP245 · 马来西亚皇家空军沦为贩毒通道？3吨冰毒走军用航线，灰黑产业聚集大马？",
+      "type": "episode",
+      "route": "episodes/EP245",
+      "summary": "马来西亚警方查出一条用空军运输机运冰毒的线。从 2024 年 8 月起，团伙在雪兰莪的梳邦空军基地装货，走军机经纳闽和斗湖两个基地送到东马，再由海上转去菲律宾、印尼，两年多走了 21 次，总量约 3 吨，黑市价 1.56 亿令吉。11 月中旬收网，落网 18 人，八个是现役空军，首批六人被控死罪，安华说这形同叛国。十年前吉隆坡开放、包容，做的是正经商业和旅游。这两年高端 KTV 越开越大，做电诈、灰色贸易的人聚在这里。开放带来人和钱，边界守不住，利润够高时，灰色产业会一步步渗进军方系统。",
+      "status": "curated",
+      "degree": 5
+    },
+    {
       "id": "theme:liquor-financialization-and-table-culture",
       "key": "liquor-financialization-and-table-culture",
       "label": "白酒金融化与餐桌秩序",
@@ -5999,6 +6010,17 @@
       "degree": 3
     },
     {
+      "id": "theme:urban-civilization-and-cultural-depth",
+      "key": "urban-civilization-and-cultural-depth",
+      "label": "城市文明与文化底蕴",
+      "fullLabel": "城市文明与文化底蕴",
+      "type": "theme",
+      "route": "themes/urban-civilization-and-cultural-depth",
+      "summary": "比城市不能只比路和楼，还要看产业能不能造血、文化有没有断、普通人住得安不安稳。",
+      "status": null,
+      "degree": 3
+    },
+    {
       "id": "concept:planning-lockin",
       "key": "planning-lockin",
       "label": "大计划锁定",
@@ -6666,17 +6688,6 @@
       "type": "concept",
       "route": "concepts/city-soul-gap",
       "summary": "城市外表现代化与真实文化气质、规则感和日常体验之间可能存在巨大落差。",
-      "status": null,
-      "degree": 2
-    },
-    {
-      "id": "theme:urban-civilization-and-cultural-depth",
-      "key": "urban-civilization-and-cultural-depth",
-      "label": "城市文明与文化底蕴",
-      "fullLabel": "城市文明与文化底蕴",
-      "type": "theme",
-      "route": "themes/urban-civilization-and-cultural-depth",
-      "summary": "比城市不能只比路和楼，还要看产业能不能造血、文化有没有断、普通人住得安不安稳。",
       "status": null,
       "degree": 2
     },
@@ -8133,6 +8144,17 @@
       "degree": 1
     },
     {
+      "id": "model:profit-seepage-ladder",
+      "key": "profit-seepage-ladder",
+      "label": "利润渗透梯度",
+      "fullLabel": "利润渗透梯度",
+      "type": "model",
+      "route": "models/profit-seepage-ladder",
+      "summary": "开放的枢纽守不住边界时，灰色的钱会从民间场所一步步往上渗，利润越高，能买通的环节越靠近国家机构。",
+      "status": null,
+      "degree": 1
+    },
+    {
       "id": "person:liu-daoyu",
       "key": "liu-daoyu",
       "label": "刘道玉",
@@ -8184,6 +8206,17 @@
       "type": "person",
       "route": "people/mahsa-amini",
       "summary": "玛莎·阿米尼是 2022 年因头巾被伊朗道德警察拘留后死亡的库尔德裔女子。EP087 讲完哈梅内伊之死，说真正值得纪念的是她。",
+      "status": null,
+      "degree": 1
+    },
+    {
+      "id": "concept:exempt-channel",
+      "key": "exempt-channel",
+      "label": "免检通道",
+      "fullLabel": "免检通道",
+      "type": "concept",
+      "route": "concepts/exempt-channel",
+      "summary": "某些机构因为国防、外交或效率被免去常规检查，这道口子一旦被内部的人拿去做生意，就成了最难被发现的走私路线。",
       "status": null,
       "degree": 1
     },
@@ -17833,6 +17866,31 @@
     {
       "source": "episode:EP244",
       "target": "theme:state-business-entanglement",
+      "kind": "episode-theme"
+    },
+    {
+      "source": "episode:EP245",
+      "target": "concept:exempt-channel",
+      "kind": "episode-concept"
+    },
+    {
+      "source": "episode:EP245",
+      "target": "model:profit-seepage-ladder",
+      "kind": "episode-model"
+    },
+    {
+      "source": "episode:EP245",
+      "target": "theme:southeast-asia-fragmentation-and-bloc-competition",
+      "kind": "episode-theme"
+    },
+    {
+      "source": "episode:EP245",
+      "target": "theme:rule-of-law-boundaries-and-social-trust",
+      "kind": "episode-theme"
+    },
+    {
+      "source": "episode:EP245",
+      "target": "theme:urban-civilization-and-cultural-depth",
       "kind": "episode-theme"
     },
     {
