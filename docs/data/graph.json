@@ -2,12 +2,12 @@
   "meta": {
     "title": "颖响力知识图谱",
     "subtitle": "节目、概念、模型、人物、主题之间的可视化连接网络",
-    "nodeCount": 817,
-    "linkCount": 3175,
+    "nodeCount": 818,
+    "linkCount": 3190,
     "typeCounts": {
       "model": 86,
       "concept": 267,
-      "live": 62,
+      "live": 63,
       "theme": 92,
       "episode": 245,
       "person": 65
@@ -224,6 +224,17 @@
       "degree": 27
     },
     {
+      "id": "episode:EP169",
+      "key": "EP169",
+      "label": "EP169",
+      "fullLabel": "EP169 · 合肥模式底层逻辑拆解：个人投资的4个实用方法 + 1个核心秘籍",
+      "type": "episode",
+      "route": "episodes/EP169",
+      "summary": "合肥被称为中国最牛风投城市。各地城投照抄，多数抄出一身债和产能过剩。可学的不是城市打法，是背后的投资逻辑。四个显性方法是逆周期抄底不追热点，赌产业链不赌单家公司。还有长期陪跑到成熟才退出，只投接得住的赛道。抄不走的是第五个隐性秘籍。政府能把权力直接变成补贴、报表和销售额。普通人没权力，唯一对应物是信息确定性。普通人要掌握的是别人没有的确定信息，像一级市场那样看清命脉。到那一步，欧印和加杠杆才不是赌博。",
+      "status": "curated",
+      "degree": 27
+    },
+    {
       "id": "live:LIVE021",
       "key": "LIVE021",
       "label": "LIVE021",
@@ -275,17 +286,6 @@
       "type": "episode",
       "route": "episodes/EP154",
       "summary": "香格里拉对话会上，美国防长赫格塞斯讲了一段话。多数解读抓住他要建立建设性战略稳定关系那句软话，认为是降调求稳。其实那只是开场的烟雾弹。关键词是后半段的围栏，他已把边界划在第一岛链，围栏成了修到东亚家门口的高墙。它接的是川普的新门罗主义，一边建墙，一边打击灰色贸易。美军收拳后撤，让盟友顶到前线守墙。芯片管制也开始按总部认人，墙修到了信息层。东南亚是最后一段还没划定的边界，香会就是逼骑墙国家选边的场子。",
-      "status": "curated",
-      "degree": 26
-    },
-    {
-      "id": "episode:EP169",
-      "key": "EP169",
-      "label": "EP169",
-      "fullLabel": "EP169 · 合肥模式底层逻辑拆解：个人投资的4个实用方法 + 1个核心秘籍",
-      "type": "episode",
-      "route": "episodes/EP169",
-      "summary": "合肥被称为中国最牛风投城市。各地城投照抄，多数抄出一身债和产能过剩。可学的不是城市打法，是背后的投资逻辑。四个显性方法是逆周期抄底不追热点，赌产业链不赌单家公司。还有长期陪跑到成熟才退出，只投接得住的赛道。抄不走的是第五个隐性秘籍。政府能把权力直接变成补贴、报表和销售额。普通人没权力，唯一对应物是信息确定性。普通人要掌握的是别人没有的确定信息，像一级市场那样看清命脉。到那一步，欧印和加杠杆才不是赌博。",
       "status": "curated",
       "degree": 26
     },
@@ -708,6 +708,17 @@
       "degree": 21
     },
     {
+      "id": "episode:EP138",
+      "key": "EP138",
+      "label": "EP138",
+      "fullLabel": "EP138 · 五粮液的大洗澡，散户真的看得懂吗？三大核心乱象把A股玩的明明白白！",
+      "type": "episode",
+      "route": "episodes/EP138",
+      "summary": "五粮液这次把财务业绩大幅下调，让不少人惊掉下巴。前任负责人 2022 年上台，没干几年就被调查，后任把旧账都算在前任头上，给自己留下一个很低的起点。监管也在国资体系里，等于左手管右手。白酒经销商是一个随时能开关的利润蓄水池，要利润就让经销商提前打款，不要就收白条。同样的做法，民企要被追究抽逃资金，国企做了却是肉烂在锅里。A 股的惩戒也跟着失灵，股价跌几个点就过去。普通散户拿几万几十万本金，去跟能改规则的大企业和机构斗，最后都是被收割的命。",
+      "status": "curated",
+      "degree": 21
+    },
+    {
       "id": "live:LIVE057",
       "key": "LIVE057",
       "label": "LIVE057",
@@ -738,17 +749,6 @@
       "route": "models/path-dependence",
       "summary": "早期的选择一旦成功，会沉淀成习惯、资产和期待，反过来限制后来的转向。",
       "status": null,
-      "degree": 20
-    },
-    {
-      "id": "episode:EP138",
-      "key": "EP138",
-      "label": "EP138",
-      "fullLabel": "EP138 · 五粮液的大洗澡，散户真的看得懂吗？三大核心乱象把A股玩的明明白白！",
-      "type": "episode",
-      "route": "episodes/EP138",
-      "summary": "五粮液这次把财务业绩大幅下调，让不少人惊掉下巴。前任负责人 2022 年上台，没干几年就被调查，后任把旧账都算在前任头上，给自己留下一个很低的起点。监管也在国资体系里，等于左手管右手。白酒经销商是一个随时能开关的利润蓄水池，要利润就让经销商提前打款，不要就收白条。同样的做法，民企要被追究抽逃资金，国企做了却是肉烂在锅里。A 股的惩戒也跟着失灵，股价跌几个点就过去。普通散户拿几万几十万本金，去跟能改规则的大企业和机构斗，最后都是被收割的命。",
-      "status": "curated",
       "degree": 20
     },
     {
@@ -1320,6 +1320,17 @@
       "type": "live",
       "route": "lives/LIVE062",
       "summary": "小区最低价降到二百九，他的挂牌价只跟着降到三百万。",
+      "status": "published",
+      "degree": 15
+    },
+    {
+      "id": "live:LIVE064",
+      "key": "LIVE064",
+      "label": "LIVE064",
+      "fullLabel": "LIVE064 · 65万卖课的梭哈哥出事了！拆解周文强的收割链条：成功学有用吗？知识付费路在何方？",
+      "type": "live",
+      "route": "lives/LIVE064",
+      "summary": "起步只要一块钱，学员替他做了几百个账号，还倒交学费。",
       "status": "published",
       "degree": 15
     },
@@ -1973,6 +1984,17 @@
       "degree": 12
     },
     {
+      "id": "episode:EP240",
+      "key": "EP240",
+      "label": "EP240",
+      "fullLabel": "EP240 · 14天吓走黄仁勋：多米诺骨牌已倒，下一场金融危机要来？",
+      "type": "episode",
+      "route": "episodes/EP240",
+      "summary": "10 月 29 日纽约时报披露黄仁勋的一段私情牵涉国家安全，14 天后他辞去英伟达首席执行官、总裁和董事的全部职务，几天里英伟达市值蒸发超过六千亿美元。说美国人容不下华人站不住，他出道那天就是华人。他自己也不干净，跟一家小公司做了四十多亿美元的生意，又被曝和下属有恋情。推他下台的是几拨各有算盘的人，鹰派政客、做空的华尔街、怕吃官司的董事会、要上市的 Anthropic，每家推一把。更大的风险在后面，算力是借债堆起来的，芯片和机房又是抵押物，估值一打折，可能顺着次贷那条路传到银行和普通人身上。",
+      "status": "curated",
+      "degree": 12
+    },
+    {
       "id": "live:LIVE053",
       "key": "LIVE053",
       "label": "LIVE053",
@@ -2127,6 +2149,17 @@
       "degree": 11
     },
     {
+      "id": "episode:EP209",
+      "key": "EP209",
+      "label": "EP209",
+      "fullLabel": "EP209 · 52名新加坡人广西被捕！拆解1040传销骗局，这个老骗局为何能骗到南洋？",
+      "type": "episode",
+      "route": "episodes/EP209",
+      "summary": "9 月 4 日传出消息，52 名新加坡公民在广西涉嫌参与传销被捕。新加坡媒体说，这可能是新加坡人在海外单次被扣最多的一次。使馆和总领馆三次探视了全部 52 人，同时讲明不干预中国的司法程序。这批人搞的是 1040 阳光工程，一个在广西活了二十多年的老套路。交 6.98 万元买入伙资格，拉三个人再往下复制。凑够 29 人当上老总，拿满 1040 万出局。它一件东西都不卖，靠的是把北部湾开发和南宁的新楼认领成自己的功劳。骗新加坡人的很可能也是新加坡人，亲戚连着亲戚，话又都听得懂。",
+      "status": "curated",
+      "degree": 11
+    },
+    {
       "id": "episode:EP224",
       "key": "EP224",
       "label": "EP224",
@@ -2145,17 +2178,6 @@
       "type": "episode",
       "route": "episodes/EP228",
       "summary": "2026 年 10 月 9 日，川普宣布要从俄罗斯进口柴油，美国财政部当天发了许可。美国自己产油，汽油柴油都是净出口，这笔买卖按贸易说不通，要按政治账来读。最表层是中期选举，秋收季的农业州盯着柴油价格，放一句话就能让期货里的多头收手。往里一层是逼欧盟别再一边制裁一边买俄罗斯能源。最深一层是借这个信号，让伊朗和中国这些俄油的伙伴心里打鼓，拆松能源阵营。几乎不花一分钱就撬动了三层利益，代价是把乌克兰当成了交易筹码。",
-      "status": "curated",
-      "degree": 11
-    },
-    {
-      "id": "episode:EP240",
-      "key": "EP240",
-      "label": "EP240",
-      "fullLabel": "EP240 · 14天吓走黄仁勋：多米诺骨牌已倒，下一场金融危机要来？",
-      "type": "episode",
-      "route": "episodes/EP240",
-      "summary": "10 月 29 日纽约时报披露黄仁勋的一段私情牵涉国家安全，14 天后他辞去英伟达首席执行官、总裁和董事的全部职务，几天里英伟达市值蒸发超过六千亿美元。说美国人容不下华人站不住，他出道那天就是华人。他自己也不干净，跟一家小公司做了四十多亿美元的生意，又被曝和下属有恋情。推他下台的是几拨各有算盘的人，鹰派政客、做空的华尔街、怕吃官司的董事会、要上市的 Anthropic，每家推一把。更大的风险在后面，算力是借债堆起来的，芯片和机房又是抵押物，估值一打折，可能顺着次贷那条路传到银行和普通人身上。",
       "status": "curated",
       "degree": 11
     },
@@ -2211,6 +2233,17 @@
       "type": "model",
       "route": "models/time-arbitrage-model",
       "summary": "两方比的不只是眼下谁强，还有谁拖得起。能把时间拉长的一方，往往不用抢先出手。",
+      "status": null,
+      "degree": 10
+    },
+    {
+      "id": "concept:information-edge",
+      "key": "information-edge",
+      "label": "信息优势",
+      "fullLabel": "信息优势",
+      "type": "concept",
+      "route": "concepts/information-edge",
+      "summary": "投资真正的优势来自别人没有的确定信息，公开可见的故事和情绪给不了这种优势。",
       "status": null,
       "degree": 10
     },
@@ -2380,17 +2413,6 @@
       "degree": 10
     },
     {
-      "id": "episode:EP209",
-      "key": "EP209",
-      "label": "EP209",
-      "fullLabel": "EP209 · 52名新加坡人广西被捕！拆解1040传销骗局，这个老骗局为何能骗到南洋？",
-      "type": "episode",
-      "route": "episodes/EP209",
-      "summary": "9 月 4 日传出消息，52 名新加坡公民在广西涉嫌参与传销被捕。新加坡媒体说，这可能是新加坡人在海外单次被扣最多的一次。使馆和总领馆三次探视了全部 52 人，同时讲明不干预中国的司法程序。这批人搞的是 1040 阳光工程，一个在广西活了二十多年的老套路。交 6.98 万元买入伙资格，拉三个人再往下复制。凑够 29 人当上老总，拿满 1040 万出局。它一件东西都不卖，靠的是把北部湾开发和南宁的新楼认领成自己的功劳。骗新加坡人的很可能也是新加坡人，亲戚连着亲戚，话又都听得懂。",
-      "status": "curated",
-      "degree": 10
-    },
-    {
       "id": "episode:EP229",
       "key": "EP229",
       "label": "EP229",
@@ -2512,6 +2534,17 @@
       "degree": 9
     },
     {
+      "id": "model:ex-post-accountability-governance",
+      "key": "ex-post-accountability-governance",
+      "label": "事后追责治理模型",
+      "fullLabel": "事后追责治理模型",
+      "type": "model",
+      "route": "models/ex-post-accountability-governance",
+      "summary": "治理可以事前管住每个人，也可以先给自由、事后让违规者付出扛不起的代价。后一条往往更省钱，也更管用。",
+      "status": null,
+      "degree": 9
+    },
+    {
       "id": "theme:data-cosmetics-and-false-prosperity",
       "key": "data-cosmetics-and-false-prosperity",
       "label": "数据粉饰与虚假繁荣",
@@ -2541,17 +2574,6 @@
       "type": "theme",
       "route": "themes/small-state-balancing",
       "summary": "新加坡这类小国怎样在大国竞争里守住安全、合法性和现实利益。",
-      "status": null,
-      "degree": 9
-    },
-    {
-      "id": "concept:information-edge",
-      "key": "information-edge",
-      "label": "信息优势",
-      "fullLabel": "信息优势",
-      "type": "concept",
-      "route": "concepts/information-edge",
-      "summary": "投资真正的优势来自别人没有的确定信息，公开可见的故事和情绪给不了这种优势。",
       "status": null,
       "degree": 9
     },
@@ -2673,6 +2695,17 @@
       "type": "episode",
       "route": "episodes/EP044",
       "summary": "看懂美国先要换位思考，站进对方的知识结构和逻辑里。苏联解体后美国面对一个世界性的新华约，它的做法是先出一道怎么活下去的题，让两党当两个考生来答。民主党那一路联合盟友、讲正义，特朗普那一路鞭策盟友，拿利益捆住印度、阿拉伯国家和南美，看着相反，像周伯通左右互搏，外人找不到空档。借一位B站up主的说法，这道题归根到底是社会成本，新的国家安全战略退回美洲，就是先把自家成本降下来，再推高对手的，只要自己不先出事，时间就对美国有利。",
+      "status": "curated",
+      "degree": 9
+    },
+    {
+      "id": "episode:EP055",
+      "key": "EP055",
+      "label": "EP055",
+      "fullLabel": "EP055 · 电车圈的“日月神教”摇摇欲坠，东方不败和任我行为何指向同一个人？",
+      "type": "episode",
+      "route": "episodes/EP055",
+      "summary": "理想汽车被叫作电车圈的“日月神教”，特征拆成四个，技术快、营销邪、强洗脑、善造神。增程路线靠解决里程焦虑完成第一轮收割，但邪派武功越走越窄。纯电起来以后，它的纯电车透着邪气，口碑和销量一起跌。营销邪在于把车定义成移动的家。买车的决定从司机转给不开车的家人，安全和驾驶让位给座椅和屏幕。创始人靠新媒体和科技圈 UP 主造势，养出跨界死忠粉。纯电出了问题，又说要退回创始人模式，在个人看来是让高管背锅。任我行和东方不败，说的都是李想一个人。",
       "status": "curated",
       "degree": 9
     },
@@ -3007,17 +3040,6 @@
       "degree": 8
     },
     {
-      "id": "model:ex-post-accountability-governance",
-      "key": "ex-post-accountability-governance",
-      "label": "事后追责治理模型",
-      "fullLabel": "事后追责治理模型",
-      "type": "model",
-      "route": "models/ex-post-accountability-governance",
-      "summary": "治理可以事前管住每个人，也可以先给自由、事后让违规者付出扛不起的代价。后一条往往更省钱，也更管用。",
-      "status": null,
-      "degree": 8
-    },
-    {
       "id": "theme:authoritarian-succession-and-state-fragility",
       "key": "authoritarian-succession-and-state-fragility",
       "label": "威权继承与国家裂缝",
@@ -3069,6 +3091,17 @@
       "type": "theme",
       "route": "themes/new-media-political-mobilization",
       "summary": "政治人物和政治情绪不再靠旧媒体传递，新媒体可以直接组织认同、站队和愤怒。",
+      "status": null,
+      "degree": 8
+    },
+    {
+      "id": "concept:new-media-politician",
+      "key": "new-media-politician",
+      "label": "新媒体政治人物",
+      "fullLabel": "新媒体政治人物",
+      "type": "concept",
+      "route": "concepts/new-media-politician",
+      "summary": "靠新媒体直接连接受众、绕过传统组织和选举路径崛起的新型权力人物。",
       "status": null,
       "degree": 8
     },
@@ -3190,17 +3223,6 @@
       "type": "episode",
       "route": "episodes/EP045",
       "summary": "有人问敢不敢聊被叫作车圈恒大的比亚迪。它的花招是虚假销售，让经销商挂账成交，再把应收账款卖给资产管理公司换现金。卖不动的车出口到俄罗斯和东南亚，或者变成零公里二手车，国家补贴被它当成了杠杆。9月严查以后销量一路往下掉，第三季度利润跌得比营收狠十倍。研发费用被转成资产撑报表，迪链把欠款压到供应商身上。广义现金不够还一年内的短债，供应商一旦要现钱，就可能重演恒大和碧桂园的结局。个人判断迹象会在 2026 年二三季度出现，可上半年比亚迪还有 123 亿净利润，财报里没看到断裂。",
-      "status": "curated",
-      "degree": 8
-    },
-    {
-      "id": "episode:EP055",
-      "key": "EP055",
-      "label": "EP055",
-      "fullLabel": "EP055 · 电车圈的“日月神教”摇摇欲坠，东方不败和任我行为何指向同一个人？",
-      "type": "episode",
-      "route": "episodes/EP055",
-      "summary": "理想汽车被叫作电车圈的“日月神教”，特征拆成四个，技术快、营销邪、强洗脑、善造神。增程路线靠解决里程焦虑完成第一轮收割，但邪派武功越走越窄。纯电起来以后，它的纯电车透着邪气，口碑和销量一起跌。营销邪在于把车定义成移动的家。买车的决定从司机转给不开车的家人，安全和驾驶让位给座椅和屏幕。创始人靠新媒体和科技圈 UP 主造势，养出跨界死忠粉。纯电出了问题，又说要退回创始人模式，在个人看来是让高管背锅。任我行和东方不败，说的都是李想一个人。",
       "status": "curated",
       "degree": 8
     },
@@ -3513,6 +3535,17 @@
       "degree": 8
     },
     {
+      "id": "episode:EP243",
+      "key": "EP243",
+      "label": "EP243",
+      "fullLabel": "EP243 · 12天黄仁勋闪电复职，别以为尘埃落定！英伟达的串雷刚埋下引信！",
+      "type": "episode",
+      "route": "episodes/EP243",
+      "summary": "黄仁勋用 14 天卸任英伟达首席执行官，又只用 12 天就复职，股价跟着涨回来，不少股民以为事情了结了。董事会公告写得含蓄，意思是有高级官员出面担保，特朗普随后也认了是他办的。总统出手定一家上市公司的 CEO，挖掉的是美股治理权归董事会和股东的那层底。刚拿下中期选举的民主党正缺一个能把全党拧成一股绳的议题，这件事送到了它手里，共和党和政府内部也各有算盘。复职没有拆掉雷，只是把雷埋深了，各方急着让他回去，说明英伟达里面可能还藏着一颗更大的雷。",
+      "status": "curated",
+      "degree": 8
+    },
+    {
       "id": "live:LIVE054",
       "key": "LIVE054",
       "label": "LIVE054",
@@ -3707,17 +3740,6 @@
       "type": "concept",
       "route": "concepts/identity-over-wealth",
       "summary": "身份压倒财富指稳定身份、编制和圈层位置开始比账面收入更能决定社会评价和生活安全感。",
-      "status": null,
-      "degree": 7
-    },
-    {
-      "id": "concept:new-media-politician",
-      "key": "new-media-politician",
-      "label": "新媒体政治人物",
-      "fullLabel": "新媒体政治人物",
-      "type": "concept",
-      "route": "concepts/new-media-politician",
-      "summary": "靠新媒体直接连接受众、绕过传统组织和选举路径崛起的新型权力人物。",
       "status": null,
       "degree": 7
     },
@@ -4114,17 +4136,6 @@
       "type": "episode",
       "route": "episodes/EP239",
       "summary": "11 月 12 日，印尼副总统吉布兰辞职，起因是法院认定他参选时交的高中学历证明不合要求。他是前总统佐科的长子。2024 年佐科把两次败给自己的普拉博沃推上总统位，再把儿子放进副总统的位子，两派靠这笔交易结成联盟。普拉博沃上台后一点点换掉佐科的班底，压缩新首都的预算，11 月初又以窃听罪名抓了佐科的心腹、前警察总长利斯蒂约，学历风波里始终不出声。辞职是两派摊牌的结果。军队借修法重回民事机构，印尼在一步步集权，新加坡、马来西亚和东盟都得重新算风险。",
-      "status": "curated",
-      "degree": 7
-    },
-    {
-      "id": "episode:EP243",
-      "key": "EP243",
-      "label": "EP243",
-      "fullLabel": "EP243 · 12天黄仁勋闪电复职，别以为尘埃落定！英伟达的串雷刚埋下引信！",
-      "type": "episode",
-      "route": "episodes/EP243",
-      "summary": "黄仁勋用 14 天卸任英伟达首席执行官，又只用 12 天就复职，股价跟着涨回来，不少股民以为事情了结了。董事会公告写得含蓄，意思是有高级官员出面担保，特朗普随后也认了是他办的。总统出手定一家上市公司的 CEO，挖掉的是美股治理权归董事会和股东的那层底。刚拿下中期选举的民主党正缺一个能把全党拧成一股绳的议题，这件事送到了它手里，共和党和政府内部也各有算盘。复职没有拆掉雷，只是把雷埋深了，各方急着让他回去，说明英伟达里面可能还藏着一颗更大的雷。",
       "status": "curated",
       "degree": 7
     },
@@ -4631,6 +4642,28 @@
       "type": "model",
       "route": "models/bounded-social-experiment",
       "summary": "边界化社会试验强调制度创新必须有可承受范围、反馈机制和退出标准。",
+      "status": null,
+      "degree": 5
+    },
+    {
+      "id": "concept:wealth-repatriation-squeeze",
+      "key": "wealth-repatriation-squeeze",
+      "label": "财富回收挤压",
+      "fullLabel": "财富回收挤压",
+      "type": "concept",
+      "route": "concepts/wealth-repatriation-squeeze",
+      "summary": "监管收紧跨境通道、倒查境外账户、扩大对外投资监管。老中产和高净值人群放在境外的钱被重新定住，接着要补税、罚没，或者缩水。",
+      "status": null,
+      "degree": 5
+    },
+    {
+      "id": "concept:property-boundary-literacy",
+      "key": "property-boundary-literacy",
+      "label": "产权意识",
+      "fullLabel": "产权意识",
+      "type": "concept",
+      "route": "concepts/property-boundary-literacy",
+      "summary": "进一个地方、买一件东西之前，先弄清它归谁，由此判断谁有权定规矩、规矩什么时候可以挑战。",
       "status": null,
       "degree": 5
     },
@@ -5229,17 +5262,6 @@
       "degree": 4
     },
     {
-      "id": "concept:wealth-repatriation-squeeze",
-      "key": "wealth-repatriation-squeeze",
-      "label": "财富回收挤压",
-      "fullLabel": "财富回收挤压",
-      "type": "concept",
-      "route": "concepts/wealth-repatriation-squeeze",
-      "summary": "监管收紧跨境通道、倒查境外账户、扩大对外投资监管。老中产和高净值人群放在境外的钱被重新定住，接着要补税、罚没，或者缩水。",
-      "status": null,
-      "degree": 4
-    },
-    {
       "id": "theme:financial-content-and-long-termism",
       "key": "financial-content-and-long-termism",
       "label": "财经表达与长期主义",
@@ -5258,17 +5280,6 @@
       "type": "concept",
       "route": "concepts/layered-subcontracting",
       "summary": "一件事一层层往下包，每层抽走差价，到干活的人手里只剩最低的工钱，专业和责任跟着一起被压到最低。",
-      "status": null,
-      "degree": 4
-    },
-    {
-      "id": "concept:property-boundary-literacy",
-      "key": "property-boundary-literacy",
-      "label": "产权意识",
-      "fullLabel": "产权意识",
-      "type": "concept",
-      "route": "concepts/property-boundary-literacy",
-      "summary": "进一个地方、买一件东西之前，先弄清它归谁，由此判断谁有权定规矩、规矩什么时候可以挑战。",
       "status": null,
       "degree": 4
     },
@@ -7055,6 +7066,17 @@
       "degree": 2
     },
     {
+      "id": "theme:meme-propagation-and-platform-distribution",
+      "key": "meme-propagation-and-platform-distribution",
+      "label": "模因传播与平台分发",
+      "fullLabel": "模因传播与平台分发",
+      "type": "theme",
+      "route": "themes/meme-propagation-and-platform-distribution",
+      "summary": "热梗靠社交货币和填空模板扩散，哪一条能火，最后由平台的测试和推流决定。",
+      "status": null,
+      "degree": 2
+    },
+    {
       "id": "concept:internal-migration",
       "key": "internal-migration",
       "label": "内移民",
@@ -7099,6 +7121,17 @@
       "degree": 2
     },
     {
+      "id": "model:platform-meme-flywheel",
+      "key": "platform-meme-flywheel",
+      "label": "平台模因飞轮",
+      "fullLabel": "平台模因飞轮",
+      "type": "model",
+      "route": "models/platform-meme-flywheel",
+      "summary": "平台模因飞轮解释模板内容、用户复制和平台推流如何把偶然热梗滚成大规模现象。",
+      "status": null,
+      "degree": 2
+    },
+    {
       "id": "concept:platform-meme-template",
       "key": "platform-meme-template",
       "label": "平台模因模板",
@@ -7128,6 +7161,17 @@
       "type": "concept",
       "route": "concepts/channel-profit-reservoir",
       "summary": "渠道利润蓄水池指企业把经销商、库存、回款和确认节奏做成可调节利润的缓冲层。",
+      "status": null,
+      "degree": 2
+    },
+    {
+      "id": "concept:collective-self-domestication",
+      "key": "collective-self-domestication",
+      "label": "群体自我驯化",
+      "fullLabel": "群体自我驯化",
+      "type": "concept",
+      "route": "concepts/collective-self-domestication",
+      "summary": "一个群体靠贬低外圈、强化内部认同来确立优越地位，把成员自愿地圈进一套自我安抚的逻辑里。",
       "status": null,
       "degree": 2
     },
@@ -7227,6 +7271,17 @@
       "type": "concept",
       "route": "concepts/uncontrolled-production-logic",
       "summary": "生产门槛低到人人能做时，质量不再靠少数专业创作者把关，靠的是海量产出之后从里面挑出少数能用的。",
+      "status": null,
+      "degree": 2
+    },
+    {
+      "id": "model:trust-network-harvest",
+      "key": "trust-network-harvest",
+      "label": "熟人网络收割模型",
+      "fullLabel": "熟人网络收割模型",
+      "type": "model",
+      "route": "models/trust-network-harvest",
+      "summary": "熟人网络收割模型解释一套骗局为什么优先沿着亲戚朋友扩散，以及它跨境时怎样挑选社群。",
       "status": null,
       "degree": 2
     },
@@ -8232,17 +8287,6 @@
       "degree": 1
     },
     {
-      "id": "theme:meme-propagation-and-platform-distribution",
-      "key": "meme-propagation-and-platform-distribution",
-      "label": "模因传播与平台分发",
-      "fullLabel": "模因传播与平台分发",
-      "type": "theme",
-      "route": "themes/meme-propagation-and-platform-distribution",
-      "summary": "热梗靠社交货币和填空模板扩散，哪一条能火，最后由平台的测试和推流决定。",
-      "status": null,
-      "degree": 1
-    },
-    {
       "id": "person:mujtaba-khamenei",
       "key": "mujtaba-khamenei",
       "label": "穆杰塔巴·哈梅内伊",
@@ -8294,17 +8338,6 @@
       "type": "theme",
       "route": "themes/brand-consulting-and-premium",
       "summary": "品牌咨询公司收走的钱和设计的符号，最后怎样压到菜价和顾客的观感上。",
-      "status": null,
-      "degree": 1
-    },
-    {
-      "id": "model:platform-meme-flywheel",
-      "key": "platform-meme-flywheel",
-      "label": "平台模因飞轮",
-      "fullLabel": "平台模因飞轮",
-      "type": "model",
-      "route": "models/platform-meme-flywheel",
-      "summary": "平台模因飞轮解释模板内容、用户复制和平台推流如何把偶然热梗滚成大规模现象。",
       "status": null,
       "degree": 1
     },
@@ -8397,17 +8430,6 @@
       "degree": 1
     },
     {
-      "id": "concept:collective-self-domestication",
-      "key": "collective-self-domestication",
-      "label": "群体自我驯化",
-      "fullLabel": "群体自我驯化",
-      "type": "concept",
-      "route": "concepts/collective-self-domestication",
-      "summary": "一个群体靠贬低外圈、强化内部认同来确立优越地位，把成员自愿地圈进一套自我安抚的逻辑里。",
-      "status": null,
-      "degree": 1
-    },
-    {
       "id": "concept:retail-platform-risk",
       "key": "retail-platform-risk",
       "label": "散户平台风险",
@@ -8470,17 +8492,6 @@
       "type": "concept",
       "route": "concepts/victim-to-recruiter",
       "summary": "已经吃过亏的人不退出，反而去拉下一个进来，因为认赔等于承认钱拿不回来。",
-      "status": null,
-      "degree": 1
-    },
-    {
-      "id": "model:trust-network-harvest",
-      "key": "trust-network-harvest",
-      "label": "熟人网络收割模型",
-      "fullLabel": "熟人网络收割模型",
-      "type": "model",
-      "route": "models/trust-network-harvest",
-      "summary": "熟人网络收割模型解释一套骗局为什么优先沿着亲戚朋友扩散，以及它跨境时怎样挑选社群。",
       "status": null,
       "degree": 1
     },
@@ -24856,6 +24867,81 @@
     {
       "source": "live:LIVE062",
       "target": "theme:family-control-and-aesthetic-decline",
+      "kind": "live-theme"
+    },
+    {
+      "source": "live:LIVE064",
+      "target": "episode:EP209",
+      "kind": "live-episode"
+    },
+    {
+      "source": "live:LIVE064",
+      "target": "episode:EP055",
+      "kind": "live-episode"
+    },
+    {
+      "source": "live:LIVE064",
+      "target": "episode:EP169",
+      "kind": "live-episode"
+    },
+    {
+      "source": "live:LIVE064",
+      "target": "episode:EP138",
+      "kind": "live-episode"
+    },
+    {
+      "source": "live:LIVE064",
+      "target": "episode:EP243",
+      "kind": "live-episode"
+    },
+    {
+      "source": "live:LIVE064",
+      "target": "episode:EP240",
+      "kind": "live-episode"
+    },
+    {
+      "source": "live:LIVE064",
+      "target": "concept:collective-self-domestication",
+      "kind": "live-concept"
+    },
+    {
+      "source": "live:LIVE064",
+      "target": "concept:new-media-politician",
+      "kind": "live-concept"
+    },
+    {
+      "source": "live:LIVE064",
+      "target": "concept:information-edge",
+      "kind": "live-concept"
+    },
+    {
+      "source": "live:LIVE064",
+      "target": "concept:property-boundary-literacy",
+      "kind": "live-concept"
+    },
+    {
+      "source": "live:LIVE064",
+      "target": "concept:wealth-repatriation-squeeze",
+      "kind": "live-concept"
+    },
+    {
+      "source": "live:LIVE064",
+      "target": "model:platform-meme-flywheel",
+      "kind": "live-model"
+    },
+    {
+      "source": "live:LIVE064",
+      "target": "model:trust-network-harvest",
+      "kind": "live-model"
+    },
+    {
+      "source": "live:LIVE064",
+      "target": "model:ex-post-accountability-governance",
+      "kind": "live-model"
+    },
+    {
+      "source": "live:LIVE064",
+      "target": "theme:meme-propagation-and-platform-distribution",
       "kind": "live-theme"
     },
     {
