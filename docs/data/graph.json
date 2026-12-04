@@ -2,12 +2,12 @@
   "meta": {
     "title": "颖响力知识图谱",
     "subtitle": "节目、概念、模型、人物、主题之间的可视化连接网络",
-    "nodeCount": 818,
-    "linkCount": 3190,
+    "nodeCount": 819,
+    "linkCount": 3212,
     "typeCounts": {
       "model": 86,
       "concept": 267,
-      "live": 63,
+      "live": 64,
       "theme": 92,
       "episode": 245,
       "person": 65
@@ -279,6 +279,17 @@
       "degree": 26
     },
     {
+      "id": "concept:gray-oil-network",
+      "key": "gray-oil-network",
+      "label": "灰色石油网络",
+      "fullLabel": "灰色石油网络",
+      "type": "concept",
+      "route": "concepts/gray-oil-network",
+      "summary": "绕开正规结算和监管的石油流动，会在影子体系中重塑货币、制裁和地缘利益。",
+      "status": null,
+      "degree": 26
+    },
+    {
       "id": "episode:EP154",
       "key": "EP154",
       "label": "EP154",
@@ -334,13 +345,13 @@
       "degree": 26
     },
     {
-      "id": "concept:gray-oil-network",
-      "key": "gray-oil-network",
-      "label": "灰色石油网络",
-      "fullLabel": "灰色石油网络",
-      "type": "concept",
-      "route": "concepts/gray-oil-network",
-      "summary": "绕开正规结算和监管的石油流动，会在影子体系中重塑货币、制裁和地缘利益。",
+      "id": "theme:dollar-system-and-gray-trade",
+      "key": "dollar-system-and-gray-trade",
+      "label": "美元体系与灰色贸易",
+      "fullLabel": "美元体系与灰色贸易",
+      "type": "theme",
+      "route": "themes/dollar-system-and-gray-trade",
+      "summary": "讨论石油美元的真实脆弱点，究竟藏在公开统计之外的哪些灰色交易链条里。",
       "status": null,
       "degree": 25
     },
@@ -400,17 +411,6 @@
       "degree": 25
     },
     {
-      "id": "theme:dollar-system-and-gray-trade",
-      "key": "dollar-system-and-gray-trade",
-      "label": "美元体系与灰色贸易",
-      "fullLabel": "美元体系与灰色贸易",
-      "type": "theme",
-      "route": "themes/dollar-system-and-gray-trade",
-      "summary": "讨论石油美元的真实脆弱点，究竟藏在公开统计之外的哪些灰色交易链条里。",
-      "status": null,
-      "degree": 24
-    },
-    {
       "id": "person:donald-trump",
       "key": "donald-trump",
       "label": "特朗普",
@@ -419,6 +419,17 @@
       "route": "people/donald-trump",
       "summary": "特朗普是美国共和党政治人物，第 45 任和第 47 任美国总统。节目讲美国战略时最常拿他说事：新门罗主义收缩防线，让盟友出钱守墙，再沿巴拿马、委内瑞拉、伊朗一路打灰色贸易。",
       "status": null,
+      "degree": 24
+    },
+    {
+      "id": "episode:EP136",
+      "key": "EP136",
+      "label": "EP136",
+      "fullLabel": "EP136 · 影子舰队凭什么构架全球灰色贸易网络？1.5亿运力，改写世界贸易与货币规则！",
+      "type": "episode",
+      "route": "episodes/EP136",
+      "summary": "特朗普第二任期盯着两件事，新门罗主义和打击灰色贸易。委内瑞拉已经被控制，按这个思路下一步是伊朗。两国都拿下，灰色贸易的出口就只剩俄罗斯。灰色贸易最要紧的工具是影子舰队，一套脱离西方监管的松散航运网络。船东藏着身份，换名换旗，关掉定位，专运被制裁的油。老油轮深夜在马六甲靠帮倒油，洗掉原油的化学指纹。再开一张假原产地证明，油就送进了中国的炼厂。货款走人民币和黄金，绕开 SWIFT。制裁没切断这门生意，反倒养出了一个平行市场。",
+      "status": "curated",
       "degree": 24
     },
     {
@@ -529,17 +540,6 @@
       "route": "concepts/chokepoint-leverage",
       "summary": "控制海峡、运河和关键通道的人，往往能把地理位置转化成定价权、通行权和规则权。",
       "status": null,
-      "degree": 23
-    },
-    {
-      "id": "episode:EP136",
-      "key": "EP136",
-      "label": "EP136",
-      "fullLabel": "EP136 · 影子舰队凭什么构架全球灰色贸易网络？1.5亿运力，改写世界贸易与货币规则！",
-      "type": "episode",
-      "route": "episodes/EP136",
-      "summary": "特朗普第二任期盯着两件事，新门罗主义和打击灰色贸易。委内瑞拉已经被控制，按这个思路下一步是伊朗。两国都拿下，灰色贸易的出口就只剩俄罗斯。灰色贸易最要紧的工具是影子舰队，一套脱离西方监管的松散航运网络。船东藏着身份，换名换旗，关掉定位，专运被制裁的油。老油轮深夜在马六甲靠帮倒油，洗掉原油的化学指纹。再开一张假原产地证明，油就送进了中国的炼厂。货款走人民币和黄金，绕开 SWIFT。制裁没切断这门生意，反倒养出了一个平行市场。",
-      "status": "curated",
       "degree": 23
     },
     {
@@ -675,6 +675,17 @@
       "degree": 22
     },
     {
+      "id": "live:LIVE063",
+      "key": "LIVE063",
+      "label": "LIVE063",
+      "fullLabel": "LIVE063 · 灰色贸易三条链全拆解！从义乌小商品、制裁石油到算力，钱在新加坡货在吉隆坡",
+      "type": "live",
+      "route": "lives/LIVE063",
+      "summary": "富翁的金库外装了180个摄像头，打开一看里面是空的。",
+      "status": "published",
+      "degree": 22
+    },
+    {
       "id": "model:strategic-timing",
       "key": "strategic-timing",
       "label": "战略时机",
@@ -763,6 +774,17 @@
       "degree": 20
     },
     {
+      "id": "episode:EP161",
+      "key": "EP161",
+      "label": "EP161",
+      "fullLabel": "EP161 · 买黄金为中国背债？一个视频说明白黄金、美元、石油",
+      "type": "episode",
+      "route": "episodes/EP161",
+      "summary": "重提三个月前的黄金逻辑，反驳美元反比、战争避险和美联储加息三种说法。它们连暴涨都解释不了。真正的推手是灰色贸易。离岸人民币在灰色石油和商品贸易里需要背书，弃美元改用黄金。中国和灰贸伙伴为此大量囤金，金价才从1810美元一路冲到5598美元。美元在石油和商品结算里的份额被挤掉，这才走弱。\n\n随后特朗普沿巴拿马、委内瑞拉、伊朗切断灰贸。金价失去支撑转入阴跌，美元顺势回流走强。国内突然铺开推黄金投资，暗示的是帮大量囤金的央行把阴跌风险转给散户，也就是为国背债。",
+      "status": "curated",
+      "degree": 20
+    },
+    {
       "id": "live:LIVE007",
       "key": "LIVE007",
       "label": "LIVE007",
@@ -836,17 +858,6 @@
       "type": "episode",
       "route": "episodes/EP157",
       "summary": "高考季里，接着张雪峰那期的分歧往下讲。不认同把高考只当成选专业、选工作、考公的目的论。按这套思路推到底，教育、高考和考公就是一场合法的文化洗钱。几百万的学区房、补习班和留学，把父母的财富和地位洗成孩子的文凭，再换回下一代的财富和阶层。这场游戏的规则是为富人定的。中产拿全部身家去和别人的零花钱比，越卷越容易输，真正划算的反而是投入很低的底层。与其跟着砸钱，不如换条赛道，从目的论转向决定论，先看孩子擅长什么，把家风留给他。",
-      "status": "curated",
-      "degree": 19
-    },
-    {
-      "id": "episode:EP161",
-      "key": "EP161",
-      "label": "EP161",
-      "fullLabel": "EP161 · 买黄金为中国背债？一个视频说明白黄金、美元、石油",
-      "type": "episode",
-      "route": "episodes/EP161",
-      "summary": "重提三个月前的黄金逻辑，反驳美元反比、战争避险和美联储加息三种说法。它们连暴涨都解释不了。真正的推手是灰色贸易。离岸人民币在灰色石油和商品贸易里需要背书，弃美元改用黄金。中国和灰贸伙伴为此大量囤金，金价才从1810美元一路冲到5598美元。美元在石油和商品结算里的份额被挤掉，这才走弱。\n\n随后特朗普沿巴拿马、委内瑞拉、伊朗切断灰贸。金价失去支撑转入阴跌，美元顺势回流走强。国内突然铺开推黄金投资，暗示的是帮大量囤金的央行把阴跌风险转给散户，也就是为国背债。",
       "status": "curated",
       "degree": 19
     },
@@ -1082,6 +1093,17 @@
       "degree": 16
     },
     {
+      "id": "model:wall-and-gray-trade-crackdown",
+      "key": "wall-and-gray-trade-crackdown",
+      "label": "建墙与打灰模型",
+      "fullLabel": "建墙与打灰模型",
+      "type": "model",
+      "route": "models/wall-and-gray-trade-crackdown",
+      "summary": "川普这一届对外有两条主线：建墙分清敌我，打击灰色贸易，把交易逼回美元。",
+      "status": null,
+      "degree": 16
+    },
+    {
       "id": "episode:EP001",
       "key": "EP001",
       "label": "EP001",
@@ -1089,6 +1111,17 @@
       "type": "episode",
       "route": "episodes/EP001",
       "summary": "罗永浩吐槽西贝几乎全是预制菜，还卖得那么贵。西贝凭什么定这个价，答案要往华与华身上找。华与华十年从西贝拿走 6000 万纯利咨询费，相当于一家上市公司的利润，这笔钱必然反映到菜价里。它设计的红白格超级符号，看着接近社区食堂的装修标准，却被拿来撑高端定价。\n\n贾国龙身上有中国第一代企业家都有的帝王思维，巡店时没人敢接话，真正能跟他说话的只剩华与华。它像皇帝新装里的裁缝，知道老板想看什么，不戳破问题。最后买单的是消费者，贾老板自己也没真正赚到想赚的那部分钱。",
+      "status": "curated",
+      "degree": 16
+    },
+    {
+      "id": "episode:EP126",
+      "key": "EP126",
+      "label": "EP126",
+      "fullLabel": "EP126 · 成也强人败也一言堂，恒大许家印们的双面人生与崩塌之路！从零首付到零资金，三层杠杆如何炸穿全行业。",
+      "type": "episode",
+      "route": "episodes/EP126",
+      "summary": "房地产的系统性风险来自三层主体一起加杠杆。居民从全款买房走到七成按揭，再到一成、五分甚至零首付，买房的人从住的人变成了炒的人。房企一笔钱同时开三个盘，自有投入接近零，追的是盘数，认真做产品的老板陆续退出。地方政府靠城投贷款收地卖地，最后不掏钱还能进账，又扶头部房企当土地银行。裁判归了主队，客队就不来了。第一代地产老板野路子出身，靠一言堂成功，身边只剩听话的人。土地性质这把锁让整套体系没有反馈，列车看见前面的坑，也只能往前冲。",
       "status": "curated",
       "degree": 16
     },
@@ -1170,17 +1203,6 @@
       "degree": 15
     },
     {
-      "id": "model:wall-and-gray-trade-crackdown",
-      "key": "wall-and-gray-trade-crackdown",
-      "label": "建墙与打灰模型",
-      "fullLabel": "建墙与打灰模型",
-      "type": "model",
-      "route": "models/wall-and-gray-trade-crackdown",
-      "summary": "川普这一届对外有两条主线：建墙分清敌我，打击灰色贸易，把交易逼回美元。",
-      "status": null,
-      "degree": 15
-    },
-    {
       "id": "model:principal-agent",
       "key": "principal-agent",
       "label": "委托代理问题",
@@ -1203,6 +1225,17 @@
       "degree": 15
     },
     {
+      "id": "model:sanction-parallel-market",
+      "key": "sanction-parallel-market",
+      "label": "制裁平行市场模型",
+      "fullLabel": "制裁平行市场模型",
+      "type": "model",
+      "route": "models/sanction-parallel-market",
+      "summary": "制裁如果没有消灭需求，就会把交易推向更高风险、更高利润、更难监管的平行市场。",
+      "status": null,
+      "degree": 15
+    },
+    {
       "id": "episode:EP123",
       "key": "EP123",
       "label": "EP123",
@@ -1210,17 +1243,6 @@
       "type": "episode",
       "route": "episodes/EP123",
       "summary": "美伊停战之后再看伊朗，可以把三国里的荆州整个套上去。荆州是华夏的十字路口，谁拿到谁就有争天下的本钱，可它北有曹操、东有孙权，是个四战之地。伊朗今天也卡在欧亚大陆的十字路口，手里有全球前二十的军力，还想跟美国、以色列掰手腕，像水淹七军时的关羽。真正想拆它的是身后的东吴。沙特、阿联酋怕一个强势的什叶派邻居，宁可出钱让美国往死里打。诸葛亮死守荆州，换来走麦城和白帝城托孤。一种讲法是庞统主张撤回益州修养生息，这和邓小平隐忍发展的思路一致。中国如今想再收缩回去，已经相当难了。",
-      "status": "curated",
-      "degree": 15
-    },
-    {
-      "id": "episode:EP126",
-      "key": "EP126",
-      "label": "EP126",
-      "fullLabel": "EP126 · 成也强人败也一言堂，恒大许家印们的双面人生与崩塌之路！从零首付到零资金，三层杠杆如何炸穿全行业。",
-      "type": "episode",
-      "route": "episodes/EP126",
-      "summary": "房地产的系统性风险来自三层主体一起加杠杆。居民从全款买房走到七成按揭，再到一成、五分甚至零首付，买房的人从住的人变成了炒的人。房企一笔钱同时开三个盘，自有投入接近零，追的是盘数，认真做产品的老板陆续退出。地方政府靠城投贷款收地卖地，最后不掏钱还能进账，又扶头部房企当土地银行。裁判归了主队，客队就不来了。第一代地产老板野路子出身，靠一言堂成功，身边只剩听话的人。土地性质这把锁让整套体系没有反馈，列车看见前面的坑，也只能往前冲。",
       "status": "curated",
       "degree": 15
     },
@@ -1390,17 +1412,6 @@
       "degree": 14
     },
     {
-      "id": "model:sanction-parallel-market",
-      "key": "sanction-parallel-market",
-      "label": "制裁平行市场模型",
-      "fullLabel": "制裁平行市场模型",
-      "type": "model",
-      "route": "models/sanction-parallel-market",
-      "summary": "制裁如果没有消灭需求，就会把交易推向更高风险、更高利润、更难监管的平行市场。",
-      "status": null,
-      "degree": 14
-    },
-    {
       "id": "theme:ai-bubble-and-compute-demand",
       "key": "ai-bubble-and-compute-demand",
       "label": "AI泡沫与算力需求制造",
@@ -1478,6 +1489,17 @@
       "degree": 14
     },
     {
+      "id": "episode:EP188",
+      "key": "EP188",
+      "label": "EP188",
+      "fullLabel": "EP188 · 新加坡家族办公室五年暴涨6倍？解决富豪传承死穴，老钱跨越百年的底层逻辑！",
+      "type": "episode",
+      "route": "episodes/EP188",
+      "summary": "新加坡单一家族办公室五年从400家涨到约2750家。它不是富豪的炒股团队，是解决代际传承死穴的制度工具。血缘筛选保证不了后代有能力，长子继承制只防住资产被分割，防不住财富在竞争里流失。解法是所有权与经营权彻底分割。家族握住所有权和收益权，投资、风控、信托、税务交给专业团队。老钱扎堆新加坡、瑞士，税收豁免只是推手，它们要的是脱离大国国运周期的中立法域。这与小国对干净长钱的需求双向奔赴。老钱和新钱的真正区别就在这儿，用制度对抗人性和周期。",
+      "status": "curated",
+      "degree": 14
+    },
+    {
       "id": "episode:EP191",
       "key": "EP191",
       "label": "EP191",
@@ -1522,6 +1544,17 @@
       "degree": 14
     },
     {
+      "id": "theme:founder-power-and-feedback",
+      "key": "founder-power-and-feedback",
+      "label": "创始人权力与组织反馈",
+      "fullLabel": "创始人权力与组织反馈",
+      "type": "theme",
+      "route": "themes/founder-power-and-feedback",
+      "summary": "创始人权力太强时，企业内部还剩多少真话，出了错谁能让老板听见。",
+      "status": null,
+      "degree": 13
+    },
+    {
       "id": "model:rule-anchored-small-state-model",
       "key": "rule-anchored-small-state-model",
       "label": "规则锚定型小国生存",
@@ -1563,6 +1596,17 @@
       "route": "themes/film-industry-and-traffic-logic",
       "summary": "影视生产越来越服从人设、粉丝和宣发热度，角色和作品本身退到后面。",
       "status": null,
+      "degree": 13
+    },
+    {
+      "id": "episode:EP078",
+      "key": "EP078",
+      "label": "EP078",
+      "fullLabel": "EP078 · 万科系统崩塌的最大推手是谁？郁亮的双面人生。中国民营企业的最大问题，是继承人问题。",
+      "type": "episode",
+      "route": "episodes/EP078",
+      "summary": "万科系统崩塌，最大的推手被认为是郁亮。王石当年在四五个人里犹豫很久，最后挑了低调、投资财务出身的郁亮。财务和人力出身的人离老板最近，看业务却总在门外，去指挥业务容易跑偏。鹏金所的事对外落在祝九胜身上，可他和郁亮一样做财务投资。照这个推法，事情很难瞒过郁亮。博商资管这类表面独立的公司，据说起于宝万之争时的财务隔离。宝能倒下后它们没拆，郁亮接手后反而铺开，一直在抽万科的血。王石把公司交给国家、自己转成职业经理人，这条路没错，错在挑的人。交给子女多半失败，继承人才是第一代民企最大的问题。",
+      "status": "curated",
       "degree": 13
     },
     {
@@ -1621,17 +1665,6 @@
       "degree": 13
     },
     {
-      "id": "episode:EP188",
-      "key": "EP188",
-      "label": "EP188",
-      "fullLabel": "EP188 · 新加坡家族办公室五年暴涨6倍？解决富豪传承死穴，老钱跨越百年的底层逻辑！",
-      "type": "episode",
-      "route": "episodes/EP188",
-      "summary": "新加坡单一家族办公室五年从400家涨到约2750家。它不是富豪的炒股团队，是解决代际传承死穴的制度工具。血缘筛选保证不了后代有能力，长子继承制只防住资产被分割，防不住财富在竞争里流失。解法是所有权与经营权彻底分割。家族握住所有权和收益权，投资、风控、信托、税务交给专业团队。老钱扎堆新加坡、瑞士，税收豁免只是推手，它们要的是脱离大国国运周期的中立法域。这与小国对干净长钱的需求双向奔赴。老钱和新钱的真正区别就在这儿，用制度对抗人性和周期。",
-      "status": "curated",
-      "degree": 13
-    },
-    {
       "id": "episode:EP207",
       "key": "EP207",
       "label": "EP207",
@@ -1661,6 +1694,17 @@
       "type": "episode",
       "route": "episodes/EP225",
       "summary": "2026 年 10 月 8 日，懂车帝发布一段测试，三台尊界 V800 连续急刹，刹车踏板支架在第二到第四脚之间全部断裂。尊界是华为系最贵的一档车，厂家回应说标准比国标还严，给已交车的用户免费升级。车断了照样有人买，因为很多人买的是圈子里的身份，车本身倒在其次。支架为什么会断，要看钱往哪里流。华为把利润留在自己手里，生产层层外包，配件厂的账期被拖到几个月甚至大半年，越贵的车配件越没人用心。人人想走捷径的时候，这样的车最好卖。",
+      "status": "curated",
+      "degree": 13
+    },
+    {
+      "id": "episode:EP240",
+      "key": "EP240",
+      "label": "EP240",
+      "fullLabel": "EP240 · 14天吓走黄仁勋：多米诺骨牌已倒，下一场金融危机要来？",
+      "type": "episode",
+      "route": "episodes/EP240",
+      "summary": "10 月 29 日纽约时报披露黄仁勋的一段私情牵涉国家安全，14 天后他辞去英伟达首席执行官、总裁和董事的全部职务，几天里英伟达市值蒸发超过六千亿美元。说美国人容不下华人站不住，他出道那天就是华人。他自己也不干净，跟一家小公司做了四十多亿美元的生意，又被曝和下属有恋情。推他下台的是几拨各有算盘的人，鹰派政客、做空的华尔街、怕吃官司的董事会、要上市的 Anthropic，每家推一把。更大的风险在后面，算力是借债堆起来的，芯片和机房又是抵押物，估值一打折，可能顺着次贷那条路传到银行和普通人身上。",
       "status": "curated",
       "degree": 13
     },
@@ -1718,17 +1762,6 @@
       "summary": "淘宝砍掉了批发商，支付宝想砍的是存款和贷款之间那两三个点。",
       "status": "published",
       "degree": 13
-    },
-    {
-      "id": "theme:founder-power-and-feedback",
-      "key": "founder-power-and-feedback",
-      "label": "创始人权力与组织反馈",
-      "fullLabel": "创始人权力与组织反馈",
-      "type": "theme",
-      "route": "themes/founder-power-and-feedback",
-      "summary": "创始人权力太强时，企业内部还剩多少真话，出了错谁能让老板听见。",
-      "status": null,
-      "degree": 12
     },
     {
       "id": "concept:delayed-price-discovery",
@@ -1804,17 +1837,6 @@
       "type": "episode",
       "route": "episodes/EP076",
       "summary": "铜条那期之后有人追问黄金白银能不能赚钱。从现在开始，绝大多数人怎么做都赔。真正有信用的是纽约贵金属商品交易所，香港的黄金市场已属二级。散户碰得到的水贝料商、私营 App 和实物渠道，都是三四级的私盘。盘主对不对冲全看贪婪，不对冲又扛不住，平台一消失，用户的钱也跟着没了。大赌场和山姆超市反而都在控制贪婪。喊你一起玩的人多半已经重仓在先，你押上的却是全部身家。真正的高手一上来砸进一半资产，其余时间拿好现金，等下一次机会。",
-      "status": "curated",
-      "degree": 12
-    },
-    {
-      "id": "episode:EP078",
-      "key": "EP078",
-      "label": "EP078",
-      "fullLabel": "EP078 · 万科系统崩塌的最大推手是谁？郁亮的双面人生。中国民营企业的最大问题，是继承人问题。",
-      "type": "episode",
-      "route": "episodes/EP078",
-      "summary": "万科系统崩塌，最大的推手被认为是郁亮。王石当年在四五个人里犹豫很久，最后挑了低调、投资财务出身的郁亮。财务和人力出身的人离老板最近，看业务却总在门外，去指挥业务容易跑偏。鹏金所的事对外落在祝九胜身上，可他和郁亮一样做财务投资。照这个推法，事情很难瞒过郁亮。博商资管这类表面独立的公司，据说起于宝万之争时的财务隔离。宝能倒下后它们没拆，郁亮接手后反而铺开，一直在抽万科的血。王石把公司交给国家、自己转成职业经理人，这条路没错，错在挑的人。交给子女多半失败，继承人才是第一代民企最大的问题。",
       "status": "curated",
       "degree": 12
     },
@@ -1984,17 +2006,6 @@
       "degree": 12
     },
     {
-      "id": "episode:EP240",
-      "key": "EP240",
-      "label": "EP240",
-      "fullLabel": "EP240 · 14天吓走黄仁勋：多米诺骨牌已倒，下一场金融危机要来？",
-      "type": "episode",
-      "route": "episodes/EP240",
-      "summary": "10 月 29 日纽约时报披露黄仁勋的一段私情牵涉国家安全，14 天后他辞去英伟达首席执行官、总裁和董事的全部职务，几天里英伟达市值蒸发超过六千亿美元。说美国人容不下华人站不住，他出道那天就是华人。他自己也不干净，跟一家小公司做了四十多亿美元的生意，又被曝和下属有恋情。推他下台的是几拨各有算盘的人，鹰派政客、做空的华尔街、怕吃官司的董事会、要上市的 Anthropic，每家推一把。更大的风险在后面，算力是借债堆起来的，芯片和机房又是抵押物，估值一打折，可能顺着次贷那条路传到银行和普通人身上。",
-      "status": "curated",
-      "degree": 12
-    },
-    {
       "id": "live:LIVE053",
       "key": "LIVE053",
       "label": "LIVE053",
@@ -2127,6 +2138,17 @@
       "degree": 11
     },
     {
+      "id": "episode:EP194",
+      "key": "EP194",
+      "label": "EP194",
+      "fullLabel": "EP194 · 银行重启五年期存单真相：不是利率要涨，是全民化债，是一场悄无声息的财富转移",
+      "type": "episode",
+      "route": "episodes/EP194",
+      "summary": "工农中建四大行把去年 11 月下架的五年期大额存单重新上架，最高利率都是 1.6%。市面把它读成银行提前锁定成本、看好后续加息，这个逻辑正好搞反了。只有预判利率长期往下走，才会急着把当前的资金成本锁死。五年期比三年期只高一点点，等于想锁住这笔钱五年，又不肯为多出来的两年付钱。往下还有两层，储户拿 1.6% 的利息，银行拿这笔钱去置换地方债，化债的成本摊到了每个存钱的人头上。1.6 到 1.8 就是眼下的无风险利率，号称稳定四个点以上的产品，都得先问钱从哪儿赚。",
+      "status": "curated",
+      "degree": 11
+    },
+    {
       "id": "episode:EP197",
       "key": "EP197",
       "label": "EP197",
@@ -2178,6 +2200,17 @@
       "type": "episode",
       "route": "episodes/EP228",
       "summary": "2026 年 10 月 9 日，川普宣布要从俄罗斯进口柴油，美国财政部当天发了许可。美国自己产油，汽油柴油都是净出口，这笔买卖按贸易说不通，要按政治账来读。最表层是中期选举，秋收季的农业州盯着柴油价格，放一句话就能让期货里的多头收手。往里一层是逼欧盟别再一边制裁一边买俄罗斯能源。最深一层是借这个信号，让伊朗和中国这些俄油的伙伴心里打鼓，拆松能源阵营。几乎不花一分钱就撬动了三层利益，代价是把乌克兰当成了交易筹码。",
+      "status": "curated",
+      "degree": 11
+    },
+    {
+      "id": "episode:EP238",
+      "key": "EP238",
+      "label": "EP238",
+      "fullLabel": "EP238 · 郎有情妾有意，黄仁勋风波到底是床上那点事，还是生意那盘棋？",
+      "type": "episode",
+      "route": "episodes/EP238",
+      "summary": "黄仁勋承认婚外情，对方黄女士所在的公司被指帮人绕开出口管制，把英伟达芯片转进中国。网上多把它当桃色新闻，笑搞技术的没见过世面。可他是工程师加销售出身，三十年满世界跑客户、陪酒局，把濒临倒闭的公司做到万亿市值，不会栽在新鲜感上。这件事是郎有情妾有意，他要市场份额，对方有东南亚的灰色中转渠道，私交是给合作上的保险，出了事还能说自己被蒙在鼓里。国会已经要他闭门说明，最可能的结局是罚钱立规矩，人留下，权力收窄。",
       "status": "curated",
       "degree": 11
     },
@@ -2380,17 +2413,6 @@
       "degree": 10
     },
     {
-      "id": "episode:EP194",
-      "key": "EP194",
-      "label": "EP194",
-      "fullLabel": "EP194 · 银行重启五年期存单真相：不是利率要涨，是全民化债，是一场悄无声息的财富转移",
-      "type": "episode",
-      "route": "episodes/EP194",
-      "summary": "工农中建四大行把去年 11 月下架的五年期大额存单重新上架，最高利率都是 1.6%。市面把它读成银行提前锁定成本、看好后续加息，这个逻辑正好搞反了。只有预判利率长期往下走，才会急着把当前的资金成本锁死。五年期比三年期只高一点点，等于想锁住这笔钱五年，又不肯为多出来的两年付钱。往下还有两层，储户拿 1.6% 的利息，银行拿这笔钱去置换地方债，化债的成本摊到了每个存钱的人头上。1.6 到 1.8 就是眼下的无风险利率，号称稳定四个点以上的产品，都得先问钱从哪儿赚。",
-      "status": "curated",
-      "degree": 10
-    },
-    {
       "id": "episode:EP196",
       "key": "EP196",
       "label": "EP196",
@@ -2435,13 +2457,13 @@
       "degree": 10
     },
     {
-      "id": "episode:EP238",
-      "key": "EP238",
-      "label": "EP238",
-      "fullLabel": "EP238 · 郎有情妾有意，黄仁勋风波到底是床上那点事，还是生意那盘棋？",
+      "id": "episode:EP244",
+      "key": "EP244",
+      "label": "EP244",
+      "fullLabel": "EP244 · 东南亚火药桶之越南篇：苏林公安系掌权，给越南埋下哪些长期不确定性？",
       "type": "episode",
-      "route": "episodes/EP238",
-      "summary": "黄仁勋承认婚外情，对方黄女士所在的公司被指帮人绕开出口管制，把英伟达芯片转进中国。网上多把它当桃色新闻，笑搞技术的没见过世面。可他是工程师加销售出身，三十年满世界跑客户、陪酒局，把濒临倒闭的公司做到万亿市值，不会栽在新鲜感上。这件事是郎有情妾有意，他要市场份额，对方有东南亚的灰色中转渠道，私交是给合作上的保险，出了事还能说自己被蒙在鼓里。国会已经要他闭门说明，最可能的结局是罚钱立规矩，人留下，权力收窄。",
+      "route": "episodes/EP244",
+      "summary": "越南经济在涨，跟西方处得也好，很多人觉得它前景不错。FPT 联合创始人阮成南写了一本讲胡志明早年的书，就被按反国家宣传立案拘押，出版社的人和帮着推广的博主一共五人被抓。书里没有新史料，错在把官方神圣化的领袖讲得太世俗。这件事碰上的是苏林集权后收紧的意识形态红线。苏林一辈子干公安，他把公安系的人铺进组织、纪检和电信、数据这些经济要害，用公安系去对冲军队。权力集中让高铁、港口推得更快，可执法的人下场做生意，规则就模糊了，越南换来秩序，代价可能是活力。",
       "status": "curated",
       "degree": 10
     },
@@ -2919,17 +2941,6 @@
       "degree": 9
     },
     {
-      "id": "episode:EP244",
-      "key": "EP244",
-      "label": "EP244",
-      "fullLabel": "EP244 · 东南亚火药桶之越南篇：苏林公安系掌权，给越南埋下哪些长期不确定性？",
-      "type": "episode",
-      "route": "episodes/EP244",
-      "summary": "越南经济在涨，跟西方处得也好，很多人觉得它前景不错。FPT 联合创始人阮成南写了一本讲胡志明早年的书，就被按反国家宣传立案拘押，出版社的人和帮着推广的博主一共五人被抓。书里没有新史料，错在把官方神圣化的领袖讲得太世俗。这件事碰上的是苏林集权后收紧的意识形态红线。苏林一辈子干公安，他把公安系的人铺进组织、纪检和电信、数据这些经济要害，用公安系去对冲军队。权力集中让高铁、港口推得更快，可执法的人下场做生意，规则就模糊了，越南换来秩序，代价可能是活力。",
-      "status": "curated",
-      "degree": 9
-    },
-    {
       "id": "concept:refuge-premium",
       "key": "refuge-premium",
       "label": "避险溢价",
@@ -3014,6 +3025,17 @@
       "type": "model",
       "route": "models/black-box-assetization",
       "summary": "把本来难以估值、难以穿透甚至本该暴露风险的东西，装进平台、基金或体外结构里，重新包装成可融资、可讲故事、可继续吸钱的资产。",
+      "status": null,
+      "degree": 8
+    },
+    {
+      "id": "theme:family-succession-and-governance",
+      "key": "family-succession-and-governance",
+      "label": "家族企业继承与治理断裂",
+      "fullLabel": "家族企业继承与治理断裂",
+      "type": "theme",
+      "route": "themes/family-succession-and-governance",
+      "summary": "创始人家族、接班方式和旧利益安排，把企业从经营问题推成治理问题。",
       "status": null,
       "degree": 8
     },
@@ -3535,6 +3557,17 @@
       "degree": 8
     },
     {
+      "id": "episode:EP236",
+      "key": "EP236",
+      "label": "EP236",
+      "fullLabel": "EP236 · 人民币大升值！是什么原因？背后有什么逻辑？对普通人有什么影响？",
+      "type": "episode",
+      "route": "episodes/EP236",
+      "summary": "今年以来人民币对美元累计涨了 4.5% 以上，一度创下近三年新高。按课本上的利率平价，这波行情说不通。中国十年期国债收益率 1.63%，美国还在 5% 以上，利差倒挂约 350 个基点，人民币本该承压贬值。企业扎堆结汇是升值预期的产物，算不上源头。国内要靠低利率化债，利率加不上去，钱就有往外跑吃利息的动力，剩下的办法是让人民币每年稳步升值，正好抵掉利差。聪明钱看懂方向后从离岸市场抢跑，涨得比计划快，央行反过来给升值降温。对普通人来说，追涨杀跌是最大的误区。",
+      "status": "curated",
+      "degree": 8
+    },
+    {
       "id": "episode:EP243",
       "key": "EP243",
       "label": "EP243",
@@ -3678,13 +3711,13 @@
       "degree": 7
     },
     {
-      "id": "theme:family-succession-and-governance",
-      "key": "family-succession-and-governance",
-      "label": "家族企业继承与治理断裂",
-      "fullLabel": "家族企业继承与治理断裂",
-      "type": "theme",
-      "route": "themes/family-succession-and-governance",
-      "summary": "创始人家族、接班方式和旧利益安排，把企业从经营问题推成治理问题。",
+      "id": "model:succession-governance",
+      "key": "succession-governance",
+      "label": "继承治理模型",
+      "fullLabel": "继承治理模型",
+      "type": "model",
+      "route": "models/succession-governance",
+      "summary": "企业交班要提前把旧账、旧利益和旧工具处理成规则，光交头衔交不稳。",
       "status": null,
       "degree": 7
     },
@@ -4118,17 +4151,6 @@
       "degree": 7
     },
     {
-      "id": "episode:EP236",
-      "key": "EP236",
-      "label": "EP236",
-      "fullLabel": "EP236 · 人民币大升值！是什么原因？背后有什么逻辑？对普通人有什么影响？",
-      "type": "episode",
-      "route": "episodes/EP236",
-      "summary": "今年以来人民币对美元累计涨了 4.5% 以上，一度创下近三年新高。按课本上的利率平价，这波行情说不通。中国十年期国债收益率 1.63%，美国还在 5% 以上，利差倒挂约 350 个基点，人民币本该承压贬值。企业扎堆结汇是升值预期的产物，算不上源头。国内要靠低利率化债，利率加不上去，钱就有往外跑吃利息的动力，剩下的办法是让人民币每年稳步升值，正好抵掉利差。聪明钱看懂方向后从离岸市场抢跑，涨得比计划快，央行反过来给升值降温。对普通人来说，追涨杀跌是最大的误区。",
-      "status": "curated",
-      "degree": 7
-    },
-    {
       "id": "episode:EP239",
       "key": "EP239",
       "label": "EP239",
@@ -4224,17 +4246,6 @@
       "type": "theme",
       "route": "themes/homeland-and-civic-belonging",
       "summary": "祖籍、血缘和现在住的地方，哪一个才算故乡。一个人可以自己选，一个国家的领导人往往选不了。",
-      "status": null,
-      "degree": 6
-    },
-    {
-      "id": "model:succession-governance",
-      "key": "succession-governance",
-      "label": "继承治理模型",
-      "fullLabel": "继承治理模型",
-      "type": "model",
-      "route": "models/succession-governance",
-      "summary": "企业交班要提前把旧账、旧利益和旧工具处理成规则，光交头衔交不稳。",
       "status": null,
       "degree": 6
     },
@@ -4635,6 +4646,17 @@
       "degree": 6
     },
     {
+      "id": "episode:EP245",
+      "key": "EP245",
+      "label": "EP245",
+      "fullLabel": "EP245 · 马来西亚皇家空军沦为贩毒通道？3吨冰毒走军用航线，灰黑产业聚集大马？",
+      "type": "episode",
+      "route": "episodes/EP245",
+      "summary": "马来西亚警方查出一条用空军运输机运冰毒的线。从 2024 年 8 月起，团伙在雪兰莪的梳邦空军基地装货，走军机经纳闽和斗湖两个基地送到东马，再由海上转去菲律宾、印尼，两年多走了 21 次，总量约 3 吨，黑市价 1.56 亿令吉。11 月中旬收网，落网 18 人，八个是现役空军，首批六人被控死罪，安华说这形同叛国。十年前吉隆坡开放、包容，做的是正经商业和旅游。这两年高端 KTV 越开越大，做电诈、灰色贸易的人聚在这里。开放带来人和钱，边界守不住，利润够高时，灰色产业会一步步渗进军方系统。",
+      "status": "curated",
+      "degree": 6
+    },
+    {
       "id": "model:bounded-social-experiment",
       "key": "bounded-social-experiment",
       "label": "边界化社会试验",
@@ -4697,6 +4719,17 @@
       "type": "concept",
       "route": "concepts/manufactured-antagonism",
       "summary": "热度不够的时候，把人分成对立的两拨比做出好东西便宜得多，架子一搭，两边自己就吵起来，事件也就有了。",
+      "status": null,
+      "degree": 5
+    },
+    {
+      "id": "concept:legal-grey-zone",
+      "key": "legal-grey-zone",
+      "label": "法律灰区",
+      "fullLabel": "法律灰区",
+      "type": "concept",
+      "route": "concepts/legal-grey-zone",
+      "summary": "事情让人不舒服，事实和责任又分不清，制度还得给个说法的那块地方。",
       "status": null,
       "degree": 5
     },
@@ -4800,6 +4833,17 @@
       "degree": 5
     },
     {
+      "id": "concept:family-succession-fracture",
+      "key": "family-succession-fracture",
+      "label": "继承性断裂",
+      "fullLabel": "继承性断裂",
+      "type": "concept",
+      "route": "concepts/family-succession-fracture",
+      "summary": "创始人交棒前没把旧账、旧怨和利益结构理清，接班就从交棒变成脆断。",
+      "status": null,
+      "degree": 5
+    },
+    {
       "id": "theme:price-support-and-balance-sheet",
       "key": "price-support-and-balance-sheet",
       "label": "价格托底与账面维稳",
@@ -4807,6 +4851,17 @@
       "type": "theme",
       "route": "themes/price-support-and-balance-sheet",
       "summary": "房价和地价被各种办法托在账面上，银行的抵押物不减值，报表就过得去。代价是真实价格一直出不来。",
+      "status": null,
+      "degree": 5
+    },
+    {
+      "id": "concept:succession-vacuum",
+      "key": "succession-vacuum",
+      "label": "接班人真空",
+      "fullLabel": "接班人真空",
+      "type": "concept",
+      "route": "concepts/succession-vacuum",
+      "summary": "强人统治越久，越难允许真正二号人物成长，交棒时就越容易出现接班人真空。",
       "status": null,
       "degree": 5
     },
@@ -5229,17 +5284,6 @@
       "degree": 5
     },
     {
-      "id": "episode:EP245",
-      "key": "EP245",
-      "label": "EP245",
-      "fullLabel": "EP245 · 马来西亚皇家空军沦为贩毒通道？3吨冰毒走军用航线，灰黑产业聚集大马？",
-      "type": "episode",
-      "route": "episodes/EP245",
-      "summary": "马来西亚警方查出一条用空军运输机运冰毒的线。从 2024 年 8 月起，团伙在雪兰莪的梳邦空军基地装货，走军机经纳闽和斗湖两个基地送到东马，再由海上转去菲律宾、印尼，两年多走了 21 次，总量约 3 吨，黑市价 1.56 亿令吉。11 月中旬收网，落网 18 人，八个是现役空军，首批六人被控死罪，安华说这形同叛国。十年前吉隆坡开放、包容，做的是正经商业和旅游。这两年高端 KTV 越开越大，做电诈、灰色贸易的人聚在这里。开放带来人和钱，边界守不住，利润够高时，灰色产业会一步步渗进军方系统。",
-      "status": "curated",
-      "degree": 5
-    },
-    {
       "id": "theme:liquor-financialization-and-table-culture",
       "key": "liquor-financialization-and-table-culture",
       "label": "白酒金融化与餐桌秩序",
@@ -5324,17 +5368,6 @@
       "type": "concept",
       "route": "concepts/moral-interpretive-authority",
       "summary": "一个群体自认有资格替他人和外部事物定义意义、判定对错，把别人收编进自己的叙事里。",
-      "status": null,
-      "degree": 4
-    },
-    {
-      "id": "concept:legal-grey-zone",
-      "key": "legal-grey-zone",
-      "label": "法律灰区",
-      "fullLabel": "法律灰区",
-      "type": "concept",
-      "route": "concepts/legal-grey-zone",
-      "summary": "事情让人不舒服，事实和责任又分不清，制度还得给个说法的那块地方。",
       "status": null,
       "degree": 4
     },
@@ -5438,17 +5471,6 @@
       "degree": 4
     },
     {
-      "id": "concept:family-succession-fracture",
-      "key": "family-succession-fracture",
-      "label": "继承性断裂",
-      "fullLabel": "继承性断裂",
-      "type": "concept",
-      "route": "concepts/family-succession-fracture",
-      "summary": "创始人交棒前没把旧账、旧怨和利益结构理清，接班就从交棒变成脆断。",
-      "status": null,
-      "degree": 4
-    },
-    {
       "id": "person:jia-guolong",
       "key": "jia-guolong",
       "label": "贾国龙",
@@ -5467,17 +5489,6 @@
       "type": "concept",
       "route": "concepts/signal-price-distortion",
       "summary": "价格本应用来传递供需信息，若被流量、叙事或行政力量改写，就会误导生产和消费。",
-      "status": null,
-      "degree": 4
-    },
-    {
-      "id": "concept:succession-vacuum",
-      "key": "succession-vacuum",
-      "label": "接班人真空",
-      "fullLabel": "接班人真空",
-      "type": "concept",
-      "route": "concepts/succession-vacuum",
-      "summary": "强人统治越久，越难允许真正二号人物成长，交棒时就越容易出现接班人真空。",
       "status": null,
       "degree": 4
     },
@@ -6171,6 +6182,17 @@
       "type": "person",
       "route": "people/hu-chenfeng",
       "summary": "户晨风是中国网络直播博主，「苹果人」「安卓人」的说法出自他，2025 年 9 月被全网封禁。EP005、EP006 拿他的永久封禁对照张雪峰的暂封，EP032 把他的说法归进民间三论。",
+      "status": null,
+      "degree": 3
+    },
+    {
+      "id": "concept:gray-compute-network",
+      "key": "gray-compute-network",
+      "label": "灰色算力网络",
+      "fullLabel": "灰色算力网络",
+      "type": "concept",
+      "route": "concepts/gray-compute-network",
+      "summary": "高端芯片被管制挡住以后，在东南亚由开发商、中间商、分销商和资金方接力完成的一条绕道供应链。",
       "status": null,
       "degree": 3
     },
@@ -6897,17 +6919,6 @@
       "type": "concept",
       "route": "concepts/gray-layoff",
       "summary": "不走裁员程序，用调岗、降薪、羞辱和恐吓逼员工自己签字走人，赔偿和违法记录一起清零。",
-      "status": null,
-      "degree": 2
-    },
-    {
-      "id": "concept:gray-compute-network",
-      "key": "gray-compute-network",
-      "label": "灰色算力网络",
-      "fullLabel": "灰色算力网络",
-      "type": "concept",
-      "route": "concepts/gray-compute-network",
-      "summary": "高端芯片被管制挡住以后，在东南亚由开发商、中间商、分销商和资金方接力完成的一条绕道供应链。",
       "status": null,
       "degree": 2
     },
@@ -24867,6 +24878,116 @@
     {
       "source": "live:LIVE062",
       "target": "theme:family-control-and-aesthetic-decline",
+      "kind": "live-theme"
+    },
+    {
+      "source": "live:LIVE063",
+      "target": "episode:EP161",
+      "kind": "live-episode"
+    },
+    {
+      "source": "live:LIVE063",
+      "target": "episode:EP136",
+      "kind": "live-episode"
+    },
+    {
+      "source": "live:LIVE063",
+      "target": "episode:EP238",
+      "kind": "live-episode"
+    },
+    {
+      "source": "live:LIVE063",
+      "target": "episode:EP245",
+      "kind": "live-episode"
+    },
+    {
+      "source": "live:LIVE063",
+      "target": "episode:EP244",
+      "kind": "live-episode"
+    },
+    {
+      "source": "live:LIVE063",
+      "target": "episode:EP236",
+      "kind": "live-episode"
+    },
+    {
+      "source": "live:LIVE063",
+      "target": "episode:EP194",
+      "kind": "live-episode"
+    },
+    {
+      "source": "live:LIVE063",
+      "target": "episode:EP078",
+      "kind": "live-episode"
+    },
+    {
+      "source": "live:LIVE063",
+      "target": "episode:EP126",
+      "kind": "live-episode"
+    },
+    {
+      "source": "live:LIVE063",
+      "target": "episode:EP188",
+      "kind": "live-episode"
+    },
+    {
+      "source": "live:LIVE063",
+      "target": "episode:EP240",
+      "kind": "live-episode"
+    },
+    {
+      "source": "live:LIVE063",
+      "target": "concept:gray-oil-network",
+      "kind": "live-concept"
+    },
+    {
+      "source": "live:LIVE063",
+      "target": "concept:gray-compute-network",
+      "kind": "live-concept"
+    },
+    {
+      "source": "live:LIVE063",
+      "target": "concept:legal-grey-zone",
+      "kind": "live-concept"
+    },
+    {
+      "source": "live:LIVE063",
+      "target": "concept:family-succession-fracture",
+      "kind": "live-concept"
+    },
+    {
+      "source": "live:LIVE063",
+      "target": "concept:succession-vacuum",
+      "kind": "live-concept"
+    },
+    {
+      "source": "live:LIVE063",
+      "target": "model:sanction-parallel-market",
+      "kind": "live-model"
+    },
+    {
+      "source": "live:LIVE063",
+      "target": "model:wall-and-gray-trade-crackdown",
+      "kind": "live-model"
+    },
+    {
+      "source": "live:LIVE063",
+      "target": "model:succession-governance",
+      "kind": "live-model"
+    },
+    {
+      "source": "live:LIVE063",
+      "target": "theme:dollar-system-and-gray-trade",
+      "kind": "live-theme"
+    },
+    {
+      "source": "live:LIVE063",
+      "target": "theme:family-succession-and-governance",
+      "kind": "live-theme"
+    },
+    {
+      "source": "live:LIVE063",
+      "target": "theme:founder-power-and-feedback",
       "kind": "live-theme"
     },
     {
