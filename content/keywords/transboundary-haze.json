@@ -1,0 +1,84 @@
+{
+  "id": "transboundary-haze",
+  "name": "跨境烟霾",
+  "kind": "event",
+  "asOf": "2026-12-06",
+  "aliases": [
+    "烟霾",
+    "东南亚烟霾",
+    "印尼烟霾"
+  ],
+  "sources": [
+    {
+      "title": "Singapore pollution spikes, East Timor shuts schools as Indonesia wildfire haze intensifies - Interaksyon 2026-10-15",
+      "url": "https://interaksyon.philstar.com/politics-issues/2026/10/15/320574/singapore-pollution-east-timor-schools-indonesia-wildfire-haze-intensifies/",
+      "note": "核对 10 月 14 日新加坡西部空气污染指数到很高一档、东帝汶停课。"
+    },
+    {
+      "title": "Singapore rolls out haze subsidies as Malaysia extends school closures - The Jakarta Post 2026-10-12",
+      "url": "https://www.thejakartapost.com/world/2026/10/12/singapore-rolls-out-haze-subsidies-as-malaysia-extends-school-closures",
+      "note": "核对新加坡重启烟霾看病补贴，上一次启动是 2015 年。"
+    },
+    {
+      "title": "Haze caused by many factors, but repeat of 2015 crisis unlikely - The Star 2026-09-03",
+      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/09/03/haze-caused-by-many-factors-but-repeat-of-2015-crisis-unlikely-due-to-later-onset-of-el-nino-singapore-experts",
+      "note": "核对厄尔尼诺拉长旱季、专家认为火情规模不及 2015 年。"
+    },
+    {
+      "title": "Indonesia cuts gas to Singapore amid Borneo, Sumatra wildfire haze - SCMP 2026-10",
+      "url": "https://www.scmp.com/news/asia/southeast-asia/article/3372025/indonesia-cuts-gas-singapore-amid-borneo-sumatra-wildfire-haze",
+      "note": "核对印尼在烟霾争执期间削减对新加坡供气。"
+    }
+  ],
+  "summary": "跨境烟霾指印尼苏门答腊、加里曼丹烧林烧芭引起的烟雾飘到新加坡、马来西亚等邻国。2026 年秋天这一轮是十多年来最重的，EP246 拿它看邻国之间一桩环境争执，怎样牵连到能源供应。",
+  "description": "每到旱季，印尼苏门答腊和加里曼丹的泥炭地、种植园烧荒起火，烟雾随季风飘向新加坡、马来西亚，严重时远到泰国南部和东帝汶。1997 年和 2015 年是有记录以来最重的两次。东盟 2002 年签了跨境烟霾污染协定，印尼 2014 年才批准。\n\n2026 年厄尔尼诺拉长了旱季，10 月中旬新加坡西部空气污染到很高一档，政府重启了 2015 年以来没用过的烟霾看病补贴，马来西亚多地停课。当地报道称这是十多年来最重的一次，火情规模仍小于 2015 年。",
+  "conflictNotes": [
+    "烧荒是种植园和小农最便宜的清地办法，起火在印尼境内，代价却由邻国的居民承担，谁来管、谁来赔一直扯不清。",
+    "印尼一方常强调没有烟霾的日子里自己给周边送去了好空气，2015 年时任副总统卡拉就这么说过，邻国听来是不认账。",
+    "2026 年这一轮争执中，印尼削减了输往新加坡的天然气，官方说是国内需要，外界把它和烟霾争执联系在一起。"
+  ],
+  "programAssociations": [
+    {
+      "title": "从烟霾吵到断气",
+      "episodes": [
+        "EP246"
+      ],
+      "note": "EP246 讲印尼官员在烟霾争议中说起送氧气，话怎么听都不对劲，紧接着印尼就削减了对新加坡的供气。新加坡把供气当商业合同问题处理，同时持续施压，要求印尼拿出管用的治理方案。节目用这件事说明，地理上搬不走的邻居，同样不会永远友善。"
+    }
+  ],
+  "aftermathNotes": [
+    "新加坡重启烟霾看病补贴，学校和户外活动按空气指数调整，普通人的日常被打乱。",
+    "烟霾的争执牵连到了能源，印尼削减供气，新加坡提前分散气源的布局这次派上了用场。",
+    "东盟跨境烟霾协定没有强制力，火点年年有，治理还得靠印尼自己执法。"
+  ],
+  "signalNotes": [
+    "看到厄尔尼诺年和旱季拉长的消息时，往往意味着这一年的烟霾会更重，新马的空气指数和停课通知会跟着出来。",
+    "烟霾期间两国官员隔空喊话，常常牵出种植园企业的归属，有的公司注册在新加坡或马来西亚，责任就变得更难分。",
+    "这类讨论通常会延伸到邻国关系，看一个国家在环境争执里会不会动用别的筹码，比如能源和贸易。"
+  ],
+  "extensionNotes": [
+    {
+      "title": "印尼",
+      "note": "火点和执法都在印尼，它的内部治理决定烟霾能不能被管住。"
+    },
+    {
+      "title": "供应冗余",
+      "note": "烟霾争执中的减气没伤到新加坡，靠的是提前分散的气源。"
+    },
+    {
+      "title": "东南亚",
+      "note": "烟霾是东盟内部少数真正跨国的公共问题，各国能不能一起管住它，看得出区域合作有多少实际能力。"
+    }
+  ],
+  "relatedKeywords": [
+    "印尼",
+    "新加坡",
+    "东南亚"
+  ],
+  "episodes": [
+    {
+      "id": "EP246",
+      "note": "十多年来最重的一次烟霾压到新加坡和吉隆坡，争执中印尼官员说起送氧气，随后削减了对新加坡的供气。"
+    }
+  ]
+}

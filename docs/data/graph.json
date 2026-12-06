@@ -2,14 +2,14 @@
   "meta": {
     "title": "颖响力知识图谱",
     "subtitle": "节目、概念、模型、人物、主题之间的可视化连接网络",
-    "nodeCount": 819,
-    "linkCount": 3212,
+    "nodeCount": 821,
+    "linkCount": 3219,
     "typeCounts": {
       "model": 86,
-      "concept": 267,
+      "concept": 268,
       "live": 64,
       "theme": 92,
-      "episode": 245,
+      "episode": 246,
       "person": 65
     }
   },
@@ -92,6 +92,17 @@
       "degree": 33
     },
     {
+      "id": "theme:singapore-and-small-state-survival",
+      "key": "singapore-and-small-state-survival",
+      "label": "新加坡与小国生存术",
+      "fullLabel": "新加坡与小国生存术",
+      "type": "theme",
+      "route": "themes/singapore-and-small-state-survival",
+      "summary": "讨论新加坡如何把规则、海峡、人才和谨慎外交组合成一套小国长期生存方法。",
+      "status": null,
+      "degree": 31
+    },
+    {
       "id": "live:LIVE004",
       "key": "LIVE004",
       "label": "LIVE004",
@@ -132,17 +143,6 @@
       "type": "theme",
       "route": "themes/narrative-speculation-and-retail-traps",
       "summary": "价格先靠故事推高，先进场的人在高点退出，普通人带着积蓄最后接手。",
-      "status": null,
-      "degree": 30
-    },
-    {
-      "id": "theme:singapore-and-small-state-survival",
-      "key": "singapore-and-small-state-survival",
-      "label": "新加坡与小国生存术",
-      "fullLabel": "新加坡与小国生存术",
-      "type": "theme",
-      "route": "themes/singapore-and-small-state-survival",
-      "summary": "讨论新加坡如何把规则、海峡、人才和谨慎外交组合成一套小国长期生存方法。",
       "status": null,
       "degree": 30
     },
@@ -422,6 +422,17 @@
       "degree": 24
     },
     {
+      "id": "concept:chokepoint-leverage",
+      "key": "chokepoint-leverage",
+      "label": "咽喉杠杆",
+      "fullLabel": "咽喉杠杆",
+      "type": "concept",
+      "route": "concepts/chokepoint-leverage",
+      "summary": "控制海峡、运河和关键通道的人，往往能把地理位置转化成定价权、通行权和规则权。",
+      "status": null,
+      "degree": 24
+    },
+    {
       "id": "episode:EP136",
       "key": "EP136",
       "label": "EP136",
@@ -530,17 +541,6 @@
       "summary": "南京按分摊的地来算，一套高层公寓落到地面上只有零点六平米。",
       "status": "published",
       "degree": 24
-    },
-    {
-      "id": "concept:chokepoint-leverage",
-      "key": "chokepoint-leverage",
-      "label": "咽喉杠杆",
-      "fullLabel": "咽喉杠杆",
-      "type": "concept",
-      "route": "concepts/chokepoint-leverage",
-      "summary": "控制海峡、运河和关键通道的人，往往能把地理位置转化成定价权、通行权和规则权。",
-      "status": null,
-      "degree": 23
     },
     {
       "id": "live:LIVE034",
@@ -741,6 +741,17 @@
       "degree": 21
     },
     {
+      "id": "theme:southeast-asia-fragmentation-and-bloc-competition",
+      "key": "southeast-asia-fragmentation-and-bloc-competition",
+      "label": "东南亚裂变与集团竞争",
+      "fullLabel": "东南亚裂变与集团竞争",
+      "type": "theme",
+      "route": "themes/southeast-asia-fragmentation-and-bloc-competition",
+      "summary": "讨论东南亚如何从缓冲地带变成各方拉扯、重新站队和内部裂变并行发生的高风险区域。",
+      "status": null,
+      "degree": 20
+    },
+    {
       "id": "theme:real-estate-deleveraging",
       "key": "real-estate-deleveraging",
       "label": "房地产去杠杆与风险出清",
@@ -805,17 +816,6 @@
       "summary": "跟伊朗说用钴结算，对方不知道钴是什么。说黄金，大字不识的军头也知道值钱。",
       "status": "curated",
       "degree": 20
-    },
-    {
-      "id": "theme:southeast-asia-fragmentation-and-bloc-competition",
-      "key": "southeast-asia-fragmentation-and-bloc-competition",
-      "label": "东南亚裂变与集团竞争",
-      "fullLabel": "东南亚裂变与集团竞争",
-      "type": "theme",
-      "route": "themes/southeast-asia-fragmentation-and-bloc-competition",
-      "summary": "讨论东南亚如何从缓冲地带变成各方拉扯、重新站队和内部裂变并行发生的高风险区域。",
-      "status": null,
-      "degree": 19
     },
     {
       "id": "concept:pan-institutional-middle-class",
@@ -1368,6 +1368,17 @@
       "degree": 14
     },
     {
+      "id": "model:rule-anchored-small-state-model",
+      "key": "rule-anchored-small-state-model",
+      "label": "规则锚定型小国生存",
+      "fullLabel": "规则锚定型小国生存",
+      "type": "model",
+      "route": "models/rule-anchored-small-state-model",
+      "summary": "小国要长期活下来，靠的是规则信誉、理性的政府和看得见的自我约束，地理上的好运气只是起点。",
+      "status": null,
+      "degree": 14
+    },
+    {
       "id": "theme:institutional-middle-class-and-social-mobility",
       "key": "institutional-middle-class-and-social-mobility",
       "label": "体制化中产与社会流动",
@@ -1551,17 +1562,6 @@
       "type": "theme",
       "route": "themes/founder-power-and-feedback",
       "summary": "创始人权力太强时，企业内部还剩多少真话，出了错谁能让老板听见。",
-      "status": null,
-      "degree": 13
-    },
-    {
-      "id": "model:rule-anchored-small-state-model",
-      "key": "rule-anchored-small-state-model",
-      "label": "规则锚定型小国生存",
-      "fullLabel": "规则锚定型小国生存",
-      "type": "model",
-      "route": "models/rule-anchored-small-state-model",
-      "summary": "小国要长期活下来，靠的是规则信誉、理性的政府和看得见的自我约束，地理上的好运气只是起点。",
       "status": null,
       "degree": 13
     },
@@ -2248,6 +2248,17 @@
       "degree": 10
     },
     {
+      "id": "person:lee-kuan-yew",
+      "key": "lee-kuan-yew",
+      "label": "李光耀",
+      "fullLabel": "李光耀",
+      "type": "person",
+      "route": "people/lee-kuan-yew",
+      "summary": "李光耀是新加坡首任总理，1959 年到 1990 年在任，2015 年去世。十期节目和直播拿他解释新加坡为什么能成：多元立国、苏州工业园区、冷气化和提前规划。",
+      "status": null,
+      "degree": 10
+    },
+    {
       "id": "model:regional-denial-model",
       "key": "regional-denial-model",
       "label": "区域拒止模型",
@@ -2530,17 +2541,6 @@
       "type": "theme",
       "route": "themes/exam-centered-education-and-person-formation",
       "summary": "学校和家庭围着考试转，把孩子塑造成服从分数和权威的人。",
-      "status": null,
-      "degree": 9
-    },
-    {
-      "id": "person:lee-kuan-yew",
-      "key": "lee-kuan-yew",
-      "label": "李光耀",
-      "fullLabel": "李光耀",
-      "type": "person",
-      "route": "people/lee-kuan-yew",
-      "summary": "李光耀是新加坡首任总理，1959 年到 1990 年在任，2015 年去世。十期节目和直播拿他解释新加坡为什么能成：多元立国、苏州工业园区、冷气化和提前规划。",
       "status": null,
       "degree": 9
     },
@@ -3025,6 +3025,17 @@
       "type": "model",
       "route": "models/black-box-assetization",
       "summary": "把本来难以估值、难以穿透甚至本该暴露风险的东西，装进平台、基金或体外结构里，重新包装成可融资、可讲故事、可继续吸钱的资产。",
+      "status": null,
+      "degree": 8
+    },
+    {
+      "id": "person:lawrence-wong",
+      "key": "lawrence-wong",
+      "label": "黄循财",
+      "fullLabel": "黄循财",
+      "type": "person",
+      "route": "people/lawrence-wong",
+      "summary": "黄循财是新加坡第四任总理兼财政部长，2024 年 5 月就任。节目多期借他讲新加坡的对外站位、国家身份、国家信用和执政安排。",
       "status": null,
       "degree": 8
     },
@@ -3689,17 +3700,6 @@
       "degree": 7
     },
     {
-      "id": "person:lawrence-wong",
-      "key": "lawrence-wong",
-      "label": "黄循财",
-      "fullLabel": "黄循财",
-      "type": "person",
-      "route": "people/lawrence-wong",
-      "summary": "黄循财是新加坡第四任总理兼财政部长，2024 年 5 月就任。节目多期借他讲新加坡的对外站位、国家身份、国家信用和执政安排。",
-      "status": null,
-      "degree": 7
-    },
-    {
       "id": "concept:technical-shortcut",
       "key": "technical-shortcut",
       "label": "技术捷径",
@@ -4158,6 +4158,17 @@
       "type": "episode",
       "route": "episodes/EP239",
       "summary": "11 月 12 日，印尼副总统吉布兰辞职，起因是法院认定他参选时交的高中学历证明不合要求。他是前总统佐科的长子。2024 年佐科把两次败给自己的普拉博沃推上总统位，再把儿子放进副总统的位子，两派靠这笔交易结成联盟。普拉博沃上台后一点点换掉佐科的班底，压缩新首都的预算，11 月初又以窃听罪名抓了佐科的心腹、前警察总长利斯蒂约，学历风波里始终不出声。辞职是两派摊牌的结果。军队借修法重回民事机构，印尼在一步步集权，新加坡、马来西亚和东盟都得重新算风险。",
+      "status": "curated",
+      "degree": 7
+    },
+    {
+      "id": "episode:EP246",
+      "key": "EP246",
+      "label": "EP246",
+      "fullLabel": "EP246 · 新加坡连遇两大坎，李光耀的告诫应验了！没有永远的伙伴？",
+      "type": "episode",
+      "route": "episodes/EP246",
+      "summary": "新加坡最近接连碰上两件事。美国贸易代表办公室以结构性产能过剩为由，提议对新加坡出口加征最高 20% 的关税，谈成新协议才可能降到 10%，报告还点名公积金压低了家庭消费，可按新加坡的统计，2025 年美国对新加坡有 330 亿美元顺差。另一边，印尼烟霾是十多年来最重的一次，争执还没平，印尼就削减了输往新加坡的天然气。两件事都应了李光耀当年那句告诫，别天真地以为邻国和伙伴会永远友善。新加坡关不上门，只能把安全押在自己提前备好的缓冲上。",
       "status": "curated",
       "degree": 7
     },
@@ -7887,6 +7898,17 @@
       "type": "concept",
       "route": "concepts/wage-consumption-loop",
       "summary": "工人的工资同时是企业的成本和市场的购买力，收入涨上去，买东西的人才多起来。",
+      "status": null,
+      "degree": 1
+    },
+    {
+      "id": "concept:supply-redundancy",
+      "key": "supply-redundancy",
+      "label": "供应冗余",
+      "fullLabel": "供应冗余",
+      "type": "concept",
+      "route": "concepts/supply-redundancy",
+      "summary": "关键物资不押在一个来源上，平时多花一点钱留出第二、第三条路，任何一家断供或施压，都只伤皮毛。",
       "status": null,
       "degree": 1
     },
@@ -17913,6 +17935,41 @@
     {
       "source": "episode:EP245",
       "target": "theme:urban-civilization-and-cultural-depth",
+      "kind": "episode-theme"
+    },
+    {
+      "source": "episode:EP246",
+      "target": "concept:supply-redundancy",
+      "kind": "episode-concept"
+    },
+    {
+      "source": "episode:EP246",
+      "target": "concept:chokepoint-leverage",
+      "kind": "episode-concept"
+    },
+    {
+      "source": "episode:EP246",
+      "target": "model:rule-anchored-small-state-model",
+      "kind": "episode-model"
+    },
+    {
+      "source": "episode:EP246",
+      "target": "person:lee-kuan-yew",
+      "kind": "episode-person"
+    },
+    {
+      "source": "episode:EP246",
+      "target": "person:lawrence-wong",
+      "kind": "episode-person"
+    },
+    {
+      "source": "episode:EP246",
+      "target": "theme:singapore-and-small-state-survival",
+      "kind": "episode-theme"
+    },
+    {
+      "source": "episode:EP246",
+      "target": "theme:southeast-asia-fragmentation-and-bloc-competition",
       "kind": "episode-theme"
     },
     {
