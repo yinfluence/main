@@ -2,12 +2,12 @@
   "meta": {
     "title": "颖响力知识图谱",
     "subtitle": "节目、概念、模型、人物、主题之间的可视化连接网络",
-    "nodeCount": 824,
-    "linkCount": 3223,
+    "nodeCount": 825,
+    "linkCount": 3240,
     "typeCounts": {
       "model": 87,
       "concept": 269,
-      "live": 64,
+      "live": 65,
       "theme": 92,
       "episode": 247,
       "person": 65
@@ -92,6 +92,17 @@
       "degree": 33
     },
     {
+      "id": "theme:narrative-speculation-and-retail-traps",
+      "key": "narrative-speculation-and-retail-traps",
+      "label": "投资叙事与散户陷阱",
+      "fullLabel": "投资叙事与散户陷阱",
+      "type": "theme",
+      "route": "themes/narrative-speculation-and-retail-traps",
+      "summary": "价格先靠故事推高，先进场的人在高点退出，普通人带着积蓄最后接手。",
+      "status": null,
+      "degree": 31
+    },
+    {
       "id": "theme:singapore-and-small-state-survival",
       "key": "singapore-and-small-state-survival",
       "label": "新加坡与小国生存术",
@@ -134,17 +145,6 @@
       "summary": "空调打不开，扶手箱打不开，导航没了，得把护照行驶证传回国内等对方放行。",
       "status": "curated",
       "degree": 31
-    },
-    {
-      "id": "theme:narrative-speculation-and-retail-traps",
-      "key": "narrative-speculation-and-retail-traps",
-      "label": "投资叙事与散户陷阱",
-      "fullLabel": "投资叙事与散户陷阱",
-      "type": "theme",
-      "route": "themes/narrative-speculation-and-retail-traps",
-      "summary": "价格先靠故事推高，先进场的人在高点退出，普通人带着积蓄最后接手。",
-      "status": null,
-      "degree": 30
     },
     {
       "id": "live:LIVE033",
@@ -1082,6 +1082,17 @@
       "degree": 17
     },
     {
+      "id": "live:LIVE065",
+      "key": "LIVE065",
+      "label": "LIVE065",
+      "fullLabel": "LIVE065 · 60个高管向他汇报，却说不知道芯片卖给谁？拆解黄仁勋国会质询：真正的大雷不在英伟达！",
+      "type": "live",
+      "route": "lives/LIVE065",
+      "summary": "秘书团里每个人都要背调，身边那位却说不知道她有没有丈夫。",
+      "status": "published",
+      "degree": 17
+    },
+    {
       "id": "theme:maritime-chokepoints-and-route-order",
       "key": "maritime-chokepoints-and-route-order",
       "label": "海峡命门与航运秩序",
@@ -1357,6 +1368,17 @@
       "degree": 15
     },
     {
+      "id": "theme:founder-power-and-feedback",
+      "key": "founder-power-and-feedback",
+      "label": "创始人权力与组织反馈",
+      "fullLabel": "创始人权力与组织反馈",
+      "type": "theme",
+      "route": "themes/founder-power-and-feedback",
+      "summary": "创始人权力太强时，企业内部还剩多少真话，出了错谁能让老板听见。",
+      "status": null,
+      "degree": 14
+    },
+    {
       "id": "theme:planned-systems-and-innovation",
       "key": "planned-systems-and-innovation",
       "label": "大计划体制与创新约束",
@@ -1555,15 +1577,15 @@
       "degree": 14
     },
     {
-      "id": "theme:founder-power-and-feedback",
-      "key": "founder-power-and-feedback",
-      "label": "创始人权力与组织反馈",
-      "fullLabel": "创始人权力与组织反馈",
-      "type": "theme",
-      "route": "themes/founder-power-and-feedback",
-      "summary": "创始人权力太强时，企业内部还剩多少真话，出了错谁能让老板听见。",
-      "status": null,
-      "degree": 13
+      "id": "episode:EP240",
+      "key": "EP240",
+      "label": "EP240",
+      "fullLabel": "EP240 · 14天吓走黄仁勋：多米诺骨牌已倒，下一场金融危机要来？",
+      "type": "episode",
+      "route": "episodes/EP240",
+      "summary": "10 月 29 日纽约时报披露黄仁勋的一段私情牵涉国家安全，14 天后他辞去英伟达首席执行官、总裁和董事的全部职务，几天里英伟达市值蒸发超过六千亿美元。说美国人容不下华人站不住，他出道那天就是华人。他自己也不干净，跟一家小公司做了四十多亿美元的生意，又被曝和下属有恋情。推他下台的是几拨各有算盘的人，鹰派政客、做空的华尔街、怕吃官司的董事会、要上市的 Anthropic，每家推一把。更大的风险在后面，算力是借债堆起来的，芯片和机房又是抵押物，估值一打折，可能顺着次贷那条路传到银行和普通人身上。",
+      "status": "curated",
+      "degree": 14
     },
     {
       "id": "concept:time-asymmetry",
@@ -1694,17 +1716,6 @@
       "type": "episode",
       "route": "episodes/EP225",
       "summary": "2026 年 10 月 8 日，懂车帝发布一段测试，三台尊界 V800 连续急刹，刹车踏板支架在第二到第四脚之间全部断裂。尊界是华为系最贵的一档车，厂家回应说标准比国标还严，给已交车的用户免费升级。车断了照样有人买，因为很多人买的是圈子里的身份，车本身倒在其次。支架为什么会断，要看钱往哪里流。华为把利润留在自己手里，生产层层外包，配件厂的账期被拖到几个月甚至大半年，越贵的车配件越没人用心。人人想走捷径的时候，这样的车最好卖。",
-      "status": "curated",
-      "degree": 13
-    },
-    {
-      "id": "episode:EP240",
-      "key": "EP240",
-      "label": "EP240",
-      "fullLabel": "EP240 · 14天吓走黄仁勋：多米诺骨牌已倒，下一场金融危机要来？",
-      "type": "episode",
-      "route": "episodes/EP240",
-      "summary": "10 月 29 日纽约时报披露黄仁勋的一段私情牵涉国家安全，14 天后他辞去英伟达首席执行官、总裁和董事的全部职务，几天里英伟达市值蒸发超过六千亿美元。说美国人容不下华人站不住，他出道那天就是华人。他自己也不干净，跟一家小公司做了四十多亿美元的生意，又被曝和下属有恋情。推他下台的是几拨各有算盘的人，鹰派政客、做空的华尔街、怕吃官司的董事会、要上市的 Anthropic，每家推一把。更大的风险在后面，算力是借债堆起来的，芯片和机房又是抵押物，估值一打折，可能顺着次贷那条路传到银行和普通人身上。",
       "status": "curated",
       "degree": 13
     },
@@ -2006,6 +2017,17 @@
       "degree": 12
     },
     {
+      "id": "episode:EP238",
+      "key": "EP238",
+      "label": "EP238",
+      "fullLabel": "EP238 · 郎有情妾有意，黄仁勋风波到底是床上那点事，还是生意那盘棋？",
+      "type": "episode",
+      "route": "episodes/EP238",
+      "summary": "黄仁勋承认婚外情，对方黄女士所在的公司被指帮人绕开出口管制，把英伟达芯片转进中国。网上多把它当桃色新闻，笑搞技术的没见过世面。可他是工程师加销售出身，三十年满世界跑客户、陪酒局，把濒临倒闭的公司做到万亿市值，不会栽在新鲜感上。这件事是郎有情妾有意，他要市场份额，对方有东南亚的灰色中转渠道，私交是给合作上的保险，出了事还能说自己被蒙在鼓里。国会已经要他闭门说明，最可能的结局是罚钱立规矩，人留下，权力收窄。",
+      "status": "curated",
+      "degree": 12
+    },
+    {
       "id": "live:LIVE053",
       "key": "LIVE053",
       "label": "LIVE053",
@@ -2204,13 +2226,13 @@
       "degree": 11
     },
     {
-      "id": "episode:EP238",
-      "key": "EP238",
-      "label": "EP238",
-      "fullLabel": "EP238 · 郎有情妾有意，黄仁勋风波到底是床上那点事，还是生意那盘棋？",
+      "id": "episode:EP237",
+      "key": "EP237",
+      "label": "EP237",
+      "fullLabel": "EP237 · AI 股史诗级暴跌！是倒车接人，还是车彻底坏了？",
       "type": "episode",
-      "route": "episodes/EP238",
-      "summary": "黄仁勋承认婚外情，对方黄女士所在的公司被指帮人绕开出口管制，把英伟达芯片转进中国。网上多把它当桃色新闻，笑搞技术的没见过世面。可他是工程师加销售出身，三十年满世界跑客户、陪酒局，把濒临倒闭的公司做到万亿市值，不会栽在新鲜感上。这件事是郎有情妾有意，他要市场份额，对方有东南亚的灰色中转渠道，私交是给合作上的保险，出了事还能说自己被蒙在鼓里。国会已经要他闭门说明，最可能的结局是罚钱立规矩，人留下，权力收窄。",
+      "route": "episodes/EP237",
+      "summary": "11 月 5 日费城半导体指数单日跌了 12.25%，是 2020 年 3 月以来最大的单日跌幅，第二天日本、韩国股市跟着大跌。市场上流行三种说法，AI 泡沫彻底破了，美国人集体反对 AI，选举前后资金砸坑、跌完还会涨回去，三种都没说到点上。跌得最深的是数据中心、芯片和供电散热这些重资产，做模型和应用的公司只跌了几个点。真正的毛病在钱的来路，算力基建拿长期合同做抵押，走表外融资层层加杠杆，跟当年的次贷是同一个配方。短期也许有反弹，现在全力杀进去要小心，活下来比赚快钱要紧。",
       "status": "curated",
       "degree": 11
     },
@@ -2336,6 +2358,17 @@
       "degree": 10
     },
     {
+      "id": "concept:organizational-silence",
+      "key": "organizational-silence",
+      "label": "组织失声",
+      "fullLabel": "组织失声",
+      "type": "concept",
+      "route": "concepts/organizational-silence",
+      "summary": "组织里知道问题的人不再开口，都等着权威表态，错误就没人去改。",
+      "status": null,
+      "degree": 10
+    },
+    {
       "id": "episode:EP041",
       "key": "EP041",
       "label": "EP041",
@@ -2453,17 +2486,6 @@
       "type": "episode",
       "route": "episodes/EP229",
       "summary": "2026 年 10 月 15 日，特斯拉在得州 SpaceX 的场地发布新一代 Roadster，车顺着坡道倒挂，再靠喷气翻转腾空落地。就在前一天，国内还在吵尊界刹车踏板支架断裂，车企比的是续航、屏幕，还有车里能不能装下床和马桶。两边放在一起，一边还在演武侠，一边已经开进了《回到未来》，差的是做事的方式。这边默认市场就这么大，在固定的地盘里抢份额，那边几家公司共用同一套技术，互相输血、一起长大。拿能不能上牌、能飞几秒去评判它，用的还是旧世界的规则。",
-      "status": "curated",
-      "degree": 10
-    },
-    {
-      "id": "episode:EP237",
-      "key": "EP237",
-      "label": "EP237",
-      "fullLabel": "EP237 · AI 股史诗级暴跌！是倒车接人，还是车彻底坏了？",
-      "type": "episode",
-      "route": "episodes/EP237",
-      "summary": "11 月 5 日费城半导体指数单日跌了 12.25%，是 2020 年 3 月以来最大的单日跌幅，第二天日本、韩国股市跟着大跌。市场上流行三种说法，AI 泡沫彻底破了，美国人集体反对 AI，选举前后资金砸坑、跌完还会涨回去，三种都没说到点上。跌得最深的是数据中心、芯片和供电散热这些重资产，做模型和应用的公司只跌了几个点。真正的毛病在钱的来路，算力基建拿长期合同做抵押，走表外融资层层加杠杆，跟当年的次贷是同一个配方。短期也许有反弹，现在全力杀进去要小心，活下来比赚快钱要紧。",
       "status": "curated",
       "degree": 10
     },
@@ -2651,17 +2673,6 @@
       "type": "concept",
       "route": "concepts/balance-sheet-support",
       "summary": "通过维持估值、价格和名义成交，先保住报表与抵押体系，再把真实压力向后延。",
-      "status": null,
-      "degree": 9
-    },
-    {
-      "id": "concept:organizational-silence",
-      "key": "organizational-silence",
-      "label": "组织失声",
-      "fullLabel": "组织失声",
-      "type": "concept",
-      "route": "concepts/organizational-silence",
-      "summary": "组织里知道问题的人不再开口，都等着权威表态，错误就没人去改。",
       "status": null,
       "degree": 9
     },
@@ -2908,6 +2919,17 @@
       "degree": 9
     },
     {
+      "id": "episode:EP215",
+      "key": "EP215",
+      "label": "EP215",
+      "fullLabel": "EP215 · 衡水中学模式是怎么“破灭”的？当教育没了爱，只剩利益与外包！",
+      "type": "episode",
+      "route": "episodes/EP215",
+      "summary": "衡水中学系考上清华北大的人数从最高时的两百多人掉到四十多人，外界第一反应是这所学校不行了，真正变的却是招生半径。河北从 2021 年起逐年压缩民办高中跨区招生，最迟 2024 年起只能在审批地招，全省掐尖的路走不通，成绩跟着回落。军事化管理让大量学生短时间里保持高强度，那是工厂的效率。家长仍然愿意送，因为能把管孩子这件事交出去，付钱配合，出了事不在自己身上。孩子学到的是服从、看脸色，用分数衡量自己值不值得被爱。教育该给的独立人格和爱与被爱，这两样被牺牲掉了。",
+      "status": "curated",
+      "degree": 9
+    },
+    {
       "id": "episode:EP216",
       "key": "EP216",
       "label": "EP216",
@@ -2937,6 +2959,17 @@
       "type": "episode",
       "route": "episodes/EP223",
       "summary": "10 月起首套房贷贴息一个百分点，最长五年，房子要在 120 平米以下、总价 150 万以内，钱九成由中央出。三道门槛把一线城市排除在外，剩下的买家是三四线城市从没买过房、手里攒了二三十万的人。一年一万块左右的补贴，换走的是他们的养老钱、养孩子的钱和应急的钱，还要背上二十年月供，补贴却只管五年。贴息背后有三个目的，按人群精准锁住现金，用成交托住地价和银行的抵押物，再绕开汇率的限制把贷款利率悄悄压低一截。抗风险最弱的人，留住手里的现金比拿这笔补贴要紧。",
+      "status": "curated",
+      "degree": 9
+    },
+    {
+      "id": "episode:EP243",
+      "key": "EP243",
+      "label": "EP243",
+      "fullLabel": "EP243 · 12天黄仁勋闪电复职，别以为尘埃落定！英伟达的串雷刚埋下引信！",
+      "type": "episode",
+      "route": "episodes/EP243",
+      "summary": "黄仁勋用 14 天卸任英伟达首席执行官，又只用 12 天就复职，股价跟着涨回来，不少股民以为事情了结了。董事会公告写得含蓄，意思是有高级官员出面担保，特朗普随后也认了是他办的。总统出手定一家上市公司的 CEO，挖掉的是美股治理权归董事会和股东的那层底。刚拿下中期选举的民主党正缺一个能把全党拧成一股绳的议题，这件事送到了它手里，共和党和政府内部也各有算盘。复职没有拆掉雷，只是把雷埋深了，各方急着让他回去，说明英伟达里面可能还藏着一颗更大的雷。",
       "status": "curated",
       "degree": 9
     },
@@ -3513,17 +3546,6 @@
       "degree": 8
     },
     {
-      "id": "episode:EP215",
-      "key": "EP215",
-      "label": "EP215",
-      "fullLabel": "EP215 · 衡水中学模式是怎么“破灭”的？当教育没了爱，只剩利益与外包！",
-      "type": "episode",
-      "route": "episodes/EP215",
-      "summary": "衡水中学系考上清华北大的人数从最高时的两百多人掉到四十多人，外界第一反应是这所学校不行了，真正变的却是招生半径。河北从 2021 年起逐年压缩民办高中跨区招生，最迟 2024 年起只能在审批地招，全省掐尖的路走不通，成绩跟着回落。军事化管理让大量学生短时间里保持高强度，那是工厂的效率。家长仍然愿意送，因为能把管孩子这件事交出去，付钱配合，出了事不在自己身上。孩子学到的是服从、看脸色，用分数衡量自己值不值得被爱。教育该给的独立人格和爱与被爱，这两样被牺牲掉了。",
-      "status": "curated",
-      "degree": 8
-    },
-    {
       "id": "episode:EP221",
       "key": "EP221",
       "label": "EP221",
@@ -3568,6 +3590,28 @@
       "degree": 8
     },
     {
+      "id": "episode:EP233",
+      "key": "EP233",
+      "label": "EP233",
+      "fullLabel": "EP233 · 武契奇败选！不是票仓崩了，是塞尔维亚沉默的大多数终于出手了！",
+      "type": "episode",
+      "route": "episodes/EP233",
+      "summary": "塞尔维亚 10 月 25 日提前举行议会选举，执政十几年的武契奇和前进党丢掉了议会多数，学生名单拿下 250 席里的 141 席。前进党的铁杆票仓其实没怎么丢，变的是投票率，从上一届的五成多涨到将近七成。多出来的一成多选民，原来觉得投了也没用，这次几乎都投给了学生。学生没钱也没成熟的竞选团队，骑着自行车一个村一个村去找老百姓聊，补上了老党离基层越来越远留下的空当。执政越久积怨越多，能用选票换掉执政党，积怨就有了不流血的去处。",
+      "status": "curated",
+      "degree": 8
+    },
+    {
+      "id": "episode:EP235",
+      "key": "EP235",
+      "label": "EP235",
+      "fullLabel": "EP235 · 先有法还是先有国？波兰政坛动荡对照韩国危机，看懂东西政治文明底层逻辑。",
+      "type": "episode",
+      "route": "episodes/EP235",
+      "summary": "2026 年 10 月底，波兰宪法法院乱成一团。议会今年选出八名新法官，总统纳夫罗茨基拒绝为其中五人主持宣誓，执政联盟和总统一方互指对方夺权，楼里还起了推搡。可两边争的始终是规则怎么解释，没人想靠军队拿下对方。两年前韩国总统尹锡悦同样被朝野对立困住，第一反应却是宣布戒严，跳出制度去压平矛盾。两国宪政转型都只有三四十年，危机里走向相反，差别在文明底色。欧洲先有法后有国，东亚先有国后有法。制度可以照搬，对规则的敬畏要上百年才攒得下来，危机时刻守得住法治才算成熟。",
+      "status": "curated",
+      "degree": 8
+    },
+    {
       "id": "episode:EP236",
       "key": "EP236",
       "label": "EP236",
@@ -3575,17 +3619,6 @@
       "type": "episode",
       "route": "episodes/EP236",
       "summary": "今年以来人民币对美元累计涨了 4.5% 以上，一度创下近三年新高。按课本上的利率平价，这波行情说不通。中国十年期国债收益率 1.63%，美国还在 5% 以上，利差倒挂约 350 个基点，人民币本该承压贬值。企业扎堆结汇是升值预期的产物，算不上源头。国内要靠低利率化债，利率加不上去，钱就有往外跑吃利息的动力，剩下的办法是让人民币每年稳步升值，正好抵掉利差。聪明钱看懂方向后从离岸市场抢跑，涨得比计划快，央行反过来给升值降温。对普通人来说，追涨杀跌是最大的误区。",
-      "status": "curated",
-      "degree": 8
-    },
-    {
-      "id": "episode:EP243",
-      "key": "EP243",
-      "label": "EP243",
-      "fullLabel": "EP243 · 12天黄仁勋闪电复职，别以为尘埃落定！英伟达的串雷刚埋下引信！",
-      "type": "episode",
-      "route": "episodes/EP243",
-      "summary": "黄仁勋用 14 天卸任英伟达首席执行官，又只用 12 天就复职，股价跟着涨回来，不少股民以为事情了结了。董事会公告写得含蓄，意思是有高级官员出面担保，特朗普随后也认了是他办的。总统出手定一家上市公司的 CEO，挖掉的是美股治理权归董事会和股东的那层底。刚拿下中期选举的民主党正缺一个能把全党拧成一股绳的议题，这件事送到了它手里，共和党和政府内部也各有算盘。复职没有拆掉雷，只是把雷埋深了，各方急着让他回去，说明英伟达里面可能还藏着一颗更大的雷。",
       "status": "curated",
       "degree": 8
     },
@@ -4129,28 +4162,6 @@
       "degree": 7
     },
     {
-      "id": "episode:EP233",
-      "key": "EP233",
-      "label": "EP233",
-      "fullLabel": "EP233 · 武契奇败选！不是票仓崩了，是塞尔维亚沉默的大多数终于出手了！",
-      "type": "episode",
-      "route": "episodes/EP233",
-      "summary": "塞尔维亚 10 月 25 日提前举行议会选举，执政十几年的武契奇和前进党丢掉了议会多数，学生名单拿下 250 席里的 141 席。前进党的铁杆票仓其实没怎么丢，变的是投票率，从上一届的五成多涨到将近七成。多出来的一成多选民，原来觉得投了也没用，这次几乎都投给了学生。学生没钱也没成熟的竞选团队，骑着自行车一个村一个村去找老百姓聊，补上了老党离基层越来越远留下的空当。执政越久积怨越多，能用选票换掉执政党，积怨就有了不流血的去处。",
-      "status": "curated",
-      "degree": 7
-    },
-    {
-      "id": "episode:EP235",
-      "key": "EP235",
-      "label": "EP235",
-      "fullLabel": "EP235 · 先有法还是先有国？波兰政坛动荡对照韩国危机，看懂东西政治文明底层逻辑。",
-      "type": "episode",
-      "route": "episodes/EP235",
-      "summary": "2026 年 10 月底，波兰宪法法院乱成一团。议会今年选出八名新法官，总统纳夫罗茨基拒绝为其中五人主持宣誓，执政联盟和总统一方互指对方夺权，楼里还起了推搡。可两边争的始终是规则怎么解释，没人想靠军队拿下对方。两年前韩国总统尹锡悦同样被朝野对立困住，第一反应却是宣布戒严，跳出制度去压平矛盾。两国宪政转型都只有三四十年，危机里走向相反，差别在文明底色。欧洲先有法后有国，东亚先有国后有法。制度可以照搬，对规则的敬畏要上百年才攒得下来，危机时刻守得住法治才算成熟。",
-      "status": "curated",
-      "degree": 7
-    },
-    {
       "id": "episode:EP239",
       "key": "EP239",
       "label": "EP239",
@@ -4257,6 +4268,28 @@
       "type": "theme",
       "route": "themes/homeland-and-civic-belonging",
       "summary": "祖籍、血缘和现在住的地方，哪一个才算故乡。一个人可以自己选，一个国家的领导人往往选不了。",
+      "status": null,
+      "degree": 6
+    },
+    {
+      "id": "concept:national-identity-hostage",
+      "key": "national-identity-hostage",
+      "label": "国家身份绑架",
+      "fullLabel": "国家身份绑架",
+      "type": "concept",
+      "route": "concepts/national-identity-hostage",
+      "summary": "把个人的违规、私人冲突或一笔生意抬成国家的荣辱，拿国家身份替具体的人和事兜底。",
+      "status": null,
+      "degree": 6
+    },
+    {
+      "id": "model:centralized-control-backfire",
+      "key": "centralized-control-backfire",
+      "label": "集中控制反噬",
+      "fullLabel": "集中控制反噬",
+      "type": "model",
+      "route": "models/centralized-control-backfire",
+      "summary": "把控制权收到中心，换来便宜、好管、能远程锁死，也把所有失效点收到了同一处。",
       "status": null,
       "degree": 6
     },
@@ -4789,17 +4822,6 @@
       "degree": 5
     },
     {
-      "id": "concept:national-identity-hostage",
-      "key": "national-identity-hostage",
-      "label": "国家身份绑架",
-      "fullLabel": "国家身份绑架",
-      "type": "concept",
-      "route": "concepts/national-identity-hostage",
-      "summary": "把个人的违规、私人冲突或一笔生意抬成国家的荣辱，拿国家身份替具体的人和事兜底。",
-      "status": null,
-      "degree": 5
-    },
-    {
       "id": "concept:compliance-floor",
       "key": "compliance-floor",
       "label": "合规及格线",
@@ -4818,17 +4840,6 @@
       "type": "concept",
       "route": "concepts/collective-action-threshold",
       "summary": "同一个动作，参与人数越过某个点，性质就从个人行为变成有组织的活动，管理方的反应也随之从劝一句跳到应激处置。",
-      "status": null,
-      "degree": 5
-    },
-    {
-      "id": "model:centralized-control-backfire",
-      "key": "centralized-control-backfire",
-      "label": "集中控制反噬",
-      "fullLabel": "集中控制反噬",
-      "type": "model",
-      "route": "models/centralized-control-backfire",
-      "summary": "把控制权收到中心，换来便宜、好管、能远程锁死，也把所有失效点收到了同一处。",
       "status": null,
       "degree": 5
     },
@@ -5291,6 +5302,17 @@
       "type": "episode",
       "route": "episodes/EP242",
       "summary": "APEC 在深圳开会，多数人盯着三个大国的合影和签了什么大单。颖响力看的是墨西哥总统辛鲍姆。她坐南航 CZ8032 来深圳，中途经停蒂华纳，二十多个小时坐在经济舱中间的座位上。这套规矩从前任洛佩斯开始。他把两亿多美元买来的总统专机定成旧政府奢靡的象征，挂牌几年卖了 9200 万美元，钱拿去建了两所公立医院。辛鲍姆接着照做，做得更彻底。墨西哥刚对中国商品加了重税，深圳的接待照样一点没降格。她在会上同时跟中美两边谈投资和产能，姿态放得很低，要的是给国民带回实打实的收益。",
+      "status": "curated",
+      "degree": 5
+    },
+    {
+      "id": "episode:EP247",
+      "key": "EP247",
+      "label": "EP247",
+      "fullLabel": "EP247 · 中国失欧盟最亲密伙伴，西班牙贸易投资电车迎巨大变数！",
+      "type": "episode",
+      "route": "episodes/EP247",
+      "summary": "11 月 29 日西班牙提前大选，执政八年的桑切斯认输，中右翼人民党和极右翼呼声党合起来拿下议会过半席位，呼声党有望成为佛朗哥之后第一个进中央政府的极右翼。过去八年，西班牙是欧盟大国里对中国最温和的一个，对接一带一路，欢迎中国车企和电池厂落地，欧盟表决电车关税时投了弃权。新政府大概率向欧盟主流路线靠拢，贸易、投资和电车都要重新定价。地方上的右翼照样替宁德时代的电池厂说话，就业排在意识形态前面，脱钩不会一夜发生。欧洲右转已经落地，极右翼进入主流还在半路上。",
       "status": "curated",
       "degree": 5
     },
@@ -5966,17 +5988,6 @@
       "degree": 4
     },
     {
-      "id": "episode:EP247",
-      "key": "EP247",
-      "label": "EP247",
-      "fullLabel": "EP247 · 中国失欧盟最亲密伙伴，西班牙贸易投资电车迎巨大变数！",
-      "type": "episode",
-      "route": "episodes/EP247",
-      "summary": "11 月 29 日西班牙提前大选，执政八年的桑切斯认输，中右翼人民党和极右翼呼声党合起来拿下议会过半席位，呼声党有望成为佛朗哥之后第一个进中央政府的极右翼。过去八年，西班牙是欧盟大国里对中国最温和的一个，对接一带一路，欢迎中国车企和电池厂落地，欧盟表决电车关税时投了弃权。新政府大概率向欧盟主流路线靠拢，贸易、投资和电车都要重新定价。地方上的右翼照样替宁德时代的电池厂说话，就业排在意识形态前面，脱钩不会一夜发生。欧洲右转已经落地，极右翼进入主流还在半路上。",
-      "status": "curated",
-      "degree": 4
-    },
-    {
       "id": "theme:safety-vs-comfort",
       "key": "safety-vs-comfort",
       "label": "安全性与舒适性叙事转移",
@@ -6483,6 +6494,17 @@
       "degree": 3
     },
     {
+      "id": "concept:wedge-strategy",
+      "key": "wedge-strategy",
+      "label": "楔子战略",
+      "fullLabel": "楔子战略",
+      "type": "concept",
+      "route": "concepts/wedge-strategy",
+      "summary": "给对手阵营里的一家单独开出好条件，让各家先算自己的账，阵营从里面松掉。",
+      "status": null,
+      "degree": 3
+    },
+    {
       "id": "concept:information-cocoon-breach",
       "key": "information-cocoon-breach",
       "label": "信息茧房破口",
@@ -6813,6 +6835,17 @@
       "degree": 2
     },
     {
+      "id": "concept:cordon-sanitaire-collapse",
+      "key": "cordon-sanitaire-collapse",
+      "label": "防火墙失守",
+      "fullLabel": "防火墙失守",
+      "type": "concept",
+      "route": "concepts/cordon-sanitaire-collapse",
+      "summary": "主流政党之间不让极右翼进政府的老默契，被某个主流政党为了上台主动打破，别的国家跟着学，极右翼就此进了主流。",
+      "status": null,
+      "degree": 2
+    },
+    {
       "id": "concept:defensive-medicine",
       "key": "defensive-medicine",
       "label": "防御性医疗",
@@ -7000,6 +7033,17 @@
       "degree": 2
     },
     {
+      "id": "concept:education-outsourcing",
+      "key": "education-outsourcing",
+      "label": "教育外包",
+      "fullLabel": "教育外包",
+      "type": "concept",
+      "route": "concepts/education-outsourcing",
+      "summary": "父母把管教孩子的责任连同判断一起交给学校或机构，用付钱和配合换取免责。",
+      "status": null,
+      "degree": 2
+    },
+    {
       "id": "concept:invoice-economy",
       "key": "invoice-economy",
       "label": "开票经济",
@@ -7073,6 +7117,17 @@
       "type": "model",
       "route": "models/profit-reservoir-cycle",
       "summary": "企业借经销商打款、压货和回款节奏把利润蓄起来、放出去，让业绩在不同年份之间挪动。",
+      "status": null,
+      "degree": 2
+    },
+    {
+      "id": "model:two-step-rightward-shift",
+      "key": "two-step-rightward-shift",
+      "label": "两步右转",
+      "fullLabel": "两步右转",
+      "type": "model",
+      "route": "models/two-step-rightward-shift",
+      "summary": "欧洲政坛往右走分两步，先是中左翼退场、中右翼接盘，再是中右翼被民粹带着继续往右，极右翼从配角变成主角。",
       "status": null,
       "degree": 2
     },
@@ -7425,17 +7480,6 @@
       "type": "concept",
       "route": "concepts/system-fallback",
       "summary": "复杂系统不能只靠一个大脑。任何一层失效时，要有别的层能接上，至少把风险收在局部。",
-      "status": null,
-      "degree": 2
-    },
-    {
-      "id": "concept:wedge-strategy",
-      "key": "wedge-strategy",
-      "label": "楔子战略",
-      "fullLabel": "楔子战略",
-      "type": "concept",
-      "route": "concepts/wedge-strategy",
-      "summary": "给对手阵营里的一家单独开出好条件，让各家先算自己的账，阵营从里面松掉。",
       "status": null,
       "degree": 2
     },
@@ -7847,17 +7891,6 @@
       "degree": 1
     },
     {
-      "id": "concept:cordon-sanitaire-collapse",
-      "key": "cordon-sanitaire-collapse",
-      "label": "防火墙失守",
-      "fullLabel": "防火墙失守",
-      "type": "concept",
-      "route": "concepts/cordon-sanitaire-collapse",
-      "summary": "主流政党之间不让极右翼进政府的老默契，被某个主流政党为了上台主动打破，别的国家跟着学，极右翼就此进了主流。",
-      "status": null,
-      "degree": 1
-    },
-    {
       "id": "concept:stratified-pricing-market",
       "key": "stratified-pricing-market",
       "label": "分层定价市场",
@@ -8111,17 +8144,6 @@
       "degree": 1
     },
     {
-      "id": "concept:education-outsourcing",
-      "key": "education-outsourcing",
-      "label": "教育外包",
-      "fullLabel": "教育外包",
-      "type": "concept",
-      "route": "concepts/education-outsourcing",
-      "summary": "父母把管教孩子的责任连同判断一起交给学校或机构，用付钱和配合换取免责。",
-      "status": null,
-      "degree": 1
-    },
-    {
       "id": "person:jin-keyu",
       "key": "jin-keyu",
       "label": "金刻羽",
@@ -8272,17 +8294,6 @@
       "type": "model",
       "route": "models/profit-seepage-ladder",
       "summary": "开放的枢纽守不住边界时，灰色的钱会从民间场所一步步往上渗，利润越高，能买通的环节越靠近国家机构。",
-      "status": null,
-      "degree": 1
-    },
-    {
-      "id": "model:two-step-rightward-shift",
-      "key": "two-step-rightward-shift",
-      "label": "两步右转",
-      "fullLabel": "两步右转",
-      "type": "model",
-      "route": "models/two-step-rightward-shift",
-      "summary": "欧洲政坛往右走分两步，先是中左翼退场、中右翼接盘，再是中右翼被民粹带着继续往右，极右翼从配角变成主角。",
       "status": null,
       "degree": 1
     },
@@ -25173,6 +25184,91 @@
     {
       "source": "live:LIVE064",
       "target": "theme:meme-propagation-and-platform-distribution",
+      "kind": "live-theme"
+    },
+    {
+      "source": "live:LIVE065",
+      "target": "episode:EP238",
+      "kind": "live-episode"
+    },
+    {
+      "source": "live:LIVE065",
+      "target": "episode:EP240",
+      "kind": "live-episode"
+    },
+    {
+      "source": "live:LIVE065",
+      "target": "episode:EP243",
+      "kind": "live-episode"
+    },
+    {
+      "source": "live:LIVE065",
+      "target": "episode:EP237",
+      "kind": "live-episode"
+    },
+    {
+      "source": "live:LIVE065",
+      "target": "episode:EP247",
+      "kind": "live-episode"
+    },
+    {
+      "source": "live:LIVE065",
+      "target": "episode:EP233",
+      "kind": "live-episode"
+    },
+    {
+      "source": "live:LIVE065",
+      "target": "episode:EP235",
+      "kind": "live-episode"
+    },
+    {
+      "source": "live:LIVE065",
+      "target": "episode:EP215",
+      "kind": "live-episode"
+    },
+    {
+      "source": "live:LIVE065",
+      "target": "concept:organizational-silence",
+      "kind": "live-concept"
+    },
+    {
+      "source": "live:LIVE065",
+      "target": "concept:national-identity-hostage",
+      "kind": "live-concept"
+    },
+    {
+      "source": "live:LIVE065",
+      "target": "concept:cordon-sanitaire-collapse",
+      "kind": "live-concept"
+    },
+    {
+      "source": "live:LIVE065",
+      "target": "concept:wedge-strategy",
+      "kind": "live-concept"
+    },
+    {
+      "source": "live:LIVE065",
+      "target": "concept:education-outsourcing",
+      "kind": "live-concept"
+    },
+    {
+      "source": "live:LIVE065",
+      "target": "model:centralized-control-backfire",
+      "kind": "live-model"
+    },
+    {
+      "source": "live:LIVE065",
+      "target": "model:two-step-rightward-shift",
+      "kind": "live-model"
+    },
+    {
+      "source": "live:LIVE065",
+      "target": "theme:founder-power-and-feedback",
+      "kind": "live-theme"
+    },
+    {
+      "source": "live:LIVE065",
+      "target": "theme:narrative-speculation-and-retail-traps",
       "kind": "live-theme"
     },
     {
