@@ -1318,5 +1318,16 @@
       "platform": "youtube",
       "url": "https://www.youtube.com/watch?v=9w0GrnHoCxE"
     }
+  },
+  "EP247": {
+    "bilibili": {
+      "platform": "bilibili",
+      "url": "https://www.bilibili.com/video/BV1evkQzbEf8/",
+      "access": "member"
+    },
+    "youtube": {
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=9MwvzFHu8zI"
+    }
   }
 }

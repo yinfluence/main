@@ -1,0 +1,78 @@
+{
+  "id": "spain",
+  "name": "西班牙",
+  "kind": "geography",
+  "asOf": "2026-12-08",
+  "sources": [
+    {
+      "title": "Spain's Sanchez calls China trade imbalance with EU unsustainable（Arab News，2026-04）",
+      "url": "https://www.arabnews.com/node/2639716/world",
+      "note": "核 2026 年 4 月桑切斯访问北京、说对华逆差不可持续。"
+    },
+    {
+      "title": "España y China: las compras a China superan por primera vez los 50.000 millones（Vozpópuli）",
+      "url": "https://www.vozpopuli.com/economia/las-compras-a-china-superan-por-primera-vez-los-50000-millones-en-un-ano-y-dejan-un-deficit-historico.html",
+      "note": "核 2025 年自华进口约 502 亿欧元、对华出口约 80 亿欧元、逆差约 423 亿欧元。"
+    },
+    {
+      "title": "CATL and Stellantis break ground on Spain's largest EV battery plant（Euronews，2025-11-27）",
+      "url": "https://www.euronews.com/2025/11/27/catl-and-stellantis-break-ground-on-spains-largest-ev-battery-plant",
+      "note": "核阿拉贡电池厂投资 41 亿欧元。"
+    }
+  ],
+  "summary": "西班牙是欧盟第四大经济体、南欧大国，桑切斯执政八年里是欧盟大国中对中国最温和的一个，2026 年大选右转后，节目拿它看中国在欧洲的支点一个个转向。",
+  "description": "西班牙位于伊比利亚半岛，首都马德里，是欧盟和北约成员，实行议会君主制，众议院 350 席。汽车工业底子厚，是欧洲重要的整车生产基地。2018 年起工人社会党的桑切斯任首相，对华路线相对独立，2024 年欧盟表决对中国电车加征反补贴税时投了弃权，2026 年 4 月桑切斯访问北京。宁德时代和 Stellantis 合资的电池厂建在阿拉贡，投资约 41 亿欧元。2025 年西班牙从中国进口约 502 亿欧元，对华出口约 80 亿欧元。2026 年 11 月 29 日提前大选，人民党和呼声党合计过半，桑切斯认输。",
+  "nodeRole": "在节目里它是欧盟内部的一个缓冲点。法国推着对华加税时，它是少数持保留意见的大国，中国车企也把它当进入欧洲的跳板。这一票转向，欧盟对华的口径就更齐。",
+  "programAssociations": [
+    {
+      "title": "欧盟里最亲密的伙伴转了向",
+      "episodes": [
+        "EP247"
+      ],
+      "note": "EP247 讲桑切斯败选，人民党要靠极右翼呼声党执政。过去八年西班牙对接一带一路、欢迎中国车企和电池厂落地，新政府大概率向欧盟主流靠拢，贸易、投资和电车都要重新定价，地方右翼为了就业仍会护着已经落地的工厂。"
+    }
+  ],
+  "impactNotes": "西班牙的立场影响的是欧盟对华贸易防御能不能凝成一致，也影响中国车企和电池企业在欧洲建厂的落脚点。立场一变，新项目的外资审查门槛抬高，以南欧为基地布局欧洲的中国资本要重新算账。",
+  "signalNotes": [
+    "新政府向议会提交外交战略，里面怎么写中国，是对华路线最早的信号。",
+    "欧盟再表决对华贸易措施时，西班牙从弃权改投赞成，说明它已经回到主流。",
+    "阿拉贡电池厂这类已有项目被重新审查，还是照常投产，看的是就业账压不压得过意识形态。"
+  ],
+  "extensionNotes": [
+    {
+      "title": "欧盟",
+      "note": "西班牙转向以后，欧盟对华施压的阵营更齐。"
+    },
+    {
+      "title": "塞尔维亚",
+      "note": "同一年塞尔维亚也换了方向，中国在欧洲的两个支点前后脚转向。"
+    },
+    {
+      "title": "宁德时代",
+      "note": "阿拉贡的电池厂是中国在西班牙最大的一笔制造业投资，地方右翼替它说话。"
+    },
+    {
+      "title": "极右翼",
+      "note": "呼声党有望进中央政府，西班牙是欧洲极右翼进入主流的新样本。"
+    }
+  ],
+  "aliases": [
+    "西班牙王国",
+    "Spain",
+    "España"
+  ],
+  "relatedKeywords": [
+    "欧盟",
+    "塞尔维亚",
+    "宁德时代",
+    "极右翼",
+    "桑切斯",
+    "西班牙大选"
+  ],
+  "episodes": [
+    {
+      "id": "EP247",
+      "note": "桑切斯八年执政结束，欧盟里对华最温和的大国转向，贸易、投资和电车都要重新定价。"
+    }
+  ]
+}

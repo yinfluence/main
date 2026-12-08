@@ -1,0 +1,81 @@
+{
+  "id": "pedro-sanchez",
+  "name": "桑切斯",
+  "kind": "person",
+  "asOf": "2026-12-08",
+  "sources": [
+    {
+      "title": "Spanish PM Sanchez concedes defeat as right-wing parties win election（Al Jazeera，2026-11-29）",
+      "url": "https://www.aljazeera.com/news/2026/11/29/exit-poll-puts-spains-conservatives-and-far-right-within-reach-of-majority",
+      "note": "核桑切斯认输并致电费霍祝贺、人民党 134 席、呼声党 52 席、两党合计过 176 席。"
+    },
+    {
+      "title": "Conservatives win Spain's election but need far right to govern（CNN，2026-11-29）",
+      "url": "https://www.cnn.com/2026/11/29/europe/spain-election-results-sanchez-intl",
+      "note": "核极右翼有望成为佛朗哥之后第一个进中央政府的政党。"
+    },
+    {
+      "title": "Spain's Sanchez calls China trade imbalance with EU unsustainable（Arab News，2026-04）",
+      "url": "https://www.arabnews.com/node/2639716/world",
+      "note": "核 2026 年 4 月访问北京、要求中方帮助纠正逆差。"
+    },
+    {
+      "title": "Brussels breaks impasse after EU countries fail to agree on Chinese EV tariffs（Euronews，2024-10-04）",
+      "url": "https://www.euronews.com/2024/10/04/brussels-breaks-impasse-after-eu-countries-fail-to-agree-on-chinese-ev-tariffs1",
+      "note": "核 2024 年表决时西班牙弃权，此前桑切斯请欧委会重新考虑。"
+    }
+  ],
+  "summary": "佩德罗·桑切斯是西班牙工人社会党领袖，2018 年到 2026 年任首相，执政期间对华路线相对独立，EP247 讲他败选下台后中国在欧盟失去最亲密的伙伴。",
+  "description": "桑切斯 1972 年生于马德里，经济学出身，2014 年起任工人社会党总书记。2018 年通过不信任动议推翻人民党政府出任首相，之后几次选举都靠联合各方保住执政。任内多次访华，2024 年欧盟对中国电车加征反补贴税前，他请欧委会重新考虑，表决时西班牙投了弃权。2026 年 4 月再访北京，同时说对华贸易逆差不可持续。2026 年 11 月 29 日提前大选失利，当晚认输。",
+  "basicIntro": "西班牙工人社会党总书记，2018 年 6 月至 2026 年任西班牙首相，2026 年 11 月 29 日大选失利后认输。",
+  "programRole": "EP247 拿他代表西班牙八年的对华温和路线。路线跟着他和他的政府走，没有变成两大党都认的国策，他一下台，这条路线也就跟着换了。",
+  "programAssociations": [
+    {
+      "title": "八年对华温和路线收场",
+      "episodes": [
+        "EP247"
+      ],
+      "note": "EP247 说桑切斯执政这八年，西班牙在欧盟整体对华转冷时保持相对独立，对接一带一路，欢迎中国车企落地，在内部缓冲了不少激进的对华提案。他败选认输，中左翼在欧盟主要经济体几乎全线失守。"
+    }
+  ],
+  "styleNotes": [
+    "善于在议会里拉多方结盟，席位不占优也能组阁执政。",
+    "外交上愿意走跟欧盟主流不同的路，对华、对中东都有独立表态。",
+    "对华既要合作又公开喊逆差不可持续，两手都摆在台面上。"
+  ],
+  "methodNotes": [
+    "用不信任动议和多党联合拿下并守住首相位子。",
+    "拿投资和就业做对华合作的理由，把车企、电池厂引到国内。",
+    "在欧盟表决里用弃权表达保留，不跟德法正面对撞。"
+  ],
+  "extensionNotes": [
+    {
+      "title": "西班牙大选",
+      "note": "他提前举行的这次大选，结束了他八年的执政。"
+    },
+    {
+      "title": "西班牙",
+      "note": "他执政时西班牙是欧盟大国里对中国最温和的一个。"
+    },
+    {
+      "title": "欧盟",
+      "note": "他在欧盟内部替中国缓冲了不少激进的对华提案。"
+    }
+  ],
+  "aliases": [
+    "佩德罗·桑切斯",
+    "Pedro Sánchez",
+    "Pedro Sanchez"
+  ],
+  "relatedKeywords": [
+    "西班牙",
+    "西班牙大选",
+    "欧盟"
+  ],
+  "episodes": [
+    {
+      "id": "EP247",
+      "note": "败选认输，结束八年执政，西班牙对华温和路线跟着他一起收场。"
+    }
+  ]
+}

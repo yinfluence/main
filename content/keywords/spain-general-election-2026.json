@@ -1,0 +1,87 @@
+{
+  "id": "spain-general-election-2026",
+  "name": "西班牙大选",
+  "kind": "event",
+  "asOf": "2026-12-08",
+  "aliases": [
+    "2026年西班牙大选",
+    "西班牙提前大选",
+    "呼声党",
+    "Vox"
+  ],
+  "sources": [
+    {
+      "title": "Spanish PM Sanchez concedes defeat as right-wing parties win election（Al Jazeera，2026-11-29）",
+      "url": "https://www.aljazeera.com/news/2026/11/29/exit-poll-puts-spains-conservatives-and-far-right-within-reach-of-majority",
+      "note": "核桑切斯认输并致电费霍祝贺、人民党 134 席、呼声党 52 席、两党合计过 176 席。"
+    },
+    {
+      "title": "Conservatives win Spain's election but need far right to govern（CNN，2026-11-29）",
+      "url": "https://www.cnn.com/2026/11/29/europe/spain-election-results-sanchez-intl",
+      "note": "核极右翼有望成为佛朗哥之后第一个进中央政府的政党。"
+    },
+    {
+      "title": "What happened in Spain's 2026 general election?（LSE European Politics，2026-12-01）",
+      "url": "https://blogs.lse.ac.uk/europpblog/2026/12/01/what-happened-in-spains-2026-general-election/",
+      "note": "另一种计数，人民党 132 席、工人社会党 116 席，人民党加呼声党 184 席。"
+    },
+    {
+      "title": "Spain Dives Back Into the Mainstream on China（GMF，2026-12-04）",
+      "url": "https://www.gmfus.org/news/spain-dives-back-mainstream-china",
+      "note": "核 12 月上旬两党还在谈联合组阁还是议会支持，新政府对华预计向欧盟主流靠拢。"
+    }
+  ],
+  "summary": "2026 年 11 月 29 日西班牙提前大选，中右翼人民党和极右翼呼声党合计过半，桑切斯认输，节目拿它看中国失去欧盟里最亲密的伙伴和欧洲右转。",
+  "description": "这是一次提前举行的众议院选举，350 席里过半要 176 席。人民党拿到 130 多席，计数有 132 席和 134 席两种，极右翼呼声党 52 席，比 2023 年多 19 席，得票约 16.1%，两党合计约 184 席。工人社会党的桑切斯当晚认输，致电人民党主席费霍祝贺，结束八年执政。到 12 月上旬，两党还在谈正式联合组阁还是议会支持，呼声党进内阁的话，会是佛朗哥政权结束五十年来极右翼第一次进西班牙中央政府。",
+  "conflictNotes": [
+    "中左翼执政八年，住房、移民和生活成本的不满攒在一起，选民转向右翼。",
+    "人民党单独凑不够席位，要么请呼声党进政府，要么靠它在议会投票支持，两种都要付出政策让步。",
+    "呼声党此前批评桑切斯访华是去共产党国家，新政府里它的声音越大，对华立场收得越紧。"
+  ],
+  "programAssociations": [
+    {
+      "title": "西班牙变天和欧洲右转",
+      "episodes": [
+        "EP247"
+      ],
+      "note": "EP247 把这次选举读成两件事。一是中国在欧盟里最亲密的伙伴转了向，贸易、投资和电车要重新定价。二是主流政党要靠极右翼执政，防火墙失守，欧洲的两步右转走到了第二步。"
+    }
+  ],
+  "aftermathNotes": [
+    "新政府预计向欧盟主流对华路线靠拢，贸易防御工具会多用，战略行业的中国投资审查收紧。",
+    "已经落地的中国工厂多半不会被一刀切，地方右翼看重它们带来的就业。",
+    "极右翼进政府开了先例，法国、德国的传统右翼可能照着学。"
+  ],
+  "signalNotes": [
+    "人民党和呼声党签的是联合组阁协议还是议会支持协议，决定极右翼在政府里有多大话语权。",
+    "新政府第一份外交战略怎么写中国，是对华路线的第一个信号。",
+    "欧盟再表决对华措施时西班牙怎么投票。"
+  ],
+  "extensionNotes": [
+    {
+      "title": "桑切斯",
+      "note": "败选下台的工人社会党首相，对华温和路线的主导者。"
+    },
+    {
+      "title": "极右翼",
+      "note": "呼声党有望成为佛朗哥之后第一个进中央政府的极右翼政党。"
+    },
+    {
+      "title": "塞尔维亚大选",
+      "note": "同一年的另一场选举，中国在欧洲的另一个支点也换了政府。"
+    }
+  ],
+  "relatedKeywords": [
+    "西班牙",
+    "桑切斯",
+    "极右翼",
+    "塞尔维亚大选",
+    "欧盟"
+  ],
+  "episodes": [
+    {
+      "id": "EP247",
+      "note": "桑切斯认输，人民党要靠呼声党执政，中国失去欧盟里最亲密的伙伴，极右翼第一次可能进西班牙中央政府。"
+    }
+  ]
+}

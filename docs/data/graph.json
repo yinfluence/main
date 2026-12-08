@@ -2,14 +2,14 @@
   "meta": {
     "title": "颖响力知识图谱",
     "subtitle": "节目、概念、模型、人物、主题之间的可视化连接网络",
-    "nodeCount": 821,
-    "linkCount": 3219,
+    "nodeCount": 824,
+    "linkCount": 3223,
     "typeCounts": {
-      "model": 86,
-      "concept": 268,
+      "model": 87,
+      "concept": 269,
       "live": 64,
       "theme": 92,
-      "episode": 246,
+      "episode": 247,
       "person": 65
     }
   },
@@ -290,6 +290,17 @@
       "degree": 26
     },
     {
+      "id": "theme:sanctions-and-power-containment",
+      "key": "sanctions-and-power-containment",
+      "label": "制裁、遏制与集团竞争",
+      "fullLabel": "制裁、遏制与集团竞争",
+      "type": "theme",
+      "route": "themes/sanctions-and-power-containment",
+      "summary": "讨论制裁、门罗主义、海峡与联盟如何共同服务于压制对手集团的全球布局。",
+      "status": null,
+      "degree": 26
+    },
+    {
       "id": "episode:EP154",
       "key": "EP154",
       "label": "EP154",
@@ -352,17 +363,6 @@
       "type": "theme",
       "route": "themes/dollar-system-and-gray-trade",
       "summary": "讨论石油美元的真实脆弱点，究竟藏在公开统计之外的哪些灰色交易链条里。",
-      "status": null,
-      "degree": 25
-    },
-    {
-      "id": "theme:sanctions-and-power-containment",
-      "key": "sanctions-and-power-containment",
-      "label": "制裁、遏制与集团竞争",
-      "fullLabel": "制裁、遏制与集团竞争",
-      "type": "theme",
-      "route": "themes/sanctions-and-power-containment",
-      "summary": "讨论制裁、门罗主义、海峡与联盟如何共同服务于压制对手集团的全球布局。",
       "status": null,
       "degree": 25
     },
@@ -5966,6 +5966,17 @@
       "degree": 4
     },
     {
+      "id": "episode:EP247",
+      "key": "EP247",
+      "label": "EP247",
+      "fullLabel": "EP247 · 中国失欧盟最亲密伙伴，西班牙贸易投资电车迎巨大变数！",
+      "type": "episode",
+      "route": "episodes/EP247",
+      "summary": "11 月 29 日西班牙提前大选，执政八年的桑切斯认输，中右翼人民党和极右翼呼声党合起来拿下议会过半席位，呼声党有望成为佛朗哥之后第一个进中央政府的极右翼。过去八年，西班牙是欧盟大国里对中国最温和的一个，对接一带一路，欢迎中国车企和电池厂落地，欧盟表决电车关税时投了弃权。新政府大概率向欧盟主流路线靠拢，贸易、投资和电车都要重新定价。地方上的右翼照样替宁德时代的电池厂说话，就业排在意识形态前面，脱钩不会一夜发生。欧洲右转已经落地，极右翼进入主流还在半路上。",
+      "status": "curated",
+      "degree": 4
+    },
+    {
       "id": "theme:safety-vs-comfort",
       "key": "safety-vs-comfort",
       "label": "安全性与舒适性叙事转移",
@@ -7418,6 +7429,17 @@
       "degree": 2
     },
     {
+      "id": "concept:wedge-strategy",
+      "key": "wedge-strategy",
+      "label": "楔子战略",
+      "fullLabel": "楔子战略",
+      "type": "concept",
+      "route": "concepts/wedge-strategy",
+      "summary": "给对手阵营里的一家单独开出好条件，让各家先算自己的账，阵营从里面松掉。",
+      "status": null,
+      "degree": 2
+    },
+    {
       "id": "theme:ev-tech-route",
       "key": "ev-tech-route",
       "label": "新能源技术路线与路径锁定",
@@ -7821,6 +7843,17 @@
       "type": "concept",
       "route": "concepts/multiethnic-nation-building",
       "summary": "多元立国指新加坡建国时不建华人国家，让各族同为新加坡人，靠这条路换来团结和发展。",
+      "status": null,
+      "degree": 1
+    },
+    {
+      "id": "concept:cordon-sanitaire-collapse",
+      "key": "cordon-sanitaire-collapse",
+      "label": "防火墙失守",
+      "fullLabel": "防火墙失守",
+      "type": "concept",
+      "route": "concepts/cordon-sanitaire-collapse",
+      "summary": "主流政党之间不让极右翼进政府的老默契，被某个主流政党为了上台主动打破，别的国家跟着学，极右翼就此进了主流。",
       "status": null,
       "degree": 1
     },
@@ -8243,6 +8276,17 @@
       "degree": 1
     },
     {
+      "id": "model:two-step-rightward-shift",
+      "key": "two-step-rightward-shift",
+      "label": "两步右转",
+      "fullLabel": "两步右转",
+      "type": "model",
+      "route": "models/two-step-rightward-shift",
+      "summary": "欧洲政坛往右走分两步，先是中左翼退场、中右翼接盘，再是中右翼被民粹带着继续往右，极右翼从配角变成主角。",
+      "status": null,
+      "degree": 1
+    },
+    {
       "id": "person:liu-daoyu",
       "key": "liu-daoyu",
       "label": "刘道玉",
@@ -8646,17 +8690,6 @@
       "type": "model",
       "route": "models/on-site-constraints",
       "summary": "一个决定好不好，要放回做决定的那个地方、那个时刻去看。离现场越远，越容易拿自己身边的条件替别人出主意。",
-      "status": null,
-      "degree": 1
-    },
-    {
-      "id": "concept:wedge-strategy",
-      "key": "wedge-strategy",
-      "label": "楔子战略",
-      "fullLabel": "楔子战略",
-      "type": "concept",
-      "route": "concepts/wedge-strategy",
-      "summary": "给对手阵营里的一家单独开出好条件，让各家先算自己的账，阵营从里面松掉。",
       "status": null,
       "degree": 1
     },
@@ -17970,6 +18003,26 @@
     {
       "source": "episode:EP246",
       "target": "theme:southeast-asia-fragmentation-and-bloc-competition",
+      "kind": "episode-theme"
+    },
+    {
+      "source": "episode:EP247",
+      "target": "concept:wedge-strategy",
+      "kind": "episode-concept"
+    },
+    {
+      "source": "episode:EP247",
+      "target": "concept:cordon-sanitaire-collapse",
+      "kind": "episode-concept"
+    },
+    {
+      "source": "episode:EP247",
+      "target": "model:two-step-rightward-shift",
+      "kind": "episode-model"
+    },
+    {
+      "source": "episode:EP247",
+      "target": "theme:sanctions-and-power-containment",
       "kind": "episode-theme"
     },
     {
