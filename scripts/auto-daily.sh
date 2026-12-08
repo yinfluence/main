@@ -324,7 +324,8 @@ scan_once() {
       local BEFORE AGENT_PID ACODE
       BEFORE=$(wc -l < "$LOG" 2>/dev/null || echo 0)
       claude -p "$(cat "$WEB/scripts/daily-agent-prompt.md")" \
-        --dangerously-skip-permissions >> "$LOG" 2>&1 &
+        --dangerously-skip-permissions --strict-mcp-config \
+    --debug-file "logs/claude-debug-$(date +%Y%m%d-%H%M%S).log" < /dev/null >> "$LOG" 2>&1 &
       AGENT_PID=$!
       if watch_agent "$AGENT_PID"; then
         wait "$AGENT_PID"; ACODE=$?
@@ -375,13 +376,17 @@ scan_once() {
 # 唤起 agent 整理直播，一轮做完清单里的所有场次。
 # 跟节目那条线共用 watch_agent / verify_online，另外多一道 audit-lives 闸门：
 # agent 的 SUMMARY 只是自我报告，机器检查和线上数据才作数。
+# 2026-12-08：12-03、12-05 两次整理都在启动后 25 分钟连会话文件都没写出来，被判卡死。
+# 卡在哪看不到，所以加 --debug-file 留启动记录；后台整理用不到 MCP 外接服务，
+# 用 --strict-mcp-config 不加载，少一个启动时可能挂住的环节（这一点是推测，待调试日志证实）。
 # 返回 0=已上线，20=失败可重试
 curate_lives_once() {
   local IDS="$1" BEFORE AGENT_PID ACODE SUM
   ensure_proxy_chain || return 20
   BEFORE=$(wc -l < "$LOG" 2>/dev/null || echo 0)
   claude -p "$(cat "$WEB/scripts/daily-live-prompt.md")" \
-    --dangerously-skip-permissions >> "$LOG" 2>&1 &
+    --dangerously-skip-permissions --strict-mcp-config \
+    --debug-file "logs/claude-debug-$(date +%Y%m%d-%H%M%S).log" < /dev/null >> "$LOG" 2>&1 &
   AGENT_PID=$!
   if watch_agent "$AGENT_PID"; then
     wait "$AGENT_PID"; ACODE=$?
