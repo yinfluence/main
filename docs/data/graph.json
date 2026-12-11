@@ -2,12 +2,12 @@
   "meta": {
     "title": "颖响力知识图谱",
     "subtitle": "节目、概念、模型、人物、主题之间的可视化连接网络",
-    "nodeCount": 829,
-    "linkCount": 3252,
+    "nodeCount": 830,
+    "linkCount": 3273,
     "typeCounts": {
       "model": 87,
       "concept": 271,
-      "live": 65,
+      "live": 66,
       "theme": 92,
       "episode": 249,
       "person": 65
@@ -158,6 +158,17 @@
       "degree": 30
     },
     {
+      "id": "theme:rule-of-law-boundaries-and-social-trust",
+      "key": "rule-of-law-boundaries-and-social-trust",
+      "label": "法治边界与社会信任",
+      "fullLabel": "法治边界与社会信任",
+      "type": "theme",
+      "route": "themes/rule-of-law-boundaries-and-social-trust",
+      "summary": "法律管到哪里、管不到哪里。规则被钻空子、被权力压过，或者根本没写进法条时，人和人之间的信任会怎么变。",
+      "status": null,
+      "degree": 29
+    },
+    {
       "id": "live:LIVE003",
       "key": "LIVE003",
       "label": "LIVE003",
@@ -187,17 +198,6 @@
       "type": "theme",
       "route": "themes/great-power-competition-and-strategic-time",
       "summary": "大国之间拼武器，也拼谁更能熬、谁先把成本降下来、谁抓住了时间窗口。",
-      "status": null,
-      "degree": 28
-    },
-    {
-      "id": "theme:rule-of-law-boundaries-and-social-trust",
-      "key": "rule-of-law-boundaries-and-social-trust",
-      "label": "法治边界与社会信任",
-      "fullLabel": "法治边界与社会信任",
-      "type": "theme",
-      "route": "themes/rule-of-law-boundaries-and-social-trust",
-      "summary": "法律管到哪里、管不到哪里。规则被钻空子、被权力压过，或者根本没写进法条时，人和人之间的信任会怎么变。",
       "status": null,
       "degree": 28
     },
@@ -598,6 +598,17 @@
       "degree": 23
     },
     {
+      "id": "model:path-dependence",
+      "key": "path-dependence",
+      "label": "路径依赖",
+      "fullLabel": "路径依赖",
+      "type": "model",
+      "route": "models/path-dependence",
+      "summary": "早期的选择一旦成功，会沉淀成习惯、资产和期待，反过来限制后来的转向。",
+      "status": null,
+      "degree": 22
+    },
+    {
       "id": "episode:EP144",
       "key": "EP144",
       "label": "EP144",
@@ -697,17 +708,6 @@
       "degree": 21
     },
     {
-      "id": "model:path-dependence",
-      "key": "path-dependence",
-      "label": "路径依赖",
-      "fullLabel": "路径依赖",
-      "type": "model",
-      "route": "models/path-dependence",
-      "summary": "早期的选择一旦成功，会沉淀成习惯、资产和期待，反过来限制后来的转向。",
-      "status": null,
-      "degree": 21
-    },
-    {
       "id": "model:strategic-timing",
       "key": "strategic-timing",
       "label": "战略时机",
@@ -759,6 +759,17 @@
       "type": "live",
       "route": "lives/LIVE057",
       "summary": "Anthropic 和 OpenAI 只签了合同，掏钱盖机房的是一层层另立的项目公司。",
+      "status": "published",
+      "degree": 21
+    },
+    {
+      "id": "live:LIVE066",
+      "key": "LIVE066",
+      "label": "LIVE066",
+      "fullLabel": "LIVE066 · 华人厨师命丧布鲁克林，真是排华吗？拆解纽约少年司法：打死人的13岁嫌犯最多关18个月！",
+      "type": "live",
+      "route": "lives/LIVE066",
+      "summary": "围殴他的三个少年没问他是哪国人，只挑看着好欺负的下手。",
       "status": "published",
       "degree": 21
     },
@@ -1203,6 +1214,17 @@
       "degree": 16
     },
     {
+      "id": "theme:founder-power-and-feedback",
+      "key": "founder-power-and-feedback",
+      "label": "创始人权力与组织反馈",
+      "fullLabel": "创始人权力与组织反馈",
+      "type": "theme",
+      "route": "themes/founder-power-and-feedback",
+      "summary": "创始人权力太强时，企业内部还剩多少真话，出了错谁能让老板听见。",
+      "status": null,
+      "degree": 15
+    },
+    {
       "id": "theme:local-government-financialization",
       "key": "local-government-financialization",
       "label": "地方政府资本化与补贴杠杆",
@@ -1221,6 +1243,17 @@
       "type": "model",
       "route": "models/principal-agent",
       "summary": "出钱或托付的一方和办事的一方不是同一个人，办事的人在乎的东西，常常跟托付他的人要的不一样。",
+      "status": null,
+      "degree": 15
+    },
+    {
+      "id": "concept:cash-optionality",
+      "key": "cash-optionality",
+      "label": "现金选择权",
+      "fullLabel": "现金选择权",
+      "type": "concept",
+      "route": "concepts/cash-optionality",
+      "summary": "现金在高波动时期的核心价值，是保留等待、谈判、退出和重新进入的选择权。",
       "status": null,
       "degree": 15
     },
@@ -1368,17 +1401,6 @@
       "degree": 15
     },
     {
-      "id": "theme:founder-power-and-feedback",
-      "key": "founder-power-and-feedback",
-      "label": "创始人权力与组织反馈",
-      "fullLabel": "创始人权力与组织反馈",
-      "type": "theme",
-      "route": "themes/founder-power-and-feedback",
-      "summary": "创始人权力太强时，企业内部还剩多少真话，出了错谁能让老板听见。",
-      "status": null,
-      "degree": 14
-    },
-    {
       "id": "theme:planned-systems-and-innovation",
       "key": "planned-systems-and-innovation",
       "label": "大计划体制与创新约束",
@@ -1408,17 +1430,6 @@
       "type": "theme",
       "route": "themes/institutional-middle-class-and-social-mobility",
       "summary": "中产的底盘从市场收入换成编制和财政供养，普通人往上走的路跟着变窄。",
-      "status": null,
-      "degree": 14
-    },
-    {
-      "id": "concept:cash-optionality",
-      "key": "cash-optionality",
-      "label": "现金选择权",
-      "fullLabel": "现金选择权",
-      "type": "concept",
-      "route": "concepts/cash-optionality",
-      "summary": "现金在高波动时期的核心价值，是保留等待、谈判、退出和重新进入的选择权。",
       "status": null,
       "degree": 14
     },
@@ -1654,6 +1665,17 @@
       "degree": 13
     },
     {
+      "id": "episode:EP137",
+      "key": "EP137",
+      "label": "EP137",
+      "fullLabel": "EP137 · 你坐的无人出租车安全吗？武汉萝卜快跑事故，给所有人提了致命醒！",
+      "type": "episode",
+      "route": "episodes/EP137",
+      "summary": "3 月 31 日晚上，武汉成批的萝卜快跑突然停在主路、大桥和跨江隧道里。交警也挪不动，只能等百度的人来恢复。随后据报三部门收紧监管，全国暂缓发放 L4 自动驾驶出租车牌照。毛病出在集中式架构，数据全交云端处理，单车便宜、好管，还能远程锁死。可云端一失联，车没有自己处置的权力，只能原地停下，一坏就是整个车队。改成分布式，监管又看不住。说到底不是路线之争，是监管要的太多，技术越发达，两边越难调和。飞机至今配两个飞行员，靠的是兜底不止一层。被替代的出租车司机，也该算进这笔账。",
+      "status": "curated",
+      "degree": 13
+    },
+    {
       "id": "episode:EP146",
       "key": "EP146",
       "label": "EP146",
@@ -1819,6 +1841,17 @@
       "degree": 12
     },
     {
+      "id": "concept:long-termism",
+      "key": "long-termism",
+      "label": "长期主义",
+      "fullLabel": "长期主义",
+      "type": "concept",
+      "route": "concepts/long-termism",
+      "summary": "以几十年甚至百年为尺度做决策，前期为长远格局多花成本、多做规划，而不是被短期利益和政绩驱动。",
+      "status": null,
+      "degree": 12
+    },
+    {
       "id": "model:political-embedded-enterprise",
       "key": "political-embedded-enterprise",
       "label": "政企嵌入企业模型",
@@ -1903,17 +1936,6 @@
       "type": "episode",
       "route": "episodes/EP120",
       "summary": "匈牙利这次大选投票率接近 80%，是 1990 年以来最高的一次，年轻人大批出门投票，欧尔班靠的六七十岁以上老人这回被压了下去。马扎尔的蒂萨党拿下过半选票，最终拿到 199 席里的 141 席，过了三分之二。他第一件事就是修宪，把总理任期限制为两届。放到欧洲看，这是一场拆雷和埋雷的牌局。俄罗斯和特朗普支持欧尔班，想在欧盟里留一颗雷，欧盟用限制拨款去拆，美国民主党那一派也站在拆雷一边。雷拆掉了，欧洲更团结，下一个冲突点可能转向东南亚。匈牙利变回不折腾的普通欧洲国家，对老百姓是好事。",
-      "status": "curated",
-      "degree": 12
-    },
-    {
-      "id": "episode:EP137",
-      "key": "EP137",
-      "label": "EP137",
-      "fullLabel": "EP137 · 你坐的无人出租车安全吗？武汉萝卜快跑事故，给所有人提了致命醒！",
-      "type": "episode",
-      "route": "episodes/EP137",
-      "summary": "3 月 31 日晚上，武汉成批的萝卜快跑突然停在主路、大桥和跨江隧道里。交警也挪不动，只能等百度的人来恢复。随后据报三部门收紧监管，全国暂缓发放 L4 自动驾驶出租车牌照。毛病出在集中式架构，数据全交云端处理，单车便宜、好管，还能远程锁死。可云端一失联，车没有自己处置的权力，只能原地停下，一坏就是整个车队。改成分布式，监管又看不住。说到底不是路线之争，是监管要的太多，技术越发达，两边越难调和。飞机至今配两个飞行员，靠的是兜底不止一层。被替代的出租车司机，也该算进这笔账。",
       "status": "curated",
       "degree": 12
     },
@@ -2105,17 +2127,6 @@
       "degree": 11
     },
     {
-      "id": "concept:long-termism",
-      "key": "long-termism",
-      "label": "长期主义",
-      "fullLabel": "长期主义",
-      "type": "concept",
-      "route": "concepts/long-termism",
-      "summary": "以几十年甚至百年为尺度做决策，前期为长远格局多花成本、多做规划，而不是被短期利益和政绩驱动。",
-      "status": null,
-      "degree": 11
-    },
-    {
       "id": "concept:active-neutrality",
       "key": "active-neutrality",
       "label": "主动中立",
@@ -2123,6 +2134,17 @@
       "type": "concept",
       "route": "concepts/active-neutrality",
       "summary": "卡在关键位置上的小国躲不开大国博弈，能长久的中立靠守住规则、主动参与定规则。",
+      "status": null,
+      "degree": 11
+    },
+    {
+      "id": "concept:organizational-silence",
+      "key": "organizational-silence",
+      "label": "组织失声",
+      "fullLabel": "组织失声",
+      "type": "concept",
+      "route": "concepts/organizational-silence",
+      "summary": "组织里知道问题的人不再开口，都等着权威表态，错误就没人去改。",
       "status": null,
       "degree": 11
     },
@@ -2178,6 +2200,17 @@
       "type": "episode",
       "route": "episodes/EP194",
       "summary": "工农中建四大行把去年 11 月下架的五年期大额存单重新上架，最高利率都是 1.6%。市面把它读成银行提前锁定成本、看好后续加息，这个逻辑正好搞反了。只有预判利率长期往下走，才会急着把当前的资金成本锁死。五年期比三年期只高一点点，等于想锁住这笔钱五年，又不肯为多出来的两年付钱。往下还有两层，储户拿 1.6% 的利息，银行拿这笔钱去置换地方债，化债的成本摊到了每个存钱的人头上。1.6 到 1.8 就是眼下的无风险利率，号称稳定四个点以上的产品，都得先问钱从哪儿赚。",
+      "status": "curated",
+      "degree": 11
+    },
+    {
+      "id": "episode:EP196",
+      "key": "EP196",
+      "label": "EP196",
+      "fullLabel": "EP196 · 韩红争议撕开公募慈善遮羞布：拒绝个人救助，合规只是表象，背后藏着圈层利益输送",
+      "type": "episode",
+      "route": "episodes/EP196",
+      "summary": "韩红基金会又一次被推上风口，传出启动了调查，真假无从查证。真正该看的是公募慈善这套模式本身。捐款来自千千万万普通人，钱汇上去之后，受益方却变成了一个个机构、一个个合作方。公募机构给的理由是合规，说个人需求属于私益求助，不在服务范围内。可法律从没禁止公募机构救助个人，规范只要求捐款不能限定唯一受益人。封死个人通道，真实原因是趋利避害。对接机构是长期稳定的合作，能稳住圈层资源、持续赚运营经费，帮扶个人零散繁琐又无利可图。几亿几十亿的爱心钱趴在账上空转，走投无路的人只能去民间平台一笔一笔地求。",
       "status": "curated",
       "degree": 11
     },
@@ -2369,17 +2402,6 @@
       "degree": 10
     },
     {
-      "id": "concept:organizational-silence",
-      "key": "organizational-silence",
-      "label": "组织失声",
-      "fullLabel": "组织失声",
-      "type": "concept",
-      "route": "concepts/organizational-silence",
-      "summary": "组织里知道问题的人不再开口，都等着权威表态，错误就没人去改。",
-      "status": null,
-      "degree": 10
-    },
-    {
       "id": "episode:EP041",
       "key": "EP041",
       "label": "EP041",
@@ -2387,6 +2409,17 @@
       "type": "episode",
       "route": "episodes/EP041",
       "summary": "有人说电车迭代快，中国设计师已经成了汽车设计的头部，这个说法站不住。电车没了中网，能变的只剩灯组和曲面，底盘又同质，外观变了，根子还是油车那套。小米汽车借保时捷和法拉利的造型，前舱没了发动机，防撞却照搬油车的梁，尾门为了显得不同改出了锐角。据说一款车最快180天就能发布，测试没做完，车主成了测试员。从小只学对错、不学妥协，设计也就少了度。车厂不怕车坏，年轻人把车当快消品，最后替资本买了单。别听人说什么，要看他做过多少测试，别被纸上谈兵的赵括骗了。",
+      "status": "curated",
+      "degree": 10
+    },
+    {
+      "id": "episode:EP062",
+      "key": "EP062",
+      "label": "EP062",
+      "fullLabel": "EP062 · 电车圈的“丐帮”是谁？帮主 9+plus“袋子”里装的都是信徒的“买命钱”。",
+      "type": "episode",
+      "route": "episodes/EP062",
+      "summary": "小米靠亲民起家，在车圈被叫作丐帮。卢伟冰（推测）去欧洲说，那边的人爱开快车，要给他们准备更坚固的车。他还说到 2027 年才能基本准备好。国内车主于是成了测试员，拿自己的性命替欧洲人试车。雷军嘴上骂黑公关，转身花钱招安黑子，钱不花在车主和产品上。出了事说是新媒体害的。刹车盘太小、车门打不开这些产品问题都不认，又造出丢轮保车这种新词。车一年卖了这么多，利润大了，小米就忘了本。有一天毁掉它的，会是看明白了的米粉。",
       "status": "curated",
       "degree": 10
     },
@@ -2468,17 +2501,6 @@
       "degree": 10
     },
     {
-      "id": "episode:EP196",
-      "key": "EP196",
-      "label": "EP196",
-      "fullLabel": "EP196 · 韩红争议撕开公募慈善遮羞布：拒绝个人救助，合规只是表象，背后藏着圈层利益输送",
-      "type": "episode",
-      "route": "episodes/EP196",
-      "summary": "韩红基金会又一次被推上风口，传出启动了调查，真假无从查证。真正该看的是公募慈善这套模式本身。捐款来自千千万万普通人，钱汇上去之后，受益方却变成了一个个机构、一个个合作方。公募机构给的理由是合规，说个人需求属于私益求助，不在服务范围内。可法律从没禁止公募机构救助个人，规范只要求捐款不能限定唯一受益人。封死个人通道，真实原因是趋利避害。对接机构是长期稳定的合作，能稳住圈层资源、持续赚运营经费，帮扶个人零散繁琐又无利可图。几亿几十亿的爱心钱趴在账上空转，走投无路的人只能去民间平台一笔一笔地求。",
-      "status": "curated",
-      "degree": 10
-    },
-    {
       "id": "episode:EP198",
       "key": "EP198",
       "label": "EP198",
@@ -2510,6 +2532,17 @@
       "summary": "越南经济在涨，跟西方处得也好，很多人觉得它前景不错。FPT 联合创始人阮成南写了一本讲胡志明早年的书，就被按反国家宣传立案拘押，出版社的人和帮着推广的博主一共五人被抓。书里没有新史料，错在把官方神圣化的领袖讲得太世俗。这件事碰上的是苏林集权后收紧的意识形态红线。苏林一辈子干公安，他把公安系的人铺进组织、纪检和电信、数据这些经济要害，用公安系去对冲军队。权力集中让高铁、港口推得更快，可执法的人下场做生意，规则就模糊了，越南换来秩序，代价可能是活力。",
       "status": "curated",
       "degree": 10
+    },
+    {
+      "id": "concept:refuge-premium",
+      "key": "refuge-premium",
+      "label": "避险溢价",
+      "fullLabel": "避险溢价",
+      "type": "concept",
+      "route": "concepts/refuge-premium",
+      "summary": "周边一乱，规则稳、能接住钱和人的地方，会被多付一笔价钱。",
+      "status": null,
+      "degree": 9
     },
     {
       "id": "concept:standard-labor-replacement",
@@ -2699,6 +2732,17 @@
       "degree": 9
     },
     {
+      "id": "episode:EP013",
+      "key": "EP013",
+      "label": "EP013",
+      "fullLabel": "EP013 · 小米汽车成都烧死人，问题出在哪里？22分钟深度分析，中国电车乱象背后的现状和真相。",
+      "type": "episode",
+      "route": "episodes/EP013",
+      "summary": "成都那起车祸里，小米汽车的车门打不开，人被烧死，不少发声的人事后还被它的法务投诉。它进场时被寄望扭转国产电车的劣币市场，结果学坏人也变成了坏人。电动门全靠电控，电池直接当底板让下层板变薄，马力拉满了，刹车和轮胎却跟不上。几十万辆车已经卖出去，大改设计公司就可能破产，比起改设计，它更可能选择堵住大家的嘴。车和冰箱彩电不同，它会要人命，最该控制的是安全风险。电车眼下便宜靠的是电价，电价背后是超越国家的博弈，谁也保证不了一直便宜。",
+      "status": "curated",
+      "degree": 9
+    },
+    {
       "id": "episode:EP014",
       "key": "EP014",
       "label": "EP014",
@@ -2783,17 +2827,6 @@
       "type": "episode",
       "route": "episodes/EP060",
       "summary": "2026 年 1 月，委内瑞拉总统马杜罗被美军带走，有人说是为了石油，有人说破坏了国际法。这件事要放进区域拒止里看。美国国力撑不起世界警察，就把欧洲、阿拉伯地区和亚洲交给各地盟友，自己先把美洲收拾干净。这套策略是美国最早做成的。1812 年它想吞下加拿大，两年后反被英军打进华盛顿，此后才学会示弱撤兵，靠门罗主义把欧洲挡在美洲之外，安心发育了一百年。美元体系如今也到了出问题的年头，特朗普的新门罗主义像老狮王收回拳头，等挑战者自己着急扑上来。",
-      "status": "curated",
-      "degree": 9
-    },
-    {
-      "id": "episode:EP062",
-      "key": "EP062",
-      "label": "EP062",
-      "fullLabel": "EP062 · 电车圈的“丐帮”是谁？帮主 9+plus“袋子”里装的都是信徒的“买命钱”。",
-      "type": "episode",
-      "route": "episodes/EP062",
-      "summary": "小米靠亲民起家，在车圈被叫作丐帮。卢伟冰（推测）去欧洲说，那边的人爱开快车，要给他们准备更坚固的车。他还说到 2027 年才能基本准备好。国内车主于是成了测试员，拿自己的性命替欧洲人试车。雷军嘴上骂黑公关，转身花钱招安黑子，钱不花在车主和产品上。出了事说是新媒体害的。刹车盘太小、车门打不开这些产品问题都不认，又造出丢轮保车这种新词。车一年卖了这么多，利润大了，小米就忘了本。有一天毁掉它的，会是看明白了的米粉。",
       "status": "curated",
       "degree": 9
     },
@@ -3007,17 +3040,6 @@
       "degree": 8
     },
     {
-      "id": "concept:refuge-premium",
-      "key": "refuge-premium",
-      "label": "避险溢价",
-      "fullLabel": "避险溢价",
-      "type": "concept",
-      "route": "concepts/refuge-premium",
-      "summary": "周边一乱，规则稳、能接住钱和人的地方，会被多付一笔价钱。",
-      "status": null,
-      "degree": 8
-    },
-    {
       "id": "model:wealth-power-reproduction",
       "key": "wealth-power-reproduction",
       "label": "财富权力再生产",
@@ -3113,6 +3135,17 @@
       "type": "concept",
       "route": "concepts/technical-shortcut",
       "summary": "抄近路的技术选择能早一步落地、早一步赚钱，代价往往留到后面，变成甩不掉的包袱。",
+      "status": null,
+      "degree": 8
+    },
+    {
+      "id": "model:succession-governance",
+      "key": "succession-governance",
+      "label": "继承治理模型",
+      "fullLabel": "继承治理模型",
+      "type": "model",
+      "route": "models/succession-governance",
+      "summary": "企业交班要提前把旧账、旧利益和旧工具处理成规则，光交头衔交不稳。",
       "status": null,
       "degree": 8
     },
@@ -3278,17 +3311,6 @@
       "type": "episode",
       "route": "episodes/EP009",
       "summary": "娃哈哈即将脆断。宗馥莉接手前它就不是一家好公司，内忧外患早已成形。内忧是 40% 多没清理的国有股权和家族小王国。外患是农夫山泉式现代企业的挤压，加上 AD 钙奶那代产品老去。宗馥莉的水平只有小学二年级。宏胜系外置利润，任人唯亲替换老员工。把农夫山泉树成假想敌，新孵化品牌一个没成。又去碰父亲留给小妈和三个孩子的海外基金，本可拿钱退出的事，升级成两地诉讼。再想把商标转进自己控股的公司，等于逼国资动手。许家印的海外信托在香港被击穿后，宏胜转出去的钱也要说清来路。",
-      "status": "curated",
-      "degree": 8
-    },
-    {
-      "id": "episode:EP013",
-      "key": "EP013",
-      "label": "EP013",
-      "fullLabel": "EP013 · 小米汽车成都烧死人，问题出在哪里？22分钟深度分析，中国电车乱象背后的现状和真相。",
-      "type": "episode",
-      "route": "episodes/EP013",
-      "summary": "成都那起车祸里，小米汽车的车门打不开，人被烧死，不少发声的人事后还被它的法务投诉。它进场时被寄望扭转国产电车的劣币市场，结果学坏人也变成了坏人。电动门全靠电控，电池直接当底板让下层板变薄，马力拉满了，刹车和轮胎却跟不上。几十万辆车已经卖出去，大改设计公司就可能破产，比起改设计，它更可能选择堵住大家的嘴。车和冰箱彩电不同，它会要人命，最该控制的是安全风险。电车眼下便宜靠的是电价，电价背后是超越国家的博弈，谁也保证不了一直便宜。",
       "status": "curated",
       "degree": 8
     },
@@ -3678,6 +3700,17 @@
       "degree": 7
     },
     {
+      "id": "concept:moral-capital",
+      "key": "moral-capital",
+      "label": "道德资本",
+      "fullLabel": "道德资本",
+      "type": "concept",
+      "route": "concepts/moral-capital",
+      "summary": "一件件实事攒下的信任，平时折不成现金，到了难处会回来，也会被借去给别的事背书。",
+      "status": null,
+      "degree": 7
+    },
+    {
       "id": "theme:price-war-and-precision-competition",
       "key": "price-war-and-precision-competition",
       "label": "低价竞争与精准打击",
@@ -3744,17 +3777,6 @@
       "degree": 7
     },
     {
-      "id": "model:succession-governance",
-      "key": "succession-governance",
-      "label": "继承治理模型",
-      "fullLabel": "继承治理模型",
-      "type": "model",
-      "route": "models/succession-governance",
-      "summary": "企业交班要提前把旧账、旧利益和旧工具处理成规则，光交头衔交不稳。",
-      "status": null,
-      "degree": 7
-    },
-    {
       "id": "theme:trust-and-asset-preservation",
       "key": "trust-and-asset-preservation",
       "label": "家族信托与资产保全",
@@ -3806,6 +3828,17 @@
       "type": "concept",
       "route": "concepts/identity-over-wealth",
       "summary": "身份压倒财富指稳定身份、编制和圈层位置开始比账面收入更能决定社会评价和生活安全感。",
+      "status": null,
+      "degree": 7
+    },
+    {
+      "id": "concept:blood-written-rules",
+      "key": "blood-written-rules",
+      "label": "血写的规则",
+      "fullLabel": "血写的规则",
+      "type": "concept",
+      "route": "concepts/blood-written-rules",
+      "summary": "今天习以为常的安全规范，是灾难和死亡换来的。忘了来历，红线就会被当成可以优化掉的成本。",
       "status": null,
       "degree": 7
     },
@@ -3982,6 +4015,17 @@
       "type": "episode",
       "route": "episodes/EP024",
       "summary": "石家庄一名外卖员要辞职，工资据说只能结两成，去找站长理论，推搡中拿刀捅了人。双方都有责任，舆论却大多站在小哥一边，因为太多人感受到了同样的压力。专送把合作变成半从属，站长手里屁大的权力也能压人，网传辞职后从 5 元一单降到 1 元一单。捅人的和被捅的本是同一种人，底层在互害。中间层同样在下坠，一份已被删改的报告写过断供率 3.7%，断供的房子远多于进了法拍的，大量房子还压在银行手里。资不抵债的资产要尽快处理，把周期拉长去找长期价值，心态比什么都要紧。",
+      "status": "curated",
+      "degree": 7
+    },
+    {
+      "id": "episode:EP027",
+      "key": "EP027",
+      "label": "EP027",
+      "fullLabel": "EP027 · 马姆达尼们会毁掉纽约乃至美国吗？18分钟了解纽约的社会实践",
+      "type": "episode",
+      "route": "episodes/EP027",
+      "summary": "马姆达尼当选纽约市长，会不会毁掉纽约乃至美国，结论是不会。美国社会是个混沌体，像道家的太极，秩序和混乱相伴而生。特朗普和 MAGA 越做越大，另一端就长出了马姆达尼。美国把社会实践放在一座城市里试，所有人都得参与。按这种看法，这样提升的是全民的民智，中国的试点长的是官员的经验。他是穆斯林，纽约这座只划红线的城市也可能反过来改变他。他经费不足，靠新媒体跳过传统媒体赢了，这条路是特朗普先走通的。真要毁灭，也不会是因为他，那是所有人共同的选择。",
       "status": "curated",
       "degree": 7
     },
@@ -4250,13 +4294,13 @@
       "degree": 6
     },
     {
-      "id": "concept:moral-capital",
-      "key": "moral-capital",
-      "label": "道德资本",
-      "fullLabel": "道德资本",
+      "id": "concept:manufactured-antagonism",
+      "key": "manufactured-antagonism",
+      "label": "对立制造",
+      "fullLabel": "对立制造",
       "type": "concept",
-      "route": "concepts/moral-capital",
-      "summary": "一件件实事攒下的信任，平时折不成现金，到了难处会回来，也会被借去给别的事背书。",
+      "route": "concepts/manufactured-antagonism",
+      "summary": "热度不够的时候，把人分成对立的两拨比做出好东西便宜得多，架子一搭，两边自己就吵起来，事件也就有了。",
       "status": null,
       "degree": 6
     },
@@ -4268,6 +4312,17 @@
       "type": "concept",
       "route": "concepts/truth-indifferent-rhetoric",
       "summary": "说话的人不在乎真假，只在乎能不能打动人、站好队、带起情绪。",
+      "status": null,
+      "degree": 6
+    },
+    {
+      "id": "theme:charity-and-moral-capital",
+      "key": "charity-and-moral-capital",
+      "label": "公益、善意与商业失灵",
+      "fullLabel": "公益、善意与商业失灵",
+      "type": "theme",
+      "route": "themes/charity-and-moral-capital",
+      "summary": "做公益攒下的信任怎样在难处兑现，又怎样被挪去背书。公募慈善的钱，为什么到不了具体的人手里。",
       "status": null,
       "degree": 6
     },
@@ -4301,6 +4356,17 @@
       "type": "model",
       "route": "models/centralized-control-backfire",
       "summary": "把控制权收到中心，换来便宜、好管、能远程锁死，也把所有失效点收到了同一处。",
+      "status": null,
+      "degree": 6
+    },
+    {
+      "id": "concept:succession-vacuum",
+      "key": "succession-vacuum",
+      "label": "接班人真空",
+      "fullLabel": "接班人真空",
+      "type": "concept",
+      "route": "concepts/succession-vacuum",
+      "summary": "强人统治越久，越难允许真正二号人物成长，交棒时就越容易出现接班人真空。",
       "status": null,
       "degree": 6
     },
@@ -4470,17 +4536,6 @@
       "degree": 6
     },
     {
-      "id": "concept:blood-written-rules",
-      "key": "blood-written-rules",
-      "label": "血写的规则",
-      "fullLabel": "血写的规则",
-      "type": "concept",
-      "route": "concepts/blood-written-rules",
-      "summary": "今天习以为常的安全规范，是灾难和死亡换来的。忘了来历，红线就会被当成可以优化掉的成本。",
-      "status": null,
-      "degree": 6
-    },
-    {
       "id": "concept:wartime-oil-stockpiling",
       "key": "wartime-oil-stockpiling",
       "label": "战备储油",
@@ -4532,17 +4587,6 @@
       "type": "episode",
       "route": "episodes/EP019",
       "summary": "小 Lin 说制裁的成功率只有 10% 左右，可欧美这么多国家一直在用，领导人不可能个个都算错。制裁的短期逻辑是胁迫，中期是制造不稳定。更深一层是个人判断，压住对手集团的经济体量，不让它整体做大。一战二战的教训是，世界大战只在两个集团势均力敌时才打得起来。照这个读法，古巴、委内瑞拉不能富，伊朗不能强过沙特，朝鲜不能强过韩国，俄罗斯被制裁磨掉了苏联的家底。按这把尺子量，几年前的制裁成功率接近百分之百，一些国家崛起之后就不好说了。",
-      "status": "curated",
-      "degree": 6
-    },
-    {
-      "id": "episode:EP027",
-      "key": "EP027",
-      "label": "EP027",
-      "fullLabel": "EP027 · 马姆达尼们会毁掉纽约乃至美国吗？18分钟了解纽约的社会实践",
-      "type": "episode",
-      "route": "episodes/EP027",
-      "summary": "马姆达尼当选纽约市长，会不会毁掉纽约乃至美国，结论是不会。美国社会是个混沌体，像道家的太极，秩序和混乱相伴而生。特朗普和 MAGA 越做越大，另一端就长出了马姆达尼。美国把社会实践放在一座城市里试，所有人都得参与。按这种看法，这样提升的是全民的民智，中国的试点长的是官员的经验。他是穆斯林，纽约这座只划红线的城市也可能反过来改变他。他经费不足，靠新媒体跳过传统媒体赢了，这条路是特朗普先走通的。真要毁灭，也不会是因为他，那是所有人共同的选择。",
       "status": "curated",
       "degree": 6
     },
@@ -4767,13 +4811,13 @@
       "degree": 5
     },
     {
-      "id": "concept:manufactured-antagonism",
-      "key": "manufactured-antagonism",
-      "label": "对立制造",
-      "fullLabel": "对立制造",
+      "id": "concept:moral-interpretive-authority",
+      "key": "moral-interpretive-authority",
+      "label": "道德解释权",
+      "fullLabel": "道德解释权",
       "type": "concept",
-      "route": "concepts/manufactured-antagonism",
-      "summary": "热度不够的时候，把人分成对立的两拨比做出好东西便宜得多，架子一搭，两边自己就吵起来，事件也就有了。",
+      "route": "concepts/moral-interpretive-authority",
+      "summary": "一个群体自认有资格替他人和外部事物定义意义、判定对错，把别人收编进自己的叙事里。",
       "status": null,
       "degree": 5
     },
@@ -4789,6 +4833,17 @@
       "degree": 5
     },
     {
+      "id": "concept:outsourced-discernment",
+      "key": "outsourced-discernment",
+      "label": "分辨外包",
+      "fullLabel": "分辨外包",
+      "type": "concept",
+      "route": "concepts/outsourced-discernment",
+      "summary": "个体放弃自己分辨好坏，默认有监管机构或可信的品牌替自己事先把过关，自己只管享受结果。",
+      "status": null,
+      "degree": 5
+    },
+    {
       "id": "concept:welfare-ratchet",
       "key": "welfare-ratchet",
       "label": "福利棘轮",
@@ -4796,17 +4851,6 @@
       "type": "concept",
       "route": "concepts/welfare-ratchet",
       "summary": "补贴和福利只能加不能减。经济做好选民不一定加分，砍福利一定下台，政客被锁进透支未来的短期维稳。",
-      "status": null,
-      "degree": 5
-    },
-    {
-      "id": "theme:charity-and-moral-capital",
-      "key": "charity-and-moral-capital",
-      "label": "公益、善意与商业失灵",
-      "fullLabel": "公益、善意与商业失灵",
-      "type": "theme",
-      "route": "themes/charity-and-moral-capital",
-      "summary": "做公益攒下的信任怎样在难处兑现，又怎样被挪去背书。公募慈善的钱，为什么到不了具体的人手里。",
       "status": null,
       "degree": 5
     },
@@ -4895,17 +4939,6 @@
       "type": "theme",
       "route": "themes/price-support-and-balance-sheet",
       "summary": "房价和地价被各种办法托在账面上，银行的抵押物不减值，报表就过得去。代价是真实价格一直出不来。",
-      "status": null,
-      "degree": 5
-    },
-    {
-      "id": "concept:succession-vacuum",
-      "key": "succession-vacuum",
-      "label": "接班人真空",
-      "fullLabel": "接班人真空",
-      "type": "concept",
-      "route": "concepts/succession-vacuum",
-      "summary": "强人统治越久，越难允许真正二号人物成长，交棒时就越容易出现接班人真空。",
       "status": null,
       "degree": 5
     },
@@ -5427,17 +5460,6 @@
       "degree": 4
     },
     {
-      "id": "concept:moral-interpretive-authority",
-      "key": "moral-interpretive-authority",
-      "label": "道德解释权",
-      "fullLabel": "道德解释权",
-      "type": "concept",
-      "route": "concepts/moral-interpretive-authority",
-      "summary": "一个群体自认有资格替他人和外部事物定义意义、判定对错，把别人收编进自己的叙事里。",
-      "status": null,
-      "degree": 4
-    },
-    {
       "id": "model:non-monetary-legacy",
       "key": "non-monetary-legacy",
       "label": "非货币遗产",
@@ -5445,17 +5467,6 @@
       "type": "model",
       "route": "models/non-monetary-legacy",
       "summary": "一个人能留下的，除了钱，还有改变了多少人的命运、传下去的家风和看世界的办法。",
-      "status": null,
-      "degree": 4
-    },
-    {
-      "id": "concept:outsourced-discernment",
-      "key": "outsourced-discernment",
-      "label": "分辨外包",
-      "fullLabel": "分辨外包",
-      "type": "concept",
-      "route": "concepts/outsourced-discernment",
-      "summary": "个体放弃自己分辨好坏，默认有监管机构或可信的品牌替自己事先把过关，自己只管享受结果。",
       "status": null,
       "degree": 4
     },
@@ -6637,6 +6648,17 @@
       "degree": 3
     },
     {
+      "id": "concept:enforcement-vacuum",
+      "key": "enforcement-vacuum",
+      "label": "执法真空",
+      "fullLabel": "执法真空",
+      "type": "concept",
+      "route": "concepts/enforcement-vacuum",
+      "summary": "产权和法律都清晰，却没有任何一方有权强制执行，权利人只能自认损失或两败俱伤的空档地带。",
+      "status": null,
+      "degree": 3
+    },
+    {
       "id": "theme:smart-products-and-ownership-boundaries",
       "key": "smart-products-and-ownership-boundaries",
       "label": "智能产品与所有权边界",
@@ -7579,17 +7601,6 @@
       "type": "model",
       "route": "models/strategic-counteroffensive-turning-point",
       "summary": "长期战争一般要走过被动防守、互相僵持、战略反攻三段。弱势一方以前的打击多半是做样子，到了能拿到结果、还打到对方首都的时候，就接近反攻拐点了。",
-      "status": null,
-      "degree": 2
-    },
-    {
-      "id": "concept:enforcement-vacuum",
-      "key": "enforcement-vacuum",
-      "label": "执法真空",
-      "fullLabel": "执法真空",
-      "type": "concept",
-      "route": "concepts/enforcement-vacuum",
-      "summary": "产权和法律都清晰，却没有任何一方有权强制执行，权利人只能自认损失或两败俱伤的空档地带。",
       "status": null,
       "degree": 2
     },
@@ -25373,6 +25384,111 @@
     {
       "source": "live:LIVE065",
       "target": "theme:narrative-speculation-and-retail-traps",
+      "kind": "live-theme"
+    },
+    {
+      "source": "live:LIVE066",
+      "target": "episode:EP027",
+      "kind": "live-episode"
+    },
+    {
+      "source": "live:LIVE066",
+      "target": "episode:EP196",
+      "kind": "live-episode"
+    },
+    {
+      "source": "live:LIVE066",
+      "target": "episode:EP013",
+      "kind": "live-episode"
+    },
+    {
+      "source": "live:LIVE066",
+      "target": "episode:EP137",
+      "kind": "live-episode"
+    },
+    {
+      "source": "live:LIVE066",
+      "target": "episode:EP062",
+      "kind": "live-episode"
+    },
+    {
+      "source": "live:LIVE066",
+      "target": "concept:manufactured-antagonism",
+      "kind": "live-concept"
+    },
+    {
+      "source": "live:LIVE066",
+      "target": "concept:enforcement-vacuum",
+      "kind": "live-concept"
+    },
+    {
+      "source": "live:LIVE066",
+      "target": "concept:long-termism",
+      "kind": "live-concept"
+    },
+    {
+      "source": "live:LIVE066",
+      "target": "concept:moral-interpretive-authority",
+      "kind": "live-concept"
+    },
+    {
+      "source": "live:LIVE066",
+      "target": "concept:moral-capital",
+      "kind": "live-concept"
+    },
+    {
+      "source": "live:LIVE066",
+      "target": "concept:outsourced-discernment",
+      "kind": "live-concept"
+    },
+    {
+      "source": "live:LIVE066",
+      "target": "concept:blood-written-rules",
+      "kind": "live-concept"
+    },
+    {
+      "source": "live:LIVE066",
+      "target": "concept:organizational-silence",
+      "kind": "live-concept"
+    },
+    {
+      "source": "live:LIVE066",
+      "target": "concept:succession-vacuum",
+      "kind": "live-concept"
+    },
+    {
+      "source": "live:LIVE066",
+      "target": "concept:cash-optionality",
+      "kind": "live-concept"
+    },
+    {
+      "source": "live:LIVE066",
+      "target": "concept:refuge-premium",
+      "kind": "live-concept"
+    },
+    {
+      "source": "live:LIVE066",
+      "target": "model:succession-governance",
+      "kind": "live-model"
+    },
+    {
+      "source": "live:LIVE066",
+      "target": "model:path-dependence",
+      "kind": "live-model"
+    },
+    {
+      "source": "live:LIVE066",
+      "target": "theme:charity-and-moral-capital",
+      "kind": "live-theme"
+    },
+    {
+      "source": "live:LIVE066",
+      "target": "theme:rule-of-law-boundaries-and-social-trust",
+      "kind": "live-theme"
+    },
+    {
+      "source": "live:LIVE066",
+      "target": "theme:founder-power-and-feedback",
       "kind": "live-theme"
     },
     {

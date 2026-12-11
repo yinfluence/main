@@ -1,0 +1,71 @@
+{
+  "id": "liang-jiecai",
+  "name": "梁杰财",
+  "kind": "event",
+  "asOf": "2026-12-11",
+  "aliases": [
+    "Jacky Liang",
+    "梁杰才",
+    "华人厨师遇害案",
+    "纽约华人厨师案"
+  ],
+  "summary": "梁杰财指 2026 年 11 月底在纽约布鲁克林地铁站被三名少年围殴致死的 42 岁华人厨师。LIVE066 判断这件事跟排华关系不大，问题出在纽约的少年司法。",
+  "description": "梁杰财是在纽约做厨师的中国移民，42 岁。2026 年 11 月 25 日晚上他下班坐地铁回家，在布鲁克林的地铁站台上被三名少年殴打，三人分别是 17 岁、15 岁和 12 岁。他伤重住院，12 月 4 日去世。最小的嫌犯在羁押期间满了 13 岁，指控升级为谋杀，按纽约的少年司法最多羁押十八个月。17 岁的嫌犯被大陪审团以谋杀等罪名起诉。川普称最小的嫌犯是禽兽，说他该付出大得多的代价。家属在 GoFundMe 发起募捐，几天里筹到数百万美元，孙宇晨 15 万美元是单笔最高。\n\nLIVE066 说网上多把它讲成排华，可那几个孩子不问国籍，专挑看着弱的人下手，要怪的是蓝州偏袒未成年犯的法律。",
+  "conflictNotes": [
+    "一种读法是排华和族群仇恨，另一种读法是少年司法和执法松弛，LIVE066 站后一种。",
+    "捐款被当成善意，也被拿来比谁捐得多，名人被要求表态，逼捐的争议跟着出来。"
+  ],
+  "programAssociations": [
+    {
+      "title": "问题出在少年司法",
+      "episodes": [
+        "LIVE066"
+      ],
+      "note": "LIVE066 开场就讲这件事，说三个少年专挑单身、看着弱的人下手，跟受害者是不是华人关系不大。纽约长期是蓝州，未成年人信息不公开，十二三岁犯重罪也很难按重罪办，最小的嫌犯最多关十八个月。后半段讲捐款，也讲逼捐，说孙宇晨出手以后捐款的味道变了。"
+    }
+  ],
+  "aftermathNotes": [
+    "最小的嫌犯指控升级为谋杀，17 岁的嫌犯被大陪审团起诉。",
+    "募捐金额几天里从几百万涨到近千万美元，谷爱凌、王嘉尔、刘亦菲等人都捐了款。"
+  ],
+  "signalNotes": [
+    "一起刑案被说成族群对立时，先看行凶的人挑人看的是什么。",
+    "嫌犯年龄和可判的刑期，比舆论的热度更能说明这件事会怎么收场。"
+  ],
+  "extensionNotes": [
+    {
+      "title": "马姆达尼",
+      "note": "LIVE066 说纽约亚裔将近一半投给了马姆达尼，今天上街抗议的人，很多正是当年选他的人。"
+    },
+    {
+      "title": "执法真空",
+      "note": "法律管不住、警察不出手，受害的是附近的普通人。"
+    }
+  ],
+  "relatedKeywords": [
+    "trump"
+  ],
+  "sources": [
+    {
+      "title": "Chinese immigrant chef dies after NYC subway attack, 12-year-old among charged（PBS NewsHour）",
+      "url": "https://www.pbs.org/newshour/nation/chinese-immigrant-chef-dies-after-nyc-subway-attack-12-year-old-among-charged",
+      "note": "核对受害者 42 岁、三名嫌犯年龄、去世日期。"
+    },
+    {
+      "title": "Jacky Liang killing: 2 teens now face murder charges（ABC7 New York）",
+      "url": "https://abc7ny.com/post/youngest-suspect-jacky-liang-killing-appear-family-court-outrage-grows/20127441/",
+      "note": "核对指控升级为谋杀、最小嫌犯最多羁押十八个月。"
+    },
+    {
+      "title": "孙宇晨向纽约地铁遇袭华人厨师梁杰财捐赠15万美元（新浪）",
+      "url": "https://k.sina.cn/article_2792589472_a67388a004001qsox.html",
+      "note": "核对孙宇晨 15 万美元为单笔最高。"
+    }
+  ],
+  "episodes": [
+    {
+      "id": "LIVE066",
+      "note": "判断这件事跟排华关系不大，问题出在纽约偏袒未成年犯的少年司法。"
+    }
+  ]
+}
