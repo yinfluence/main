@@ -1,0 +1,66 @@
+{
+  "id": "anutin-charnvirakul",
+  "name": "阿努廷",
+  "kind": "person",
+  "asOf": "2026-12-11",
+  "aliases": [
+    "阿努廷·参威拉军",
+    "Anutin Charnvirakul"
+  ],
+  "summary": "阿努廷是泰国自豪泰党党首、现任总理。EP249 里他是 2026 年大选的赢家，代表保守派。",
+  "description": "阿努廷出身建筑业家族，当过卫生部长和副总理，2022 年推动大麻合法化出名。2025 年 9 月佩通坦被解职后他接任总理，2026 年 2 月大选自豪泰党拿下第一大党，他和为泰党联合组阁，再次当选总理。",
+  "basicIntro": "泰国自豪泰党党首，曾任卫生部长、副总理，2025 年 9 月起任总理，2026 年大选后连任。",
+  "programRole": "EP249 把他放在保守派一边，说自豪泰党靠边境危机带起的民族主义情绪，在 2026 年大选里全面胜出。",
+  "programAssociations": [
+    {
+      "title": "保守派的赢家",
+      "episodes": [
+        "EP249"
+      ],
+      "note": "EP249 说 2026 年大选自豪泰党成了第一大党，阿努廷出任总理，他信家族的为泰党跌到第三。节目判断这场胜利跟泰柬边境冲突带起的爱国情绪分不开。"
+    }
+  ],
+  "styleNotes": [
+    "擅长在各派之间做交易，自豪泰党多年来靠跟不同阵营联合进入政府。"
+  ],
+  "methodNotes": [
+    "借边境问题摆出强硬姿态，把对手的外交处理说成软弱。"
+  ],
+  "extensionNotes": [
+    {
+      "title": "他信",
+      "note": "阿努廷击败的对手家族，大选后又成了联合政府的伙伴。"
+    },
+    {
+      "title": "柬埔寨",
+      "note": "边境冲突的对手，是阿努廷强硬姿态的对象。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Anutin Charnvirakul（Wikipedia）",
+      "url": "https://en.wikipedia.org/wiki/Anutin_Charnvirakul",
+      "note": "核对党首身份、曾任卫生部长、2025 年 9 月接任总理。"
+    },
+    {
+      "title": "2026 Thai general election（Wikipedia）",
+      "url": "https://en.wikipedia.org/wiki/2026_Thai_general_election",
+      "note": "核对 2 月 8 日大选自豪泰党第一、人民党第二、为泰党 74 席第三，阿努廷再次当选总理。"
+    },
+    {
+      "title": "Thai Election Body Certifies Most Parliamentary Seats（The Diplomat）",
+      "url": "https://thediplomat.com/2026/02/thai-election-body-certifies-most-parliamentary-seats-affirming-bhumjaithai-victory/",
+      "note": "核对自豪泰党获胜并与为泰党组阁。"
+    }
+  ],
+  "relatedKeywords": [
+    "thailand",
+    "thaksin-shinawatra"
+  ],
+  "episodes": [
+    {
+      "id": "EP249",
+      "note": "2026 年大选赢家，节目说保守派借边境危机的爱国情绪胜出。"
+    }
+  ]
+}

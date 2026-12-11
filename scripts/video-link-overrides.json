@@ -1339,5 +1339,11 @@
       "platform": "youtube",
       "url": "https://www.youtube.com/watch?v=_4oVwLOWrIo"
     }
+  },
+  "EP249": {
+    "youtube": {
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=hZtgiD8VaTI"
+    }
   }
 }

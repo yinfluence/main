@@ -1,0 +1,65 @@
+{
+  "id": "cambodia",
+  "name": "柬埔寨",
+  "kind": "geography",
+  "asOf": "2026-12-11",
+  "sources": [
+    {
+      "title": "Cambodia–Thailand border conflict（Wikipedia）",
+      "url": "https://en.wikipedia.org/wiki/2025_Cambodian%E2%80%93Thai_border_conflict",
+      "note": "核对 2025 年 7 月五天交火、12 月再度交火和年底第二份停火协议。"
+    },
+    {
+      "title": "Thai and Cambodian leaders agree to renew a ceasefire（美联社转载，2025-12-12）",
+      "url": "https://www.adn.com/nation-world/2025/12/12/thai-and-cambodian-leaders-agree-to-renew-a-ceasefire-after-days-of-deadly-clashes-trump-says/",
+      "note": "核对 12 月交火后两国同意恢复停火。"
+    }
+  ],
+  "aliases": [
+    "柬"
+  ],
+  "summary": "柬埔寨是中南半岛上与泰国接壤的君主立宪国家。EP249 里它是泰柬边境冲突的另一方。",
+  "description": "柬埔寨西北边和泰国接壤，边界有几段长期有争议，柏威夏寺一带最出名。洪森执政近四十年，2023 年把总理位子交给儿子洪玛奈，自己改任参议院主席。2025 年 6 月，洪森公开了和泰国总理佩通坦的通话录音，7 月两国爆发五天交火，12 月再打一轮，年底签了第二份停火协议。\n\nEP249 把柬埔寨放在泰国内政的另一头讲，说这场冲突对泰国保守派是转移矛盾的工具，柬埔寨自己的内政考量留到下次专门讲。",
+  "positionNotes": [
+    "它跟泰国的边境争端有一百多年，法属殖民时期划的地图是争执的源头。",
+    "洪森家族的父子交接，也让柬埔寨有自己的内政需要。"
+  ],
+  "programAssociations": [
+    {
+      "title": "泰柬边境冲突",
+      "episodes": [
+        "EP249"
+      ],
+      "note": "EP249 说柏威夏寺 1962 年被国际法院判给柬埔寨，泰国一直不服。2025 年冲突升级的时间，正赶上佩通坦录音门，泰国保守派借爱国情绪在大选里胜出。节目把这场冲突读成泰国内政的延伸。"
+    }
+  ],
+  "signalNotes": [
+    "泰柬边境一有交火，先看两国国内这时候各在吵什么。",
+    "洪森一方公开外国领导人的私下通话，说明边境问题已经被拿来做国内政治。"
+  ],
+  "extensionNotes": [
+    {
+      "title": "柏威夏寺",
+      "note": "两国争端的焦点。"
+    },
+    {
+      "title": "泰国",
+      "note": "冲突的另一方，EP249 的主角。"
+    },
+    {
+      "title": "东南亚",
+      "note": "东南亚火药桶系列，柬埔寨预告会单独成篇。"
+    }
+  ],
+  "relatedKeywords": [
+    "thailand",
+    "preah-vihear-temple",
+    "dong-nan-ya"
+  ],
+  "episodes": [
+    {
+      "id": "EP249",
+      "note": "泰柬边境冲突的另一方，节目说柬埔寨的内政考量下次单独讲。"
+    }
+  ]
+}

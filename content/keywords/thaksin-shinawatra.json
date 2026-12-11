@@ -1,0 +1,62 @@
+{
+  "id": "thaksin-shinawatra",
+  "name": "他信",
+  "kind": "person",
+  "asOf": "2026-12-11",
+  "aliases": [
+    "他信·西那瓦",
+    "Thaksin Shinawatra",
+    "他信家族"
+  ],
+  "summary": "他信是泰国前总理，他信家族二十年里一次次赢选举、一次次被推翻。EP249 说这一派在 2026 年大选跌到第三。",
+  "description": "他信是电信商人出身，2001 年当上总理，靠给农民补贴、搞全民医保赢得北部和东北部农民的支持。2006 年军方政变推翻他，之后他长期流亡海外，2023 年回国。他的妹妹英拉 2011 年当选总理，2014 年被法院解职、军方再次政变。他的女儿佩通坦 2024 年当选总理，2025 年 8 月因和洪森的通话录音被宪法法院解职。",
+  "basicIntro": "泰国前总理，为泰党背后的实际领袖，妹妹英拉、女儿佩通坦先后当过总理。",
+  "programRole": "EP249 拿他信家族讲旧秩序的另一头，说他们在旧体制里给底层分一杯羹，如今被年轻人的改革派超了过去。",
+  "programAssociations": [
+    {
+      "title": "选一次赢一次，赢一次被推翻一次",
+      "episodes": [
+        "EP249"
+      ],
+      "note": "EP249 说 2006 年军方推翻他信以后，他信派选一次赢一次，赢一次就被推翻一次，英拉和佩通坦都没躲过。红衫军那一代人老了，2026 年为泰党只拿到 74 席，排第三。"
+    }
+  ],
+  "styleNotes": [
+    "用补贴和农村建设拉票，是典型的民粹路线。"
+  ],
+  "methodNotes": [
+    "靠家族成员轮流出面执政，自己在幕后掌舵。"
+  ],
+  "extensionNotes": [
+    {
+      "title": "阿努廷",
+      "note": "打败为泰党、又拉它组阁的对手。"
+    },
+    {
+      "title": "泰国",
+      "note": "他信派和保守派的二十年拉锯是泰国政治的主线。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Thaksin Shinawatra（Wikipedia）",
+      "url": "https://en.wikipedia.org/wiki/Thaksin_Shinawatra",
+      "note": "核对 2001 年任总理、2006 年被政变推翻、2023 年回国。"
+    },
+    {
+      "title": "The leaked phone call at the heart of Thailand and Cambodia's escalating conflict（雅虎新闻）",
+      "url": "https://www.yahoo.com/news/articles/leaked-phone-call-heart-escalating-123856111.html",
+      "note": "核对佩通坦与洪森通话录音被公开、她随后被停职。"
+    }
+  ],
+  "relatedKeywords": [
+    "thailand",
+    "anutin-charnvirakul"
+  ],
+  "episodes": [
+    {
+      "id": "EP249",
+      "note": "他信家族一次次赢选举、一次次被推翻，2026 年为泰党跌到第三。"
+    }
+  ]
+}

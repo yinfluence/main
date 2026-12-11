@@ -2,14 +2,14 @@
   "meta": {
     "title": "颖响力知识图谱",
     "subtitle": "节目、概念、模型、人物、主题之间的可视化连接网络",
-    "nodeCount": 827,
-    "linkCount": 3247,
+    "nodeCount": 829,
+    "linkCount": 3252,
     "typeCounts": {
       "model": 87,
-      "concept": 270,
+      "concept": 271,
       "live": 65,
       "theme": 92,
-      "episode": 248,
+      "episode": 249,
       "person": 65
     }
   },
@@ -686,6 +686,17 @@
       "degree": 22
     },
     {
+      "id": "theme:southeast-asia-fragmentation-and-bloc-competition",
+      "key": "southeast-asia-fragmentation-and-bloc-competition",
+      "label": "东南亚裂变与集团竞争",
+      "fullLabel": "东南亚裂变与集团竞争",
+      "type": "theme",
+      "route": "themes/southeast-asia-fragmentation-and-bloc-competition",
+      "summary": "讨论东南亚如何从缓冲地带变成各方拉扯、重新站队和内部裂变并行发生的高风险区域。",
+      "status": null,
+      "degree": 21
+    },
+    {
       "id": "model:path-dependence",
       "key": "path-dependence",
       "label": "路径依赖",
@@ -750,17 +761,6 @@
       "summary": "Anthropic 和 OpenAI 只签了合同，掏钱盖机房的是一层层另立的项目公司。",
       "status": "published",
       "degree": 21
-    },
-    {
-      "id": "theme:southeast-asia-fragmentation-and-bloc-competition",
-      "key": "southeast-asia-fragmentation-and-bloc-competition",
-      "label": "东南亚裂变与集团竞争",
-      "fullLabel": "东南亚裂变与集团竞争",
-      "type": "theme",
-      "route": "themes/southeast-asia-fragmentation-and-bloc-competition",
-      "summary": "讨论东南亚如何从缓冲地带变成各方拉扯、重新站队和内部裂变并行发生的高风险区域。",
-      "status": null,
-      "degree": 20
     },
     {
       "id": "theme:real-estate-deleveraging",
@@ -2611,6 +2611,17 @@
       "degree": 9
     },
     {
+      "id": "theme:authoritarian-succession-and-state-fragility",
+      "key": "authoritarian-succession-and-state-fragility",
+      "label": "威权继承与国家裂缝",
+      "fullLabel": "威权继承与国家裂缝",
+      "type": "theme",
+      "route": "themes/authoritarian-succession-and-state-fragility",
+      "summary": "强人或神权体制在换人的时候，平时压住的合法性、宗教权威和族群矛盾会一起翻出来。",
+      "status": null,
+      "degree": 9
+    },
+    {
       "id": "theme:small-state-balancing",
       "key": "small-state-balancing",
       "label": "小国平衡与地缘生存",
@@ -2985,6 +2996,17 @@
       "degree": 9
     },
     {
+      "id": "model:safety-valve-governance",
+      "key": "safety-valve-governance",
+      "label": "安全阀治理模型",
+      "fullLabel": "安全阀治理模型",
+      "type": "model",
+      "route": "models/safety-valve-governance",
+      "summary": "体系会留下分流焦虑的中间人和出口，越位了就收住。出口留得太少，压力会挑别的事往外冒。",
+      "status": null,
+      "degree": 8
+    },
+    {
       "id": "concept:refuge-premium",
       "key": "refuge-premium",
       "label": "避险溢价",
@@ -3124,17 +3146,6 @@
       "type": "concept",
       "route": "concepts/credential-rent",
       "summary": "学历、头衔、家世、圈层被当成一笔能反复出租的资产，持续换来钱、信任和资源。",
-      "status": null,
-      "degree": 8
-    },
-    {
-      "id": "theme:authoritarian-succession-and-state-fragility",
-      "key": "authoritarian-succession-and-state-fragility",
-      "label": "威权继承与国家裂缝",
-      "fullLabel": "威权继承与国家裂缝",
-      "type": "theme",
-      "route": "themes/authoritarian-succession-and-state-fragility",
-      "summary": "强人或神权体制在换人的时候，平时压住的合法性、宗教权威和族群矛盾会一起翻出来。",
       "status": null,
       "degree": 8
     },
@@ -3643,17 +3654,6 @@
       "summary": "转回城投账上的一千多万，填的是饭店欠账和编外人员的工资。",
       "status": "published",
       "degree": 8
-    },
-    {
-      "id": "model:safety-valve-governance",
-      "key": "safety-valve-governance",
-      "label": "安全阀治理模型",
-      "fullLabel": "安全阀治理模型",
-      "type": "model",
-      "route": "models/safety-valve-governance",
-      "summary": "体系会留下分流焦虑的中间人和出口，越位了就收住。出口留得太少，压力会挑别的事往外冒。",
-      "status": null,
-      "degree": 7
     },
     {
       "id": "concept:performative-innovation",
@@ -4855,6 +4855,17 @@
       "degree": 5
     },
     {
+      "id": "concept:succession-fracture",
+      "key": "succession-fracture",
+      "label": "继承裂缝",
+      "fullLabel": "继承裂缝",
+      "type": "concept",
+      "route": "concepts/succession-fracture",
+      "summary": "一个体制交棒时，职位能指定下来，合法性却不一定跟着过去，原来被强人压住的矛盾会在这时一起裂开。",
+      "status": null,
+      "degree": 5
+    },
+    {
       "id": "model:succession-fracture-model",
       "key": "succession-fracture-model",
       "label": "继承裂缝模型",
@@ -5328,6 +5339,17 @@
       "degree": 5
     },
     {
+      "id": "episode:EP249",
+      "key": "EP249",
+      "label": "EP249",
+      "fullLabel": "EP249 · 东南亚火药桶之泰国篇：诅咒正在应验？微笑国度成区域最大变数！",
+      "type": "episode",
+      "route": "episodes/EP249",
+      "summary": "泰国在外人眼里是沙滩、寺庙和微笑，政治却已经走到一个危险的关口。拉玛十世继位后王室威望一路往下掉，王室、军方和老贵族靠法院和军队守着旧秩序。他信家族一次次赢下选举，又一次次被推翻，2026 年 2 月大选跌到第三。自豪泰党成了第一大党，年轻人撑起的人民党稳居第二。2025 年泰柬边境在柏威夏寺一带交火，正赶上佩通坦录音门，民族主义情绪帮保守派赢了大选。年轻人的不满找不到制度出口，泰国成了东南亚最不稳的变量之一。",
+      "status": "curated",
+      "degree": 5
+    },
+    {
       "id": "theme:liquor-financialization-and-table-culture",
       "key": "liquor-financialization-and-table-culture",
       "label": "白酒金融化与餐桌秩序",
@@ -5500,17 +5522,6 @@
       "type": "concept",
       "route": "concepts/route-substitution-illusion",
       "summary": "新的港口、陆路或航线可以分流局部业务，但很难在短期内替代真正的世界级主通道。",
-      "status": null,
-      "degree": 4
-    },
-    {
-      "id": "concept:succession-fracture",
-      "key": "succession-fracture",
-      "label": "继承裂缝",
-      "fullLabel": "继承裂缝",
-      "type": "concept",
-      "route": "concepts/succession-fracture",
-      "summary": "一个体制交棒时，职位能指定下来，合法性却不一定跟着过去，原来被强人压住的矛盾会在这时一起裂开。",
       "status": null,
       "degree": 4
     },
@@ -9042,6 +9053,17 @@
       "type": "concept",
       "route": "concepts/direct-transfer-consumption",
       "summary": "现金直接到普通人手里，会流进菜市场、药店这些毛细血管，形成朴素但真实的消费循环。",
+      "status": null,
+      "degree": 1
+    },
+    {
+      "id": "concept:diversionary-conflict",
+      "key": "diversionary-conflict",
+      "label": "转移式冲突",
+      "fullLabel": "转移式冲突",
+      "type": "concept",
+      "route": "concepts/diversionary-conflict",
+      "summary": "国内压力大的时候，执政的一方借一场可控的对外冲突，把民众的注意力从国内问题引开，顺手压住反对派。",
       "status": null,
       "degree": 1
     },
@@ -18091,6 +18113,31 @@
     {
       "source": "episode:EP248",
       "target": "theme:ev-design-and-technology-shortcuts",
+      "kind": "episode-theme"
+    },
+    {
+      "source": "episode:EP249",
+      "target": "concept:diversionary-conflict",
+      "kind": "episode-concept"
+    },
+    {
+      "source": "episode:EP249",
+      "target": "concept:succession-fracture",
+      "kind": "episode-concept"
+    },
+    {
+      "source": "episode:EP249",
+      "target": "model:safety-valve-governance",
+      "kind": "episode-model"
+    },
+    {
+      "source": "episode:EP249",
+      "target": "theme:southeast-asia-fragmentation-and-bloc-competition",
+      "kind": "episode-theme"
+    },
+    {
+      "source": "episode:EP249",
+      "target": "theme:authoritarian-succession-and-state-fragility",
       "kind": "episode-theme"
     },
     {

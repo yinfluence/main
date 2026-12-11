@@ -1,0 +1,62 @@
+{
+  "id": "preah-vihear-temple",
+  "name": "柏威夏寺",
+  "kind": "geography",
+  "asOf": "2026-12-11",
+  "sources": [
+    {
+      "title": "Temple of Preah Vihear（Wikipedia）",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Preah_Vihear",
+      "note": "核对它是 11 世纪前后的高棉印度教寺庙，1962 年国际法院判归柬埔寨，2008 年列入世界遗产，2013 年国际法院再作解释。"
+    },
+    {
+      "title": "From standoff to clashes: Thai-Cambodian border tensions in 2025（The Nation）",
+      "url": "https://www.nationthailand.com/news/asean/40060540",
+      "note": "核对 2025 年冲突在柏威夏寺等地展开。"
+    }
+  ],
+  "aliases": [
+    "柏威夏",
+    "Preah Vihear"
+  ],
+  "summary": "柏威夏寺是泰柬边境山崖上的一座高棉古寺，归属争了一百多年。EP249 拿它讲泰柬冲突。",
+  "description": "柏威夏寺建在扁担山脉的山崖上，主体是 11 世纪前后高棉王朝修的印度教寺庙。法属殖民时期的地图把它划在柬埔寨一侧，泰国不认。1962 年海牙国际法院判它归柬埔寨，2008 年列入世界遗产，2013 年国际法院又对周边土地作了解释。泰国一直不服。2025 年两国交火时，这一带是主战场之一，寺庙受到损伤。\n\nEP249 说这是遗留了上百年的老问题，偏偏在泰国内政最乱的时候升级。",
+  "positionNotes": [
+    "寺庙在柬埔寨一侧，从泰国一侧上山却更方便，地形让争议一直解不开。",
+    "它既是领土问题，也是两国民族情绪的象征。"
+  ],
+  "programAssociations": [
+    {
+      "title": "一桩旧账为什么此时升级",
+      "episodes": [
+        "EP249"
+      ],
+      "note": "EP249 说柏威夏寺 1962 年判给柬埔寨，两国断断续续摩擦了几十年。2025 年冲突升级成大规模交火，正赶上佩通坦录音门，节目判断保守派拿它凝聚民族主义情绪。"
+    }
+  ],
+  "signalNotes": [
+    "柏威夏寺一带的摩擦升级，往往跟两国哪一边的国内政治出了状况有关。",
+    "国际法院判了几十年仍然打，说明判决管不住民族情绪。"
+  ],
+  "extensionNotes": [
+    {
+      "title": "柬埔寨",
+      "note": "判决里拿到寺庙的一方。"
+    },
+    {
+      "title": "民族主义",
+      "note": "这座寺庙在两国国内被反复拿来动员。"
+    }
+  ],
+  "relatedKeywords": [
+    "cambodia",
+    "thailand",
+    "nationalism"
+  ],
+  "episodes": [
+    {
+      "id": "EP249",
+      "note": "泰柬边境冲突的焦点，节目说这桩百年旧账在泰国内政最乱时升级。"
+    }
+  ]
+}
