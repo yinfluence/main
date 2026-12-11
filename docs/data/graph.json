@@ -2,14 +2,14 @@
   "meta": {
     "title": "颖响力知识图谱",
     "subtitle": "节目、概念、模型、人物、主题之间的可视化连接网络",
-    "nodeCount": 825,
-    "linkCount": 3240,
+    "nodeCount": 827,
+    "linkCount": 3247,
     "typeCounts": {
       "model": 87,
-      "concept": 269,
+      "concept": 270,
       "live": 65,
       "theme": 92,
-      "episode": 247,
+      "episode": 248,
       "person": 65
     }
   },
@@ -686,6 +686,17 @@
       "degree": 22
     },
     {
+      "id": "model:path-dependence",
+      "key": "path-dependence",
+      "label": "路径依赖",
+      "fullLabel": "路径依赖",
+      "type": "model",
+      "route": "models/path-dependence",
+      "summary": "早期的选择一旦成功，会沉淀成习惯、资产和期待，反过来限制后来的转向。",
+      "status": null,
+      "degree": 21
+    },
+    {
       "id": "model:strategic-timing",
       "key": "strategic-timing",
       "label": "战略时机",
@@ -759,17 +770,6 @@
       "type": "theme",
       "route": "themes/real-estate-deleveraging",
       "summary": "讨论房地产在下行周期里如何通过断供、重组、展期和资产处置逐步暴露风险。",
-      "status": null,
-      "degree": 20
-    },
-    {
-      "id": "model:path-dependence",
-      "key": "path-dependence",
-      "label": "路径依赖",
-      "fullLabel": "路径依赖",
-      "type": "model",
-      "route": "models/path-dependence",
-      "summary": "早期的选择一旦成功，会沉淀成习惯、资产和期待，反过来限制后来的转向。",
       "status": null,
       "degree": 20
     },
@@ -1797,6 +1797,17 @@
       "degree": 12
     },
     {
+      "id": "theme:ev-safety-and-consumer-testing",
+      "key": "ev-safety-and-consumer-testing",
+      "label": "新能源安全边界与消费者测试",
+      "fullLabel": "新能源安全边界与消费者测试",
+      "type": "theme",
+      "route": "themes/ev-safety-and-consumer-testing",
+      "summary": "讨论新能源车与相关电池系统如何把安全验证不足的代价，转移到真实用户和真实事故里。",
+      "status": null,
+      "degree": 12
+    },
+    {
       "id": "concept:phantom-sales",
       "key": "phantom-sales",
       "label": "虚假销售",
@@ -2094,13 +2105,13 @@
       "degree": 11
     },
     {
-      "id": "theme:ev-safety-and-consumer-testing",
-      "key": "ev-safety-and-consumer-testing",
-      "label": "新能源安全边界与消费者测试",
-      "fullLabel": "新能源安全边界与消费者测试",
-      "type": "theme",
-      "route": "themes/ev-safety-and-consumer-testing",
-      "summary": "讨论新能源车与相关电池系统如何把安全验证不足的代价，转移到真实用户和真实事故里。",
+      "id": "concept:long-termism",
+      "key": "long-termism",
+      "label": "长期主义",
+      "fullLabel": "长期主义",
+      "type": "concept",
+      "route": "concepts/long-termism",
+      "summary": "以几十年甚至百年为尺度做决策，前期为长远格局多花成本、多做规划，而不是被短期利益和政绩驱动。",
       "status": null,
       "degree": 11
     },
@@ -2303,6 +2314,17 @@
       "degree": 10
     },
     {
+      "id": "concept:consumer-testbed",
+      "key": "consumer-testbed",
+      "label": "消费者测试场",
+      "fullLabel": "消费者测试场",
+      "type": "concept",
+      "route": "concepts/consumer-testbed",
+      "summary": "企业把本该在研发和验证阶段承担的安全成本，转移到首批消费者、公共道路和真实事故里去消化。",
+      "status": null,
+      "degree": 10
+    },
+    {
       "id": "concept:information-edge",
       "key": "information-edge",
       "label": "信息优势",
@@ -2332,17 +2354,6 @@
       "type": "concept",
       "route": "concepts/liability-firewall",
       "summary": "主导一门生意的一方不持股、不担保、不当协议主体，债务、对赌和经营风险都落在合作方名下，自己片叶不沾身。",
-      "status": null,
-      "degree": 10
-    },
-    {
-      "id": "concept:long-termism",
-      "key": "long-termism",
-      "label": "长期主义",
-      "fullLabel": "长期主义",
-      "type": "concept",
-      "route": "concepts/long-termism",
-      "summary": "以几十年甚至百年为尺度做决策，前期为长远格局多花成本、多做规划，而不是被短期利益和政绩驱动。",
       "status": null,
       "degree": 10
     },
@@ -2600,17 +2611,6 @@
       "degree": 9
     },
     {
-      "id": "concept:consumer-testbed",
-      "key": "consumer-testbed",
-      "label": "消费者测试场",
-      "fullLabel": "消费者测试场",
-      "type": "concept",
-      "route": "concepts/consumer-testbed",
-      "summary": "企业把本该在研发和验证阶段承担的安全成本，转移到首批消费者、公共道路和真实事故里去消化。",
-      "status": null,
-      "degree": 9
-    },
-    {
       "id": "theme:small-state-balancing",
       "key": "small-state-balancing",
       "label": "小国平衡与地缘生存",
@@ -2618,6 +2618,17 @@
       "type": "theme",
       "route": "themes/small-state-balancing",
       "summary": "新加坡这类小国怎样在大国竞争里守住安全、合法性和现实利益。",
+      "status": null,
+      "degree": 9
+    },
+    {
+      "id": "theme:ev-design-and-technology-shortcuts",
+      "key": "ev-design-and-technology-shortcuts",
+      "label": "新能源设计抄近路与技术捷径",
+      "fullLabel": "新能源设计抄近路与技术捷径",
+      "type": "theme",
+      "route": "themes/ev-design-and-technology-shortcuts",
+      "summary": "车企和科技公司在设计、技术和售后上抄近路，省下的功夫后来变成安全事故、低良率和拒保。",
       "status": null,
       "degree": 9
     },
@@ -3073,6 +3084,17 @@
       "degree": 8
     },
     {
+      "id": "concept:technical-shortcut",
+      "key": "technical-shortcut",
+      "label": "技术捷径",
+      "fullLabel": "技术捷径",
+      "type": "concept",
+      "route": "concepts/technical-shortcut",
+      "summary": "抄近路的技术选择能早一步落地、早一步赚钱，代价往往留到后面，变成甩不掉的包袱。",
+      "status": null,
+      "degree": 8
+    },
+    {
       "id": "theme:family-succession-and-governance",
       "key": "family-succession-and-governance",
       "label": "家族企业继承与治理断裂",
@@ -3168,17 +3190,6 @@
       "type": "concept",
       "route": "concepts/new-media-politician",
       "summary": "靠新媒体直接连接受众、绕过传统组织和选举路径崛起的新型权力人物。",
-      "status": null,
-      "degree": 8
-    },
-    {
-      "id": "theme:ev-design-and-technology-shortcuts",
-      "key": "ev-design-and-technology-shortcuts",
-      "label": "新能源设计抄近路与技术捷径",
-      "fullLabel": "新能源设计抄近路与技术捷径",
-      "type": "theme",
-      "route": "themes/ev-design-and-technology-shortcuts",
-      "summary": "车企和科技公司在设计、技术和售后上抄近路，省下的功夫后来变成安全事故、低良率和拒保。",
       "status": null,
       "degree": 8
     },
@@ -3733,17 +3744,6 @@
       "degree": 7
     },
     {
-      "id": "concept:technical-shortcut",
-      "key": "technical-shortcut",
-      "label": "技术捷径",
-      "fullLabel": "技术捷径",
-      "type": "concept",
-      "route": "concepts/technical-shortcut",
-      "summary": "抄近路的技术选择能早一步落地、早一步赚钱，代价往往留到后面，变成甩不掉的包袱。",
-      "status": null,
-      "degree": 7
-    },
-    {
       "id": "model:succession-governance",
       "key": "succession-governance",
       "label": "继承治理模型",
@@ -4180,6 +4180,17 @@
       "type": "episode",
       "route": "episodes/EP246",
       "summary": "新加坡最近接连碰上两件事。美国贸易代表办公室以结构性产能过剩为由，提议对新加坡出口加征最高 20% 的关税，谈成新协议才可能降到 10%，报告还点名公积金压低了家庭消费，可按新加坡的统计，2025 年美国对新加坡有 330 亿美元顺差。另一边，印尼烟霾是十多年来最重的一次，争执还没平，印尼就削减了输往新加坡的天然气。两件事都应了李光耀当年那句告诫，别天真地以为邻国和伙伴会永远友善。新加坡关不上门，只能把安全押在自己提前备好的缓冲上。",
+      "status": "curated",
+      "degree": 7
+    },
+    {
+      "id": "episode:EP248",
+      "key": "EP248",
+      "label": "EP248",
+      "fullLabel": "EP248 · 车圈“桃谷六仙”是谁？从手撕烂车到奉旨评测，五行山还是紧箍咒？",
+      "type": "episode",
+      "route": "episodes/EP248",
+      "summary": "汽车圈里有一类评测平台，不造车也不站队，专门花钱做急刹和碰撞这种破坏性测试，懂车帝（推测）是最出名的一家。10 月它测出尊界 V800 刹车踏板支架断裂，华为系最贵的车当众出了问题，平台随后被重点针对。11 月下旬，懂车帝按 6 月出台的《网络测评活动规范》改了发布规则，个人体验要全程标注，硬核实测要有资质或跟持证机构合作。车企急着弯道超车，像二战日本的零式战斗机一样先砍掉防护，替开车的人验货的那一方，反倒先被管了起来。",
       "status": "curated",
       "degree": 7
     },
@@ -7777,6 +7788,17 @@
       "type": "concept",
       "route": "concepts/table-order-shift",
       "summary": "酒桌上由谁定喝什么，从官最大、岁数最大的人，换成了年轻人先问同桌女生。白酒的销量跟着这套规矩一起变。",
+      "status": null,
+      "degree": 1
+    },
+    {
+      "id": "concept:testing-licensing",
+      "key": "testing-licensing",
+      "label": "测评准入",
+      "fullLabel": "测评准入",
+      "type": "concept",
+      "route": "concepts/testing-licensing",
+      "summary": "公开说一样产品好不好的资格，被收到持证机构手里，没证的人只能讲个人感受。",
       "status": null,
       "degree": 1
     },
@@ -18034,6 +18056,41 @@
     {
       "source": "episode:EP247",
       "target": "theme:sanctions-and-power-containment",
+      "kind": "episode-theme"
+    },
+    {
+      "source": "episode:EP248",
+      "target": "concept:consumer-testbed",
+      "kind": "episode-concept"
+    },
+    {
+      "source": "episode:EP248",
+      "target": "concept:technical-shortcut",
+      "kind": "episode-concept"
+    },
+    {
+      "source": "episode:EP248",
+      "target": "concept:testing-licensing",
+      "kind": "episode-concept"
+    },
+    {
+      "source": "episode:EP248",
+      "target": "concept:long-termism",
+      "kind": "episode-concept"
+    },
+    {
+      "source": "episode:EP248",
+      "target": "model:path-dependence",
+      "kind": "episode-model"
+    },
+    {
+      "source": "episode:EP248",
+      "target": "theme:ev-safety-and-consumer-testing",
+      "kind": "episode-theme"
+    },
+    {
+      "source": "episode:EP248",
+      "target": "theme:ev-design-and-technology-shortcuts",
       "kind": "episode-theme"
     },
     {
