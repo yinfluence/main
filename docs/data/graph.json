@@ -2,14 +2,14 @@
   "meta": {
     "title": "颖响力知识图谱",
     "subtitle": "节目、概念、模型、人物、主题之间的可视化连接网络",
-    "nodeCount": 831,
-    "linkCount": 3291,
+    "nodeCount": 833,
+    "linkCount": 3297,
     "typeCounts": {
       "model": 87,
-      "concept": 271,
+      "concept": 272,
       "live": 67,
       "theme": 92,
-      "episode": 249,
+      "episode": 250,
       "person": 65
     }
   },
@@ -290,6 +290,17 @@
       "degree": 26
     },
     {
+      "id": "theme:dollar-system-and-gray-trade",
+      "key": "dollar-system-and-gray-trade",
+      "label": "美元体系与灰色贸易",
+      "fullLabel": "美元体系与灰色贸易",
+      "type": "theme",
+      "route": "themes/dollar-system-and-gray-trade",
+      "summary": "讨论石油美元的真实脆弱点，究竟藏在公开统计之外的哪些灰色交易链条里。",
+      "status": null,
+      "degree": 26
+    },
+    {
       "id": "theme:sanctions-and-power-containment",
       "key": "sanctions-and-power-containment",
       "label": "制裁、遏制与集团竞争",
@@ -354,17 +365,6 @@
       "summary": "一种猜测是，投资机构能用的手段只剩一个，把内部会议稿放出来敲打一下。",
       "status": "curated",
       "degree": 26
-    },
-    {
-      "id": "theme:dollar-system-and-gray-trade",
-      "key": "dollar-system-and-gray-trade",
-      "label": "美元体系与灰色贸易",
-      "fullLabel": "美元体系与灰色贸易",
-      "type": "theme",
-      "route": "themes/dollar-system-and-gray-trade",
-      "summary": "讨论石油美元的真实脆弱点，究竟藏在公开统计之外的哪些灰色交易链条里。",
-      "status": null,
-      "degree": 25
     },
     {
       "id": "live:LIVE014",
@@ -598,6 +598,17 @@
       "degree": 23
     },
     {
+      "id": "theme:southeast-asia-fragmentation-and-bloc-competition",
+      "key": "southeast-asia-fragmentation-and-bloc-competition",
+      "label": "东南亚裂变与集团竞争",
+      "fullLabel": "东南亚裂变与集团竞争",
+      "type": "theme",
+      "route": "themes/southeast-asia-fragmentation-and-bloc-competition",
+      "summary": "讨论东南亚如何从缓冲地带变成各方拉扯、重新站队和内部裂变并行发生的高风险区域。",
+      "status": null,
+      "degree": 22
+    },
+    {
       "id": "model:path-dependence",
       "key": "path-dependence",
       "label": "路径依赖",
@@ -706,17 +717,6 @@
       "summary": "富翁的金库外装了180个摄像头，打开一看里面是空的。",
       "status": "published",
       "degree": 22
-    },
-    {
-      "id": "theme:southeast-asia-fragmentation-and-bloc-competition",
-      "key": "southeast-asia-fragmentation-and-bloc-competition",
-      "label": "东南亚裂变与集团竞争",
-      "fullLabel": "东南亚裂变与集团竞争",
-      "type": "theme",
-      "route": "themes/southeast-asia-fragmentation-and-bloc-competition",
-      "summary": "讨论东南亚如何从缓冲地带变成各方拉扯、重新站队和内部裂变并行发生的高风险区域。",
-      "status": null,
-      "degree": 21
     },
     {
       "id": "model:strategic-timing",
@@ -1049,6 +1049,17 @@
       "degree": 17
     },
     {
+      "id": "theme:maritime-chokepoints-and-route-order",
+      "key": "maritime-chokepoints-and-route-order",
+      "label": "海峡命门与航运秩序",
+      "fullLabel": "海峡命门与航运秩序",
+      "type": "theme",
+      "route": "themes/maritime-chokepoints-and-route-order",
+      "summary": "讨论海峡、运河和关键航道如何把地理位置变成规则、保险、资本和军事的综合权力。",
+      "status": null,
+      "degree": 17
+    },
+    {
       "id": "model:balance-sheet-maintenance",
       "key": "balance-sheet-maintenance",
       "label": "资产负债表维持",
@@ -1113,17 +1124,6 @@
       "summary": "秘书团里每个人都要背调，身边那位却说不知道她有没有丈夫。",
       "status": "published",
       "degree": 17
-    },
-    {
-      "id": "theme:maritime-chokepoints-and-route-order",
-      "key": "maritime-chokepoints-and-route-order",
-      "label": "海峡命门与航运秩序",
-      "fullLabel": "海峡命门与航运秩序",
-      "type": "theme",
-      "route": "themes/maritime-chokepoints-and-route-order",
-      "summary": "讨论海峡、运河和关键航道如何把地理位置变成规则、保险、资本和军事的综合权力。",
-      "status": null,
-      "degree": 16
     },
     {
       "id": "model:wall-and-gray-trade-crackdown",
@@ -4767,6 +4767,17 @@
       "degree": 6
     },
     {
+      "id": "episode:EP250",
+      "key": "EP250",
+      "label": "EP250",
+      "fullLabel": "EP250 · 印尼扣中国出发货船！405吨火箭原料+数百万SIM卡，东南亚火药桶引信已燃！",
+      "type": "episode",
+      "route": "episodes/EP250",
+      "summary": "2026 年 11 月，印尼海军在北苏门答腊外海扣下一艘从连云港出发的杂货船，船上有 405 吨高氯酸钠和几百万张空白 SIM 卡。舆论一边说中国出口违禁品被抓，一边说印尼故意设伏，两种说法都没碰到要害。这艘船登记被暂停，十几天的航程漂了两个月，申报的孟加拉国也没收到它的进口舱单，是一艘典型的影子船。两样货放在一起，指向低烈度冲突里的炸药和通信。东南亚的灰色贸易已经做到世界级体量，出问题的国家越来越多，亚洲正走近欧洲一战前的那个关口。",
+      "status": "curated",
+      "degree": 6
+    },
+    {
       "id": "model:bounded-social-experiment",
       "key": "bounded-social-experiment",
       "label": "边界化社会试验",
@@ -5071,6 +5082,17 @@
       "type": "concept",
       "route": "concepts/future-path-crowding",
       "summary": "人人都挤向同一条被认为最稳的路，这条路就因为挤而不稳了。",
+      "status": null,
+      "degree": 5
+    },
+    {
+      "id": "concept:shadow-fleet",
+      "key": "shadow-fleet",
+      "label": "影子舰队",
+      "fullLabel": "影子舰队",
+      "type": "concept",
+      "route": "concepts/shadow-fleet",
+      "summary": "影子舰队是绕开西方保险、认证、定位和船东透明规则的平行航运网络。",
       "status": null,
       "degree": 5
     },
@@ -5863,17 +5885,6 @@
       "type": "concept",
       "route": "concepts/ceremonial-formalism",
       "summary": "组织越来越靠场面、仪式和整齐感证明自己有效，真正要办成的事被挤到后面。",
-      "status": null,
-      "degree": 4
-    },
-    {
-      "id": "concept:shadow-fleet",
-      "key": "shadow-fleet",
-      "label": "影子舰队",
-      "fullLabel": "影子舰队",
-      "type": "concept",
-      "route": "concepts/shadow-fleet",
-      "summary": "影子舰队是绕开西方保险、认证、定位和船东透明规则的平行航运网络。",
       "status": null,
       "degree": 4
     },
@@ -7176,6 +7187,17 @@
       "degree": 2
     },
     {
+      "id": "model:profit-seepage-ladder",
+      "key": "profit-seepage-ladder",
+      "label": "利润渗透梯度",
+      "fullLabel": "利润渗透梯度",
+      "type": "model",
+      "route": "models/profit-seepage-ladder",
+      "summary": "开放的枢纽守不住边界时，灰色的钱会从民间场所一步步往上渗，利润越高，能买通的环节越靠近国家机构。",
+      "status": null,
+      "degree": 2
+    },
+    {
       "id": "model:profit-reservoir-cycle",
       "key": "profit-reservoir-cycle",
       "label": "利润蓄水池循环模型",
@@ -8353,17 +8375,6 @@
       "degree": 1
     },
     {
-      "id": "model:profit-seepage-ladder",
-      "key": "profit-seepage-ladder",
-      "label": "利润渗透梯度",
-      "fullLabel": "利润渗透梯度",
-      "type": "model",
-      "route": "models/profit-seepage-ladder",
-      "summary": "开放的枢纽守不住边界时，灰色的钱会从民间场所一步步往上渗，利润越高，能买通的环节越靠近国家机构。",
-      "status": null,
-      "degree": 1
-    },
-    {
       "id": "person:liu-daoyu",
       "key": "liu-daoyu",
       "label": "刘道玉",
@@ -8415,6 +8426,17 @@
       "type": "person",
       "route": "people/mahsa-amini",
       "summary": "玛莎·阿米尼是 2022 年因头巾被伊朗道德警察拘留后死亡的库尔德裔女子。EP087 讲完哈梅内伊之死，说真正值得纪念的是她。",
+      "status": null,
+      "degree": 1
+    },
+    {
+      "id": "concept:belle-epoque-ending",
+      "key": "belle-epoque-ending",
+      "label": "美好时代终结",
+      "fullLabel": "美好时代终结",
+      "type": "concept",
+      "route": "concepts/belle-epoque-ending",
+      "summary": "一个地区几十年的和平繁荣走到头，大国争端、小国林立、民族问题和地下的钱叠在一起，冲突开始找出口。",
       "status": null,
       "degree": 1
     },
@@ -18160,6 +18182,36 @@
     {
       "source": "episode:EP249",
       "target": "theme:authoritarian-succession-and-state-fragility",
+      "kind": "episode-theme"
+    },
+    {
+      "source": "episode:EP250",
+      "target": "concept:shadow-fleet",
+      "kind": "episode-concept"
+    },
+    {
+      "source": "episode:EP250",
+      "target": "concept:belle-epoque-ending",
+      "kind": "episode-concept"
+    },
+    {
+      "source": "episode:EP250",
+      "target": "model:profit-seepage-ladder",
+      "kind": "episode-model"
+    },
+    {
+      "source": "episode:EP250",
+      "target": "theme:southeast-asia-fragmentation-and-bloc-competition",
+      "kind": "episode-theme"
+    },
+    {
+      "source": "episode:EP250",
+      "target": "theme:dollar-system-and-gray-trade",
+      "kind": "episode-theme"
+    },
+    {
+      "source": "episode:EP250",
+      "target": "theme:maritime-chokepoints-and-route-order",
       "kind": "episode-theme"
     },
     {

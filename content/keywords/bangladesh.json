@@ -1,0 +1,80 @@
+{
+  "id": "bangladesh",
+  "name": "孟加拉国",
+  "kind": "geography",
+  "asOf": "2026-12-13",
+  "sources": [
+    {
+      "title": "Indonesia seizes Bangladesh-bound ship carrying 405 tonnes of rocket-grade chemicals | The Business Standard",
+      "url": "https://www.tbsnews.net/bangladesh/indonesia-seizes-bangladesh-bound-ship-carrying-405-tonnes-rocket-grade-chemicals",
+      "note": "核对 Star Line 号申报目的地为蒙格拉港、405 吨高氯酸钠和空白 SIM 卡"
+    },
+    {
+      "title": "bdnews24 2026-11-25",
+      "url": "https://bdnews24.com/bangladesh/std0durcs9",
+      "note": "核对蒙格拉港和吉大港海关都没收到该船进口总舱单"
+    },
+    {
+      "title": "Bangladesh-bound rocket fuel ingredient tops 7 years of recorded imports | ThePrint",
+      "url": "https://theprint.in/world/bangladesh-bound-rocket-fuel-ingredient-tops-7-years-of-recorded-imports-and-could-make-100-missiles/3108830/",
+      "note": "核对这批货超过孟加拉国七年有记录的进口总量"
+    },
+    {
+      "title": "Resignation of Sheikh Hasina | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Resignation_of_Sheikh_Hasina",
+      "note": "核对 2024 年 8 月哈西娜辞职离境、尤努斯领导临时政府"
+    }
+  ],
+  "summary": "孟加拉国是南亚人口大国，吉大港和蒙格拉港是它的两个主要海港。EP250 里它是那艘影子船报关单上的目的地，节目判断这只是个幌子。",
+  "description": "孟加拉国位于南亚，三面被印度包围，东南角和缅甸接壤，南临孟加拉湾，人口一亿七千万上下，是世界主要的成衣出口国之一。吉大港是最大的海港，蒙格拉港排第二。2024 年 8 月，执政十几年的哈西娜在大规模抗议中辞职离境，尤努斯出面领导临时政府。\n\nEP250 里，印尼扣下的 Star Line 号报关目的地就是蒙格拉港。孟加拉国海关事后说，蒙格拉港和吉大港都没收到这艘船的进口总舱单。节目说孟加拉国既没有成规模的军工，也没有大型矿山，消化不了 405 吨高氯酸钠，所以它只是写在单子上的目的地。",
+  "nodeRole": "孟加拉国在 EP250 里是一个被借用的名字。走私网络需要一个说得过去的申报目的地，一个港口不小、监管不强的国家最合适，真正的买家藏在后面。",
+  "impactNotes": [
+    "对孟加拉国自己，被写进一单敏感货的报关单，国家名誉要替不认识的货主背一阵子。",
+    "对海运监管，申报目的地查无此单，说明出口地只核单证，不核进口方有没有这笔需求。",
+    "对周边，孟加拉湾连着缅甸和印度东部，敏感货一旦在这里转手，去向就更难追。"
+  ],
+  "programAssociations": [
+    {
+      "title": "报关单上的幌子",
+      "episodes": [
+        "EP250"
+      ],
+      "note": "EP250 讲 Star Line 号从连云港出发，申报去孟加拉国蒙格拉港，十几天的路走了两个月还在印尼海域打转。孟加拉国海关说没收到它的进口舱单，原话还说孟加拉国十几年总共只进口过几百公斤高氯酸钠。节目据此判断目的地是幌子，货要去的是缅甸、伊朗一带或印尼内部的武装。"
+    }
+  ],
+  "signalNotes": [
+    "一单敏感货的申报目的地跟那个国家的实际需求差了几个数量级，多半说明单子上写的不是真买家。",
+    "孟加拉国海关出来澄清没收到舱单，说明它不愿替这单货背书，也说明货主从一开始就没打算在那里卸货。",
+    "孟加拉湾和缅甸、印度东部一起被提到，讲的常是这片海上的走私和难民流向。"
+  ],
+  "extensionNotes": [
+    {
+      "title": "缅甸",
+      "note": "孟加拉国的邻国，EP250 怀疑货真正的去向之一。"
+    },
+    {
+      "title": "影子舰队",
+      "note": "申报一个假目的地，是影子船的常用手法，跟换旗、关定位是一套。"
+    },
+    {
+      "title": "灰色贸易",
+      "note": "孟加拉国在这里只是单据上的一环，灰色贸易靠的就是这种查无实据的环节。"
+    }
+  ],
+  "aliases": [
+    "孟加拉",
+    "Bangladesh"
+  ],
+  "relatedKeywords": [
+    "缅甸",
+    "影子舰队",
+    "灰色贸易",
+    "印尼"
+  ],
+  "episodes": [
+    {
+      "id": "EP250",
+      "note": "Star Line 号报关单上的目的地，海关说没收到舱单，节目判断只是个幌子。"
+    }
+  ]
+}
