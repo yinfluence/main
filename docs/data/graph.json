@@ -2,12 +2,12 @@
   "meta": {
     "title": "颖响力知识图谱",
     "subtitle": "节目、概念、模型、人物、主题之间的可视化连接网络",
-    "nodeCount": 830,
-    "linkCount": 3273,
+    "nodeCount": 831,
+    "linkCount": 3291,
     "typeCounts": {
       "model": 87,
       "concept": 271,
-      "live": 66,
+      "live": 67,
       "theme": 92,
       "episode": 249,
       "person": 65
@@ -202,6 +202,28 @@
       "degree": 28
     },
     {
+      "id": "theme:local-fiscal-stress-and-hidden-debt",
+      "key": "local-fiscal-stress-and-hidden-debt",
+      "label": "地方财政与隐性债务",
+      "fullLabel": "地方财政与隐性债务",
+      "type": "theme",
+      "route": "themes/local-fiscal-stress-and-hidden-debt",
+      "summary": "地方财政吃紧后，系统会通过更复杂的融资、资产包装和风险转移来维持运转。",
+      "status": null,
+      "degree": 27
+    },
+    {
+      "id": "model:leverage-backfire",
+      "key": "leverage-backfire",
+      "label": "杠杆反噬",
+      "fullLabel": "杠杆反噬",
+      "type": "model",
+      "route": "models/leverage-backfire",
+      "summary": "杠杆反噬解释上行期放大利润的结构，如何在下行期放大亏损、现金流压力和清偿困难。",
+      "status": null,
+      "degree": 27
+    },
+    {
       "id": "model:narrative-instrumentalization",
       "key": "narrative-instrumentalization",
       "label": "叙事工具化模型",
@@ -255,28 +277,6 @@
       "summary": "这门生意的名字中国人早就有了，叫拥戴之功。",
       "status": "curated",
       "degree": 27
-    },
-    {
-      "id": "theme:local-fiscal-stress-and-hidden-debt",
-      "key": "local-fiscal-stress-and-hidden-debt",
-      "label": "地方财政与隐性债务",
-      "fullLabel": "地方财政与隐性债务",
-      "type": "theme",
-      "route": "themes/local-fiscal-stress-and-hidden-debt",
-      "summary": "地方财政吃紧后，系统会通过更复杂的融资、资产包装和风险转移来维持运转。",
-      "status": null,
-      "degree": 26
-    },
-    {
-      "id": "model:leverage-backfire",
-      "key": "leverage-backfire",
-      "label": "杠杆反噬",
-      "fullLabel": "杠杆反噬",
-      "type": "model",
-      "route": "models/leverage-backfire",
-      "summary": "杠杆反噬解释上行期放大利润的结构，如何在下行期放大亏损、现金流压力和清偿困难。",
-      "status": null,
-      "degree": 26
     },
     {
       "id": "concept:gray-oil-network",
@@ -609,6 +609,17 @@
       "degree": 22
     },
     {
+      "id": "theme:middle-class-descent-and-stratification",
+      "key": "middle-class-descent-and-stratification",
+      "label": "中产下坠与分层社会",
+      "fullLabel": "中产下坠与分层社会",
+      "type": "theme",
+      "route": "themes/middle-class-descent-and-stratification",
+      "summary": "当中间层缺乏缓冲带时，经济下行会迅速转成身份下坠、关系断裂和社会分层加固。",
+      "status": null,
+      "degree": 22
+    },
+    {
       "id": "episode:EP144",
       "key": "EP144",
       "label": "EP144",
@@ -715,17 +726,6 @@
       "type": "model",
       "route": "models/strategic-timing",
       "summary": "看对方向只是一半，什么时候进、什么时候等、用多大的注，往往更决定结果。",
-      "status": null,
-      "degree": 21
-    },
-    {
-      "id": "theme:middle-class-descent-and-stratification",
-      "key": "middle-class-descent-and-stratification",
-      "label": "中产下坠与分层社会",
-      "fullLabel": "中产下坠与分层社会",
-      "type": "theme",
-      "route": "themes/middle-class-descent-and-stratification",
-      "summary": "当中间层缺乏缓冲带时，经济下行会迅速转成身份下坠、关系断裂和社会分层加固。",
       "status": null,
       "degree": 21
     },
@@ -983,6 +983,17 @@
       "degree": 18
     },
     {
+      "id": "model:identity-stratification",
+      "key": "identity-stratification",
+      "label": "身份型分层",
+      "fullLabel": "身份型分层",
+      "type": "model",
+      "route": "models/identity-stratification",
+      "summary": "身份型分层说明阶层排序从收入和资产，转向编制、合规位置、圈层资源和稳定预期。",
+      "status": null,
+      "degree": 18
+    },
+    {
       "id": "theme:state-business-entanglement",
       "key": "state-business-entanglement",
       "label": "政企嵌入与企业存续",
@@ -990,6 +1001,17 @@
       "type": "theme",
       "route": "themes/state-business-entanglement",
       "summary": "讨论企业如何依赖地方政府、国资平台或关系结构续命，以及这种绑定如何反过来改写企业目标。",
+      "status": null,
+      "degree": 18
+    },
+    {
+      "id": "concept:middle-class-hard-landing",
+      "key": "middle-class-hard-landing",
+      "label": "中产硬着陆",
+      "fullLabel": "中产硬着陆",
+      "type": "concept",
+      "route": "concepts/middle-class-hard-landing",
+      "summary": "靠房子、工资和贷款撑着的中产一旦失速，资产、体面、家里的关系和自我认同一起往下掉。",
       "status": null,
       "degree": 18
     },
@@ -1005,6 +1027,17 @@
       "degree": 18
     },
     {
+      "id": "live:LIVE067",
+      "key": "LIVE067",
+      "label": "LIVE067",
+      "fullLabel": "LIVE067 · 多盛一碗米饭被批重大违纪！拆解县城婆罗门的黄昏：人多了权少了，管你的人翻了几倍",
+      "type": "live",
+      "route": "lives/LIVE067",
+      "summary": "那位老师不缺一碗米饭，缺的是没地方用的那点权力。",
+      "status": "published",
+      "degree": 18
+    },
+    {
       "id": "model:subsidy-capital-flywheel",
       "key": "subsidy-capital-flywheel",
       "label": "补贴资本飞轮",
@@ -1012,28 +1045,6 @@
       "type": "model",
       "route": "models/subsidy-capital-flywheel",
       "summary": "补贴资本飞轮解释地方财政、产业基金、企业估值和再融资如何互相放大。",
-      "status": null,
-      "degree": 17
-    },
-    {
-      "id": "model:identity-stratification",
-      "key": "identity-stratification",
-      "label": "身份型分层",
-      "fullLabel": "身份型分层",
-      "type": "model",
-      "route": "models/identity-stratification",
-      "summary": "身份型分层说明阶层排序从收入和资产，转向编制、合规位置、圈层资源和稳定预期。",
-      "status": null,
-      "degree": 17
-    },
-    {
-      "id": "concept:middle-class-hard-landing",
-      "key": "middle-class-hard-landing",
-      "label": "中产硬着陆",
-      "fullLabel": "中产硬着陆",
-      "type": "concept",
-      "route": "concepts/middle-class-hard-landing",
-      "summary": "靠房子、工资和贷款撑着的中产一旦失速，资产、体面、家里的关系和自我认同一起往下掉。",
       "status": null,
       "degree": 17
     },
@@ -1159,6 +1170,17 @@
       "degree": 16
     },
     {
+      "id": "episode:EP184",
+      "key": "EP184",
+      "label": "EP184",
+      "fullLabel": "EP184 · 霸占他人车位为何不能执法只能“找单位”？长沙彭女士“威风”谁给的？",
+      "type": "episode",
+      "route": "episodes/EP184",
+      "summary": "长沙市体育局干部彭女士占了闵先生的车位，民警、物业、社区前后调解六次，拖了十天，单位牵头后才和解。照闵先生的说法，她此前一直不肯认错，官方通报却写她早就当面道过歉，是闵先生不接受，这个前提两边对不上。由此生出的看法是，公职人员怕单位不怕法律，几十年前那层单位保护又回来了。车位归谁写得清清楚楚，可交警管不进小区，物业没有执法权，民警碰上民事纠纷也只能劝，产权人行使不了自己的权利。通报措辞两头不一样，县城婆罗门和普通人互相看不上，社会撕裂才刚开头。",
+      "status": "curated",
+      "degree": 16
+    },
+    {
       "id": "episode:EP187",
       "key": "EP187",
       "label": "EP187",
@@ -1236,6 +1258,17 @@
       "degree": 15
     },
     {
+      "id": "theme:institutional-middle-class-and-social-mobility",
+      "key": "institutional-middle-class-and-social-mobility",
+      "label": "体制化中产与社会流动",
+      "fullLabel": "体制化中产与社会流动",
+      "type": "theme",
+      "route": "themes/institutional-middle-class-and-social-mobility",
+      "summary": "中产的底盘从市场收入换成编制和财政供养，普通人往上走的路跟着变窄。",
+      "status": null,
+      "degree": 15
+    },
+    {
       "id": "model:principal-agent",
       "key": "principal-agent",
       "label": "委托代理问题",
@@ -1280,6 +1313,17 @@
       "degree": 15
     },
     {
+      "id": "theme:ai-bubble-and-compute-demand",
+      "key": "ai-bubble-and-compute-demand",
+      "label": "AI泡沫与算力需求制造",
+      "fullLabel": "AI泡沫与算力需求制造",
+      "type": "theme",
+      "route": "themes/ai-bubble-and-compute-demand",
+      "summary": "资本先把算力和工具铺开，再用补贴和热度把用量做出来，拿用量讲估值。",
+      "status": null,
+      "degree": 15
+    },
+    {
       "id": "episode:EP123",
       "key": "EP123",
       "label": "EP123",
@@ -1320,17 +1364,6 @@
       "type": "episode",
       "route": "episodes/EP181",
       "summary": "东南亚火药桶系列讲完印尼，接着讲马来西亚，两国正好互为镜面。印尼表面威权稳固、内里乱，马来西亚表面吵翻天、底下稳。撑住底盘的是马来人的国家这条红线，和九州统治者轮流当元首的君主联邦制。安华的大联合政府面合心不合，华裔投票率很低，印度裔成了造王者，公正党里又有人出走转投同心党，据说堡垒选区被分走一半，只能拖着不敢大选。早年大基建的旧债没还完，燃油补贴因油价暴涨翻了五到十倍。固打制把大批华裔和印度裔中产推给了新加坡。它不会崩盘，可根基太稳，也锁死了上限，很难跳出中等收入陷阱。",
-      "status": "curated",
-      "degree": 15
-    },
-    {
-      "id": "episode:EP184",
-      "key": "EP184",
-      "label": "EP184",
-      "fullLabel": "EP184 · 霸占他人车位为何不能执法只能“找单位”？长沙彭女士“威风”谁给的？",
-      "type": "episode",
-      "route": "episodes/EP184",
-      "summary": "长沙市体育局干部彭女士占了闵先生的车位，民警、物业、社区前后调解六次，拖了十天，单位牵头后才和解。照闵先生的说法，她此前一直不肯认错，官方通报却写她早就当面道过歉，是闵先生不接受，这个前提两边对不上。由此生出的看法是，公职人员怕单位不怕法律，几十年前那层单位保护又回来了。车位归谁写得清清楚楚，可交警管不进小区，物业没有执法权，民警碰上民事纠纷也只能劝，产权人行使不了自己的权利。通报措辞两头不一样，县城婆罗门和普通人互相看不上，社会撕裂才刚开头。",
       "status": "curated",
       "degree": 15
     },
@@ -1423,17 +1456,6 @@
       "degree": 14
     },
     {
-      "id": "theme:institutional-middle-class-and-social-mobility",
-      "key": "institutional-middle-class-and-social-mobility",
-      "label": "体制化中产与社会流动",
-      "fullLabel": "体制化中产与社会流动",
-      "type": "theme",
-      "route": "themes/institutional-middle-class-and-social-mobility",
-      "summary": "中产的底盘从市场收入换成编制和财政供养，普通人往上走的路跟着变窄。",
-      "status": null,
-      "degree": 14
-    },
-    {
       "id": "theme:ev-collapse-and-exit-risk",
       "key": "ev-collapse-and-exit-risk",
       "label": "新能源崩塌与退出风险",
@@ -1452,17 +1474,6 @@
       "type": "theme",
       "route": "themes/ev-financialization-and-false-sales",
       "summary": "聚焦新能源车行业如何依靠补贴、融资、渠道黑箱和虚假销售维持增长叙事。",
-      "status": null,
-      "degree": 14
-    },
-    {
-      "id": "theme:ai-bubble-and-compute-demand",
-      "key": "ai-bubble-and-compute-demand",
-      "label": "AI泡沫与算力需求制造",
-      "fullLabel": "AI泡沫与算力需求制造",
-      "type": "theme",
-      "route": "themes/ai-bubble-and-compute-demand",
-      "summary": "资本先把算力和工具铺开，再用补贴和热度把用量做出来，拿用量讲估值。",
       "status": null,
       "degree": 14
     },
@@ -2523,6 +2534,17 @@
       "degree": 10
     },
     {
+      "id": "episode:EP243",
+      "key": "EP243",
+      "label": "EP243",
+      "fullLabel": "EP243 · 12天黄仁勋闪电复职，别以为尘埃落定！英伟达的串雷刚埋下引信！",
+      "type": "episode",
+      "route": "episodes/EP243",
+      "summary": "黄仁勋用 14 天卸任英伟达首席执行官，又只用 12 天就复职，股价跟着涨回来，不少股民以为事情了结了。董事会公告写得含蓄，意思是有高级官员出面担保，特朗普随后也认了是他办的。总统出手定一家上市公司的 CEO，挖掉的是美股治理权归董事会和股东的那层底。刚拿下中期选举的民主党正缺一个能把全党拧成一股绳的议题，这件事送到了它手里，共和党和政府内部也各有算盘。复职没有拆掉雷，只是把雷埋深了，各方急着让他回去，说明英伟达里面可能还藏着一颗更大的雷。",
+      "status": "curated",
+      "degree": 10
+    },
+    {
       "id": "episode:EP244",
       "key": "EP244",
       "label": "EP244",
@@ -2552,6 +2574,17 @@
       "type": "concept",
       "route": "concepts/standard-labor-replacement",
       "summary": "自动化最先替代可重复、可规训、可量化的标准岗位，而这些岗位往往属于普通人。",
+      "status": null,
+      "degree": 9
+    },
+    {
+      "id": "model:wealth-power-reproduction",
+      "key": "wealth-power-reproduction",
+      "label": "财富权力再生产",
+      "fullLabel": "财富权力再生产",
+      "type": "model",
+      "route": "models/wealth-power-reproduction",
+      "summary": "财富不会自己延续，要借生育、婚姻、文凭和关系重新包装，才能变成下一代的身份和权力。",
       "status": null,
       "degree": 9
     },
@@ -3018,17 +3051,6 @@
       "degree": 9
     },
     {
-      "id": "episode:EP243",
-      "key": "EP243",
-      "label": "EP243",
-      "fullLabel": "EP243 · 12天黄仁勋闪电复职，别以为尘埃落定！英伟达的串雷刚埋下引信！",
-      "type": "episode",
-      "route": "episodes/EP243",
-      "summary": "黄仁勋用 14 天卸任英伟达首席执行官，又只用 12 天就复职，股价跟着涨回来，不少股民以为事情了结了。董事会公告写得含蓄，意思是有高级官员出面担保，特朗普随后也认了是他办的。总统出手定一家上市公司的 CEO，挖掉的是美股治理权归董事会和股东的那层底。刚拿下中期选举的民主党正缺一个能把全党拧成一股绳的议题，这件事送到了它手里，共和党和政府内部也各有算盘。复职没有拆掉雷，只是把雷埋深了，各方急着让他回去，说明英伟达里面可能还藏着一颗更大的雷。",
-      "status": "curated",
-      "degree": 9
-    },
-    {
       "id": "model:safety-valve-governance",
       "key": "safety-valve-governance",
       "label": "安全阀治理模型",
@@ -3036,17 +3058,6 @@
       "type": "model",
       "route": "models/safety-valve-governance",
       "summary": "体系会留下分流焦虑的中间人和出口，越位了就收住。出口留得太少，压力会挑别的事往外冒。",
-      "status": null,
-      "degree": 8
-    },
-    {
-      "id": "model:wealth-power-reproduction",
-      "key": "wealth-power-reproduction",
-      "label": "财富权力再生产",
-      "fullLabel": "财富权力再生产",
-      "type": "model",
-      "route": "models/wealth-power-reproduction",
-      "summary": "财富不会自己延续，要借生育、婚姻、文凭和关系重新包装，才能变成下一代的身份和权力。",
       "status": null,
       "degree": 8
     },
@@ -3168,6 +3179,17 @@
       "type": "model",
       "route": "models/screening-machine",
       "summary": "教育和组织的头号任务变成排名、分层和输送，人就被当成待筛的样本来处理。",
+      "status": null,
+      "degree": 8
+    },
+    {
+      "id": "concept:identity-over-wealth",
+      "key": "identity-over-wealth",
+      "label": "身份压倒财富",
+      "fullLabel": "身份压倒财富",
+      "type": "concept",
+      "route": "concepts/identity-over-wealth",
+      "summary": "身份压倒财富指稳定身份、编制和圈层位置开始比账面收入更能决定社会评价和生活安全感。",
       "status": null,
       "degree": 8
     },
@@ -3799,6 +3821,17 @@
       "degree": 7
     },
     {
+      "id": "theme:content-regulation-and-short-drama",
+      "key": "content-regulation-and-short-drama",
+      "label": "内容监管与短剧崛起",
+      "fullLabel": "内容监管与短剧崛起",
+      "type": "theme",
+      "route": "themes/content-regulation-and-short-drama",
+      "summary": "审核路径不同，长剧、电影、短剧和现场演出的成本和玩法跟着变。",
+      "status": null,
+      "degree": 7
+    },
+    {
       "id": "concept:authority-internalization",
       "key": "authority-internalization",
       "label": "权威内化",
@@ -3821,13 +3854,13 @@
       "degree": 7
     },
     {
-      "id": "concept:identity-over-wealth",
-      "key": "identity-over-wealth",
-      "label": "身份压倒财富",
-      "fullLabel": "身份压倒财富",
-      "type": "concept",
-      "route": "concepts/identity-over-wealth",
-      "summary": "身份压倒财富指稳定身份、编制和圈层位置开始比账面收入更能决定社会评价和生活安全感。",
+      "id": "model:middle-class-replacement-cycle",
+      "key": "middle-class-replacement-cycle",
+      "label": "新旧中产置换",
+      "fullLabel": "新旧中产置换",
+      "type": "model",
+      "route": "models/middle-class-replacement-cycle",
+      "summary": "新旧中产置换解释一个社会怎样用更可控的体制型中产，替换掉靠市场打拼、财富外流不可控的老中产，从而把财富和消费重新锚定在国内。",
       "status": null,
       "degree": 7
     },
@@ -4393,17 +4426,6 @@
       "degree": 6
     },
     {
-      "id": "theme:content-regulation-and-short-drama",
-      "key": "content-regulation-and-short-drama",
-      "label": "内容监管与短剧崛起",
-      "fullLabel": "内容监管与短剧崛起",
-      "type": "theme",
-      "route": "themes/content-regulation-and-short-drama",
-      "summary": "审核路径不同，长剧、电影、短剧和现场演出的成本和玩法跟着变。",
-      "status": null,
-      "degree": 6
-    },
-    {
       "id": "theme:youth-dreams-and-safe-paths",
       "key": "youth-dreams-and-safe-paths",
       "label": "年轻人梦想与安全路径",
@@ -4510,17 +4532,6 @@
       "type": "theme",
       "route": "themes/hidden-costs",
       "summary": "消费者付的价格里，有多少在承担企业和产业链背后看不见的成本。",
-      "status": null,
-      "degree": 6
-    },
-    {
-      "id": "model:middle-class-replacement-cycle",
-      "key": "middle-class-replacement-cycle",
-      "label": "新旧中产置换",
-      "fullLabel": "新旧中产置换",
-      "type": "model",
-      "route": "models/middle-class-replacement-cycle",
-      "summary": "新旧中产置换解释一个社会怎样用更可控的体制型中产，替换掉靠市场打拼、财富外流不可控的老中产，从而把财富和消费重新锚定在国内。",
       "status": null,
       "degree": 6
     },
@@ -4855,6 +4866,17 @@
       "degree": 5
     },
     {
+      "id": "concept:wage-demand-loop",
+      "key": "wage-demand-loop",
+      "label": "工资需求循环",
+      "fullLabel": "工资需求循环",
+      "type": "concept",
+      "route": "concepts/wage-demand-loop",
+      "summary": "工资对单个企业是成本，所有企业的工资加起来是整个市场的购买力。把工资压到底，压掉的是自己的买家。",
+      "status": null,
+      "degree": 5
+    },
+    {
       "id": "concept:valuation-overdraft",
       "key": "valuation-overdraft",
       "label": "估值透支",
@@ -4972,6 +4994,17 @@
       "type": "concept",
       "route": "concepts/emotion-front-running",
       "summary": "完整事实还没出来，情绪先被点燃、站队先完成，等反转来了，跟着上头的人只剩挨打脸。",
+      "status": null,
+      "degree": 5
+    },
+    {
+      "id": "concept:talent-siphon",
+      "key": "talent-siphon",
+      "label": "人才虹吸",
+      "fullLabel": "人才虹吸",
+      "type": "concept",
+      "route": "concepts/talent-siphon",
+      "summary": "一国靠高工资和开放机会，常年吸走邻国被制度排斥的中产人才。培养的钱母国出，产值记在邻国账上。",
       "status": null,
       "degree": 5
     },
@@ -5493,17 +5526,6 @@
       "degree": 4
     },
     {
-      "id": "concept:wage-demand-loop",
-      "key": "wage-demand-loop",
-      "label": "工资需求循环",
-      "fullLabel": "工资需求循环",
-      "type": "concept",
-      "route": "concepts/wage-demand-loop",
-      "summary": "工资对单个企业是成本，所有企业的工资加起来是整个市场的购买力。把工资压到底，压掉的是自己的买家。",
-      "status": null,
-      "degree": 4
-    },
-    {
       "id": "model:rule-bounded-rights-defense",
       "key": "rule-bounded-rights-defense",
       "label": "规则边界型维权模型",
@@ -5636,6 +5658,17 @@
       "degree": 4
     },
     {
+      "id": "model:circle-grant-loop",
+      "key": "circle-grant-loop",
+      "label": "圈层拨付闭环",
+      "fullLabel": "圈层拨付闭环",
+      "type": "model",
+      "route": "models/circle-grant-loop",
+      "summary": "有分配权的机构只跟固定的几家合作方对接，钱在这个圈子里循环，各方互相依赖、互相出具文件，圈外的人连申请的入口都没有。",
+      "status": null,
+      "degree": 4
+    },
+    {
       "id": "concept:globalization-as-disclosure",
       "key": "globalization-as-disclosure",
       "label": "全球化即公开披露",
@@ -5643,17 +5676,6 @@
       "type": "concept",
       "route": "concepts/globalization-as-disclosure",
       "summary": "全球化要求各国把生产、消费和价格公开摆出来，像上市公司体系那样透明。灰色贸易就是绕开这套披露，退回不透明的国与国交易。",
-      "status": null,
-      "degree": 4
-    },
-    {
-      "id": "concept:talent-siphon",
-      "key": "talent-siphon",
-      "label": "人才虹吸",
-      "fullLabel": "人才虹吸",
-      "type": "concept",
-      "route": "concepts/talent-siphon",
-      "summary": "一国靠高工资和开放机会，常年吸走邻国被制度排斥的中产人才。培养的钱母国出，产值记在邻国账上。",
       "status": null,
       "degree": 4
     },
@@ -6417,17 +6439,6 @@
       "degree": 3
     },
     {
-      "id": "model:circle-grant-loop",
-      "key": "circle-grant-loop",
-      "label": "圈层拨付闭环",
-      "fullLabel": "圈层拨付闭环",
-      "type": "model",
-      "route": "models/circle-grant-loop",
-      "summary": "有分配权的机构只跟固定的几家合作方对接，钱在这个圈子里循环，各方互相依赖、互相出具文件，圈外的人连申请的入口都没有。",
-      "status": null,
-      "degree": 3
-    },
-    {
       "id": "concept:universal-provision",
       "key": "universal-provision",
       "label": "全民普惠",
@@ -6688,6 +6699,17 @@
       "type": "concept",
       "route": "concepts/self-dealing-incubation-loop",
       "summary": "同一个操盘主体把早期孵化、下一轮接盘和最终上市装回串成闭环，自己投自己、自己接自己，最后让各方一起解套。",
+      "status": null,
+      "degree": 3
+    },
+    {
+      "id": "concept:closed-loop-demand",
+      "key": "closed-loop-demand",
+      "label": "自循环需求",
+      "fullLabel": "自循环需求",
+      "type": "concept",
+      "route": "concepts/closed-loop-demand",
+      "summary": "卖方和买方背后是同一笔钱，订单在体系里转圈，看上去需求旺盛，其实没有真实的终端买家。",
       "status": null,
       "degree": 3
     },
@@ -7594,6 +7616,17 @@
       "degree": 2
     },
     {
+      "id": "concept:language-toolification",
+      "key": "language-toolification",
+      "label": "语言工具化",
+      "fullLabel": "语言工具化",
+      "type": "concept",
+      "route": "concepts/language-toolification",
+      "summary": "语言越来越被当作职业技能、商业通道和挣钱的工具，身份和情感归属退到后面。",
+      "status": null,
+      "degree": 2
+    },
+    {
       "id": "model:strategic-counteroffensive-turning-point",
       "key": "strategic-counteroffensive-turning-point",
       "label": "战略反攻拐点",
@@ -7645,17 +7678,6 @@
       "type": "model",
       "route": "models/capital-entry-window",
       "summary": "资本最容易进入的是缺钱、虚弱的企业；强盈利、强话语权、强后台的企业即使被人眼红，短期也很难被资本切入。",
-      "status": null,
-      "degree": 2
-    },
-    {
-      "id": "concept:closed-loop-demand",
-      "key": "closed-loop-demand",
-      "label": "自循环需求",
-      "fullLabel": "自循环需求",
-      "type": "concept",
-      "route": "concepts/closed-loop-demand",
-      "summary": "卖方和买方背后是同一笔钱，订单在体系里转圈，看上去需求旺盛，其实没有真实的终端买家。",
       "status": null,
       "degree": 2
     },
@@ -8932,17 +8954,6 @@
       "type": "person",
       "route": "people/yu-haijun",
       "summary": "余海军是杭州豪车经销商宝利德的创始人，公司 2025 年进入破产清算。EP072 借他和金刻羽那场满月夜宴，讲排场和名片怎样替投资人省掉尽职调查。",
-      "status": null,
-      "degree": 1
-    },
-    {
-      "id": "concept:language-toolification",
-      "key": "language-toolification",
-      "label": "语言工具化",
-      "fullLabel": "语言工具化",
-      "type": "concept",
-      "route": "concepts/language-toolification",
-      "summary": "语言越来越被当作职业技能、商业通道和挣钱的工具，身份和情感归属退到后面。",
       "status": null,
       "degree": 1
     },
@@ -25489,6 +25500,96 @@
     {
       "source": "live:LIVE066",
       "target": "theme:founder-power-and-feedback",
+      "kind": "live-theme"
+    },
+    {
+      "source": "live:LIVE067",
+      "target": "episode:EP184",
+      "kind": "live-episode"
+    },
+    {
+      "source": "live:LIVE067",
+      "target": "episode:EP243",
+      "kind": "live-episode"
+    },
+    {
+      "source": "live:LIVE067",
+      "target": "concept:middle-class-hard-landing",
+      "kind": "live-concept"
+    },
+    {
+      "source": "live:LIVE067",
+      "target": "concept:wage-demand-loop",
+      "kind": "live-concept"
+    },
+    {
+      "source": "live:LIVE067",
+      "target": "concept:talent-siphon",
+      "kind": "live-concept"
+    },
+    {
+      "source": "live:LIVE067",
+      "target": "concept:closed-loop-demand",
+      "kind": "live-concept"
+    },
+    {
+      "source": "live:LIVE067",
+      "target": "concept:identity-over-wealth",
+      "kind": "live-concept"
+    },
+    {
+      "source": "live:LIVE067",
+      "target": "concept:language-toolification",
+      "kind": "live-concept"
+    },
+    {
+      "source": "live:LIVE067",
+      "target": "model:middle-class-replacement-cycle",
+      "kind": "live-model"
+    },
+    {
+      "source": "live:LIVE067",
+      "target": "model:wealth-power-reproduction",
+      "kind": "live-model"
+    },
+    {
+      "source": "live:LIVE067",
+      "target": "model:leverage-backfire",
+      "kind": "live-model"
+    },
+    {
+      "source": "live:LIVE067",
+      "target": "model:circle-grant-loop",
+      "kind": "live-model"
+    },
+    {
+      "source": "live:LIVE067",
+      "target": "model:identity-stratification",
+      "kind": "live-model"
+    },
+    {
+      "source": "live:LIVE067",
+      "target": "theme:institutional-middle-class-and-social-mobility",
+      "kind": "live-theme"
+    },
+    {
+      "source": "live:LIVE067",
+      "target": "theme:middle-class-descent-and-stratification",
+      "kind": "live-theme"
+    },
+    {
+      "source": "live:LIVE067",
+      "target": "theme:local-fiscal-stress-and-hidden-debt",
+      "kind": "live-theme"
+    },
+    {
+      "source": "live:LIVE067",
+      "target": "theme:content-regulation-and-short-drama",
+      "kind": "live-theme"
+    },
+    {
+      "source": "live:LIVE067",
+      "target": "theme:ai-bubble-and-compute-demand",
       "kind": "live-theme"
     },
     {
