@@ -2,14 +2,14 @@
   "meta": {
     "title": "颖响力知识图谱",
     "subtitle": "节目、概念、模型、人物、主题之间的可视化连接网络",
-    "nodeCount": 833,
-    "linkCount": 3297,
+    "nodeCount": 834,
+    "linkCount": 3306,
     "typeCounts": {
       "model": 87,
       "concept": 272,
       "live": 67,
       "theme": 92,
-      "episode": 250,
+      "episode": 251,
       "person": 65
     }
   },
@@ -92,17 +92,6 @@
       "degree": 33
     },
     {
-      "id": "theme:narrative-speculation-and-retail-traps",
-      "key": "narrative-speculation-and-retail-traps",
-      "label": "投资叙事与散户陷阱",
-      "fullLabel": "投资叙事与散户陷阱",
-      "type": "theme",
-      "route": "themes/narrative-speculation-and-retail-traps",
-      "summary": "价格先靠故事推高，先进场的人在高点退出，普通人带着积蓄最后接手。",
-      "status": null,
-      "degree": 31
-    },
-    {
       "id": "theme:singapore-and-small-state-survival",
       "key": "singapore-and-small-state-survival",
       "label": "新加坡与小国生存术",
@@ -110,6 +99,17 @@
       "type": "theme",
       "route": "themes/singapore-and-small-state-survival",
       "summary": "讨论新加坡如何把规则、海峡、人才和谨慎外交组合成一套小国长期生存方法。",
+      "status": null,
+      "degree": 32
+    },
+    {
+      "id": "theme:narrative-speculation-and-retail-traps",
+      "key": "narrative-speculation-and-retail-traps",
+      "label": "投资叙事与散户陷阱",
+      "fullLabel": "投资叙事与散户陷阱",
+      "type": "theme",
+      "route": "themes/narrative-speculation-and-retail-traps",
+      "summary": "价格先靠故事推高，先进场的人在高点退出，普通人带着积蓄最后接手。",
       "status": null,
       "degree": 31
     },
@@ -543,6 +543,17 @@
       "degree": 24
     },
     {
+      "id": "theme:southeast-asia-fragmentation-and-bloc-competition",
+      "key": "southeast-asia-fragmentation-and-bloc-competition",
+      "label": "东南亚裂变与集团竞争",
+      "fullLabel": "东南亚裂变与集团竞争",
+      "type": "theme",
+      "route": "themes/southeast-asia-fragmentation-and-bloc-competition",
+      "summary": "讨论东南亚如何从缓冲地带变成各方拉扯、重新站队和内部裂变并行发生的高风险区域。",
+      "status": null,
+      "degree": 23
+    },
+    {
       "id": "live:LIVE034",
       "key": "LIVE034",
       "label": "LIVE034",
@@ -596,17 +607,6 @@
       "summary": "女儿六年前以实习生身份进公司，六年后坐上了营销总监的位置。",
       "status": "published",
       "degree": 23
-    },
-    {
-      "id": "theme:southeast-asia-fragmentation-and-bloc-competition",
-      "key": "southeast-asia-fragmentation-and-bloc-competition",
-      "label": "东南亚裂变与集团竞争",
-      "fullLabel": "东南亚裂变与集团竞争",
-      "type": "theme",
-      "route": "themes/southeast-asia-fragmentation-and-bloc-competition",
-      "summary": "讨论东南亚如何从缓冲地带变成各方拉扯、重新站队和内部裂变并行发生的高风险区域。",
-      "status": null,
-      "degree": 22
     },
     {
       "id": "model:path-dependence",
@@ -1258,6 +1258,17 @@
       "degree": 15
     },
     {
+      "id": "model:rule-anchored-small-state-model",
+      "key": "rule-anchored-small-state-model",
+      "label": "规则锚定型小国生存",
+      "fullLabel": "规则锚定型小国生存",
+      "type": "model",
+      "route": "models/rule-anchored-small-state-model",
+      "summary": "小国要长期活下来，靠的是规则信誉、理性的政府和看得见的自我约束，地理上的好运气只是起点。",
+      "status": null,
+      "degree": 15
+    },
+    {
       "id": "theme:institutional-middle-class-and-social-mobility",
       "key": "institutional-middle-class-and-social-mobility",
       "label": "体制化中产与社会流动",
@@ -1445,13 +1456,13 @@
       "degree": 14
     },
     {
-      "id": "model:rule-anchored-small-state-model",
-      "key": "rule-anchored-small-state-model",
-      "label": "规则锚定型小国生存",
-      "fullLabel": "规则锚定型小国生存",
+      "id": "model:small-state-balancing-model",
+      "key": "small-state-balancing-model",
+      "label": "小国平衡术",
+      "fullLabel": "小国平衡术",
       "type": "model",
-      "route": "models/rule-anchored-small-state-model",
-      "summary": "小国要长期活下来，靠的是规则信誉、理性的政府和看得见的自我约束，地理上的好运气只是起点。",
+      "route": "models/small-state-balancing-model",
+      "summary": "小国在大国之间保住生存空间，靠的是位置、内部合法性和实际利益，表态排在后面。",
       "status": null,
       "degree": 14
     },
@@ -1617,17 +1628,6 @@
       "type": "concept",
       "route": "concepts/time-asymmetry",
       "summary": "冲突双方对时间的承受力不一样，决定长期胜负的常常是谁能把时间变成自己的朋友。",
-      "status": null,
-      "degree": 13
-    },
-    {
-      "id": "model:small-state-balancing-model",
-      "key": "small-state-balancing-model",
-      "label": "小国平衡术",
-      "fullLabel": "小国平衡术",
-      "type": "model",
-      "route": "models/small-state-balancing-model",
-      "summary": "小国在大国之间保住生存空间，靠的是位置、内部合法性和实际利益，表态排在后面。",
       "status": null,
       "degree": 13
     },
@@ -1870,6 +1870,17 @@
       "type": "model",
       "route": "models/political-embedded-enterprise",
       "summary": "企业一旦把自身命运深嵌进地方政府或国资体系，短期会更能续命，长期却更容易沦为政策工具。",
+      "status": null,
+      "degree": 12
+    },
+    {
+      "id": "concept:active-neutrality",
+      "key": "active-neutrality",
+      "label": "主动中立",
+      "fullLabel": "主动中立",
+      "type": "concept",
+      "route": "concepts/active-neutrality",
+      "summary": "卡在关键位置上的小国躲不开大国博弈，能长久的中立靠守住规则、主动参与定规则。",
       "status": null,
       "degree": 12
     },
@@ -2138,17 +2149,6 @@
       "degree": 11
     },
     {
-      "id": "concept:active-neutrality",
-      "key": "active-neutrality",
-      "label": "主动中立",
-      "fullLabel": "主动中立",
-      "type": "concept",
-      "route": "concepts/active-neutrality",
-      "summary": "卡在关键位置上的小国躲不开大国博弈，能长久的中立靠守住规则、主动参与定规则。",
-      "status": null,
-      "degree": 11
-    },
-    {
       "id": "concept:organizational-silence",
       "key": "organizational-silence",
       "label": "组织失声",
@@ -2365,6 +2365,17 @@
       "type": "concept",
       "route": "concepts/consumer-testbed",
       "summary": "企业把本该在研发和验证阶段承担的安全成本，转移到首批消费者、公共道路和真实事故里去消化。",
+      "status": null,
+      "degree": 10
+    },
+    {
+      "id": "theme:small-state-balancing",
+      "key": "small-state-balancing",
+      "label": "小国平衡与地缘生存",
+      "fullLabel": "小国平衡与地缘生存",
+      "type": "theme",
+      "route": "themes/small-state-balancing",
+      "summary": "新加坡这类小国怎样在大国竞争里守住安全、合法性和现实利益。",
       "status": null,
       "degree": 10
     },
@@ -2622,6 +2633,17 @@
       "degree": 9
     },
     {
+      "id": "person:lawrence-wong",
+      "key": "lawrence-wong",
+      "label": "黄循财",
+      "fullLabel": "黄循财",
+      "type": "person",
+      "route": "people/lawrence-wong",
+      "summary": "黄循财是新加坡第四任总理兼财政部长，2024 年 5 月就任。节目多期借他讲新加坡的对外站位、国家身份、国家信用和执政安排。",
+      "status": null,
+      "degree": 9
+    },
+    {
       "id": "concept:symbolic-matricide",
       "key": "symbolic-matricide",
       "label": "精神弑母",
@@ -2684,17 +2706,6 @@
       "type": "theme",
       "route": "themes/authoritarian-succession-and-state-fragility",
       "summary": "强人或神权体制在换人的时候，平时压住的合法性、宗教权威和族群矛盾会一起翻出来。",
-      "status": null,
-      "degree": 9
-    },
-    {
-      "id": "theme:small-state-balancing",
-      "key": "small-state-balancing",
-      "label": "小国平衡与地缘生存",
-      "fullLabel": "小国平衡与地缘生存",
-      "type": "theme",
-      "route": "themes/small-state-balancing",
-      "summary": "新加坡这类小国怎样在大国竞争里守住安全、合法性和现实利益。",
       "status": null,
       "degree": 9
     },
@@ -3051,6 +3062,17 @@
       "degree": 9
     },
     {
+      "id": "episode:EP251",
+      "key": "EP251",
+      "label": "EP251",
+      "fullLabel": "EP251 · 新加坡马来西亚领导人第 12 次峰会！为什么说新马合作是东南亚真正的稳定锚？",
+      "type": "episode",
+      "route": "episodes/EP251",
+      "summary": "新加坡和马来西亚开了第 12 次领导人非正式峰会，黄循财和安华谈了禁毒、空域和领事馆，单看是一次例行会晤。放进整个东南亚看，分量要重得多。按稳不稳给各国分层，新加坡法治透明、政策可预期，马来西亚只守两条碰不得的底线，其余尽量包容，两国是这一带仅剩的稳定力量。印尼和菲律宾体量大、麻烦多，印尼还在往下滑，越南和泰国看着光鲜，其实最容易点着。新马放下旧账、把利益绑紧，东南亚就算成了火药桶，也不至于陷得太深。",
+      "status": "curated",
+      "degree": 9
+    },
+    {
       "id": "model:safety-valve-governance",
       "key": "safety-valve-governance",
       "label": "安全阀治理模型",
@@ -3124,17 +3146,6 @@
       "type": "model",
       "route": "models/black-box-assetization",
       "summary": "把本来难以估值、难以穿透甚至本该暴露风险的东西，装进平台、基金或体外结构里，重新包装成可融资、可讲故事、可继续吸钱的资产。",
-      "status": null,
-      "degree": 8
-    },
-    {
-      "id": "person:lawrence-wong",
-      "key": "lawrence-wong",
-      "label": "黄循财",
-      "fullLabel": "黄循财",
-      "type": "person",
-      "route": "people/lawrence-wong",
-      "summary": "黄循财是新加坡第四任总理兼财政部长，2024 年 5 月就任。节目多期借他讲新加坡的对外站位、国家身份、国家信用和执政安排。",
       "status": null,
       "degree": 8
     },
@@ -6483,6 +6494,17 @@
       "degree": 3
     },
     {
+      "id": "person:to-lam",
+      "key": "to-lam",
+      "label": "苏林",
+      "fullLabel": "苏林",
+      "type": "person",
+      "route": "people/to-lam",
+      "summary": "苏林是越共中央总书记兼越南国家主席，公安系统出身。EP117 借他把三个最高职位收进一人手里，讲越南从集体领导回到强人统治的风险。",
+      "status": null,
+      "degree": 3
+    },
+    {
       "id": "concept:random-walk-arrogance",
       "key": "random-walk-arrogance",
       "label": "随机漫步式傲慢",
@@ -7231,6 +7253,17 @@
       "degree": 2
     },
     {
+      "id": "concept:belle-epoque-ending",
+      "key": "belle-epoque-ending",
+      "label": "美好时代终结",
+      "fullLabel": "美好时代终结",
+      "type": "concept",
+      "route": "concepts/belle-epoque-ending",
+      "summary": "一个地区几十年的和平繁荣走到头，大国争端、小国林立、民族问题和地下的钱叠在一起，冲突开始找出口。",
+      "status": null,
+      "degree": 2
+    },
+    {
       "id": "concept:barrier-collapse",
       "key": "barrier-collapse",
       "label": "门槛塌陷",
@@ -7469,17 +7502,6 @@
       "type": "concept",
       "route": "concepts/sample-production-gap",
       "summary": "送检、展示和量产版本一旦分裂，合格证据就不再能代表消费者真正拿到的产品。",
-      "status": null,
-      "degree": 2
-    },
-    {
-      "id": "person:to-lam",
-      "key": "to-lam",
-      "label": "苏林",
-      "fullLabel": "苏林",
-      "type": "person",
-      "route": "people/to-lam",
-      "summary": "苏林是越共中央总书记兼越南国家主席，公安系统出身。EP117 借他把三个最高职位收进一人手里，讲越南从集体领导回到强人统治的风险。",
       "status": null,
       "degree": 2
     },
@@ -8426,17 +8448,6 @@
       "type": "person",
       "route": "people/mahsa-amini",
       "summary": "玛莎·阿米尼是 2022 年因头巾被伊朗道德警察拘留后死亡的库尔德裔女子。EP087 讲完哈梅内伊之死，说真正值得纪念的是她。",
-      "status": null,
-      "degree": 1
-    },
-    {
-      "id": "concept:belle-epoque-ending",
-      "key": "belle-epoque-ending",
-      "label": "美好时代终结",
-      "fullLabel": "美好时代终结",
-      "type": "concept",
-      "route": "concepts/belle-epoque-ending",
-      "summary": "一个地区几十年的和平繁荣走到头，大国争端、小国林立、民族问题和地下的钱叠在一起，冲突开始找出口。",
       "status": null,
       "degree": 1
     },
@@ -18212,6 +18223,51 @@
     {
       "source": "episode:EP250",
       "target": "theme:maritime-chokepoints-and-route-order",
+      "kind": "episode-theme"
+    },
+    {
+      "source": "episode:EP251",
+      "target": "concept:active-neutrality",
+      "kind": "episode-concept"
+    },
+    {
+      "source": "episode:EP251",
+      "target": "concept:belle-epoque-ending",
+      "kind": "episode-concept"
+    },
+    {
+      "source": "episode:EP251",
+      "target": "model:rule-anchored-small-state-model",
+      "kind": "episode-model"
+    },
+    {
+      "source": "episode:EP251",
+      "target": "model:small-state-balancing-model",
+      "kind": "episode-model"
+    },
+    {
+      "source": "episode:EP251",
+      "target": "person:lawrence-wong",
+      "kind": "episode-person"
+    },
+    {
+      "source": "episode:EP251",
+      "target": "person:to-lam",
+      "kind": "episode-person"
+    },
+    {
+      "source": "episode:EP251",
+      "target": "theme:southeast-asia-fragmentation-and-bloc-competition",
+      "kind": "episode-theme"
+    },
+    {
+      "source": "episode:EP251",
+      "target": "theme:singapore-and-small-state-survival",
+      "kind": "episode-theme"
+    },
+    {
+      "source": "episode:EP251",
+      "target": "theme:small-state-balancing",
       "kind": "episode-theme"
     },
     {

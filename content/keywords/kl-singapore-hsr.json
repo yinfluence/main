@@ -1,0 +1,74 @@
+{
+  "id": "kl-singapore-hsr",
+  "name": "隆新高铁",
+  "kind": "geography",
+  "asOf": "2026-12-15",
+  "sources": [
+    {
+      "title": "PM: HSR project can be revived | The Star, 2025-01-08",
+      "url": "https://www.thestar.com.my/news/nation/2025/01/08/pm-hsr-project-can-be-revived",
+      "note": "核对第 11 次新马领导人峰会前后，安华表示高铁项目可以重启，前提是私营部门大量参与。"
+    },
+    {
+      "title": "Written reply on prospects of revival of HSR | Singapore Ministry of Transport",
+      "url": "https://www.mot.gov.sg/news-resources/newsroom/written-reply-to-parliamentary-question-on-prospects-of-revival-of-high-speed-rail-project-between-singapore-and-kuala-lumpur/",
+      "note": "核对新加坡表示愿意在马来西亚提出新方案时从头谈起。"
+    },
+    {
+      "title": "Kuala Lumpur–Singapore high-speed rail | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Kuala_Lumpur%E2%80%93Singapore_high-speed_rail",
+      "note": "核对两国 2016 年 12 月签约、全长约 350 公里、设计行程约 90 分钟、2021 年 1 月 1 日项目终止。"
+    }
+  ],
+  "summary": "隆新高铁是连接吉隆坡和新加坡的高速铁路计划，2021 年终止后两国一直在谈重启。EP251 把它看作新马经济深度绑定的一步。",
+  "description": "两国 2016 年 12 月签约，线路全长约 350 公里，设计行程约 90 分钟。马来西亚换届后几次要求推迟，项目 2021 年 1 月 1 日终止。2025 年第 11 次新马领导人峰会前后，安华表示可以重启，前提是私营部门出大头，新加坡表示愿意从头谈。\n\nEP251 把它放在新马合作的清单里。线路一旦建成，马来半岛南部的人、货和钱流动会快很多，两个经济体绑得更深，冲突的成本就跟着抬高。",
+  "nodeRole": "隆新高铁是新马关系的一块试金石。它谈了停、停了又谈，两国关系好的时候往前推，政局一变就搁下，能不能真正开工，看得出两国的合作有多深。",
+  "impactNotes": [
+    "对马来半岛南部，高铁建成后吉隆坡到新加坡的往来时间大幅缩短，经济一体化会再上一个台阶。",
+    "对新马关系，基础设施把两国利益绑死，以后翻脸的代价更高。",
+    "对马来西亚财政，政府不愿出钱，重启要靠私营资本，能不能谈成取决于有没有人愿意投。"
+  ],
+  "programAssociations": [
+    {
+      "title": "新马利益绑定",
+      "episodes": [
+        "EP251"
+      ],
+      "note": "EP251 讲新马第 12 次峰会，提到第 11 次峰会已在讨论重启隆新高铁。判断是两国利益深度交织之后，冲突的成本会高到无法承受，两国一起成为东南亚的稳定点。"
+    }
+  ],
+  "signalNotes": [
+    "隆新高铁的消息重新出现，通常跟新马关系升温或马来西亚换了交通政策有关。",
+    "马来西亚强调不出公共资金时，要看私营财团的方案能不能落地，光有表态不算重启。"
+  ],
+  "extensionNotes": [
+    {
+      "title": "新加坡",
+      "note": "高铁的南端，新加坡一直说愿意谈，等马来西亚拿出新方案。"
+    },
+    {
+      "title": "马来西亚",
+      "note": "项目推迟和终止都出在马来西亚这一侧，重启也取决于它的财政和政局。"
+    },
+    {
+      "title": "安华",
+      "note": "他在任内把重启提上议程，但要求私营部门出大头。"
+    }
+  ],
+  "aliases": [
+    "新隆高铁",
+    "吉隆坡新加坡高铁",
+    "KL-Singapore HSR"
+  ],
+  "relatedKeywords": [
+    "新加坡",
+    "马来西亚",
+    "安华"
+  ],
+  "episodes": [
+    {
+      "id": "EP251",
+      "note": "第 11 次峰会已在谈重启，建成后马来半岛南部经济一体化再上台阶，两国利益绑得更深，冲突成本跟着抬高。"
+    }
+  ]
+}

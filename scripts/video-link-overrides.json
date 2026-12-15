@@ -1360,5 +1360,15 @@
       "platform": "youtube",
       "url": "https://www.youtube.com/watch?v=7lptp9Ujs1c"
     }
+  },
+  "EP251": {
+    "bilibili": {
+      "platform": "bilibili",
+      "url": "https://www.bilibili.com/video/BV11rUNz8E8G/"
+    },
+    "youtube": {
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=-u-oXWNdvXk"
+    }
   }
 }
