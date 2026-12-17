@@ -44,7 +44,9 @@ const RULES = {
   summaryMin: 200,
   summaryMax: 250,
   // 标题敏感词从 LIVE053 起强制（用户 2026-10-27 定），之前的标题 B 站已经用了，改不回来
-  titleRuleFrom: 53
+  titleRuleFrom: 53,
+  // 投稿名自带标题就照抄，从 LIVE068 起强制
+  ownTitleRuleFrom: 68
 };
 
 // 标题会被 B 站原样拿去当投稿名，见 sop/08「标题不能敏感」。清单拦不住换了说法的，
@@ -127,6 +129,19 @@ for (const live of lives.sort((a, b) => a.id.localeCompare(b.id))) {
   const sensitive = (live.mainThread || '').match(TITLE_SENSITIVE);
   if (sensitive && liveNo >= RULES.titleRuleFrom) {
     fail(id, `标题有敏感词「${sensitive[0]}」，B 站会拿它当投稿名，见 sop/08「标题不能敏感」`);
+  }
+
+  // B 站投稿名自带标题的，mainThread 直接照抄，不自己起（用户 2026-12-17 定，见 sop/08「标题」第一段）。
+  // title 存的是投稿名，去掉【直播回放】和场次时间后还有内容、又不是周常套话，就必须和 mainThread 一致
+  if (liveNo >= RULES.ownTitleRuleFrom) {
+    const own = String(live.title || '')
+      .replace(/【[^】]*】/g, '')
+      .replace(/\d{4}年\d{1,2}月\d{1,2}日.*$/, '')
+      .replace(/\d{1,2}点场.*$/, '')
+      .trim();
+    if (own && !/一周视频回顾|读评|深度分析/.test(own) && (live.mainThread || '').trim() !== own) {
+      fail(id, `B 站投稿名自带标题「${own}」，mainThread 应照抄，不要自己起，见 sop/08「标题」第一段`);
+    }
   }
 
   // 简介字数。字段非空不等于合规，sop/05a 的区间对直播同样有效
