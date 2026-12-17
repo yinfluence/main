@@ -2,12 +2,12 @@
   "meta": {
     "title": "颖响力知识图谱",
     "subtitle": "节目、概念、模型、人物、主题之间的可视化连接网络",
-    "nodeCount": 834,
-    "linkCount": 3306,
+    "nodeCount": 835,
+    "linkCount": 3323,
     "typeCounts": {
       "model": 87,
       "concept": 272,
-      "live": 67,
+      "live": 68,
       "theme": 92,
       "episode": 251,
       "person": 65
@@ -147,6 +147,17 @@
       "degree": 31
     },
     {
+      "id": "theme:rule-of-law-boundaries-and-social-trust",
+      "key": "rule-of-law-boundaries-and-social-trust",
+      "label": "法治边界与社会信任",
+      "fullLabel": "法治边界与社会信任",
+      "type": "theme",
+      "route": "themes/rule-of-law-boundaries-and-social-trust",
+      "summary": "法律管到哪里、管不到哪里。规则被钻空子、被权力压过，或者根本没写进法条时，人和人之间的信任会怎么变。",
+      "status": null,
+      "degree": 30
+    },
+    {
       "id": "live:LIVE033",
       "key": "LIVE033",
       "label": "LIVE033",
@@ -158,13 +169,13 @@
       "degree": 30
     },
     {
-      "id": "theme:rule-of-law-boundaries-and-social-trust",
-      "key": "rule-of-law-boundaries-and-social-trust",
-      "label": "法治边界与社会信任",
-      "fullLabel": "法治边界与社会信任",
+      "id": "theme:great-power-competition-and-strategic-time",
+      "key": "great-power-competition-and-strategic-time",
+      "label": "大国竞争与战略时间",
+      "fullLabel": "大国竞争与战略时间",
       "type": "theme",
-      "route": "themes/rule-of-law-boundaries-and-social-trust",
-      "summary": "法律管到哪里、管不到哪里。规则被钻空子、被权力压过，或者根本没写进法条时，人和人之间的信任会怎么变。",
+      "route": "themes/great-power-competition-and-strategic-time",
+      "summary": "大国之间拼武器，也拼谁更能熬、谁先把成本降下来、谁抓住了时间窗口。",
       "status": null,
       "degree": 29
     },
@@ -187,17 +198,6 @@
       "type": "concept",
       "route": "concepts/cost-shifting",
       "summary": "强势一方把本该自己付的成本，借价格、合同、规则或时间推给没得选的人。",
-      "status": null,
-      "degree": 28
-    },
-    {
-      "id": "theme:great-power-competition-and-strategic-time",
-      "key": "great-power-competition-and-strategic-time",
-      "label": "大国竞争与战略时间",
-      "fullLabel": "大国竞争与战略时间",
-      "type": "theme",
-      "route": "themes/great-power-competition-and-strategic-time",
-      "summary": "大国之间拼武器，也拼谁更能熬、谁先把成本降下来、谁抓住了时间窗口。",
       "status": null,
       "degree": 28
     },
@@ -1126,6 +1126,17 @@
       "degree": 17
     },
     {
+      "id": "live:LIVE068",
+      "key": "LIVE068",
+      "label": "LIVE068",
+      "fullLabel": "LIVE068 · 正规屠宰厂宰病猪，900多吨发往山东！拆解哈尔滨病猪肉：加监管管不住，缺的是调查记者",
+      "type": "live",
+      "route": "lives/LIVE068",
+      "summary": "厂里的检验签字永远是同一个人，早上八点是他，半夜两点还是他。",
+      "status": "published",
+      "degree": 17
+    },
+    {
       "id": "model:wall-and-gray-trade-crackdown",
       "key": "wall-and-gray-trade-crackdown",
       "label": "建墙与打灰模型",
@@ -1133,6 +1144,17 @@
       "type": "model",
       "route": "models/wall-and-gray-trade-crackdown",
       "summary": "川普这一届对外有两条主线：建墙分清敌我，打击灰色贸易，把交易逼回美元。",
+      "status": null,
+      "degree": 16
+    },
+    {
+      "id": "model:principal-agent",
+      "key": "principal-agent",
+      "label": "委托代理问题",
+      "fullLabel": "委托代理问题",
+      "type": "model",
+      "route": "models/principal-agent",
+      "summary": "出钱或托付的一方和办事的一方不是同一个人，办事的人在乎的东西，常常跟托付他的人要的不一样。",
       "status": null,
       "degree": 16
     },
@@ -1280,17 +1302,6 @@
       "degree": 15
     },
     {
-      "id": "model:principal-agent",
-      "key": "principal-agent",
-      "label": "委托代理问题",
-      "fullLabel": "委托代理问题",
-      "type": "model",
-      "route": "models/principal-agent",
-      "summary": "出钱或托付的一方和办事的一方不是同一个人，办事的人在乎的东西，常常跟托付他的人要的不一样。",
-      "status": null,
-      "degree": 15
-    },
-    {
       "id": "concept:cash-optionality",
       "key": "cash-optionality",
       "label": "现金选择权",
@@ -1386,6 +1397,17 @@
       "type": "episode",
       "route": "episodes/EP200",
       "summary": "北京又出楼市新政，五环以外全面放松，五环以内交满一年社保就能买。消息一出，江浙沪那边的朋友已经出手，北京的朋友说市场又要热闹起来了。同样的松绑上海广州深圳早就落地过，市场并没有热起来。这一轮真正被搅活的是地方政府手里的流动性，门槛降下来，是为了让新买家进场。撑起过去四十年普涨的那几个条件今天一个都不在。这是结构性的，塌下去不会自己长回来，八零后九零后这辈子都很难再等到普涨。最难的地方在心态，认定上涨是常态、下跌只是插曲，于是一次次上车。",
+      "status": "curated",
+      "degree": 15
+    },
+    {
+      "id": "episode:EP204",
+      "key": "EP204",
+      "label": "EP204",
+      "fullLabel": "EP204 · 甲醛白菜最让人无力的，是极限内卷下，没人能独善其身！中国制造的终极困局！",
+      "type": "episode",
+      "route": "episodes/EP204",
+      "summary": "张家口产区的白菜在装车前整颗蘸进甲醛，路边小药瓶和蓝色大药罐一排摆着，收菜的、装车的、跑长途的都把它当成一道工序。白菜一斤几毛钱，改用冷藏车运费翻一倍，涨价卖不动，不涨价这一趟就白跑，蘸一遍药成了整条链上最划算的选项。守规矩的人早被挤走了，剩下的人不这么干就活不下去，一件本该由制度管住的事，最后变成了一笔成本账。同一个产地给出口和会员店供货时自己收着，给国内普通超市供货时换另一套做法，差别在于哪一头还有一道让人害怕的验收。留给普通人的办法只剩一条，在天天要吃要用的那几样上花钱买确定。",
       "status": "curated",
       "degree": 15
     },
@@ -1588,17 +1610,6 @@
       "degree": 14
     },
     {
-      "id": "episode:EP204",
-      "key": "EP204",
-      "label": "EP204",
-      "fullLabel": "EP204 · 甲醛白菜最让人无力的，是极限内卷下，没人能独善其身！中国制造的终极困局！",
-      "type": "episode",
-      "route": "episodes/EP204",
-      "summary": "张家口产区的白菜在装车前整颗蘸进甲醛，路边小药瓶和蓝色大药罐一排摆着，收菜的、装车的、跑长途的都把它当成一道工序。白菜一斤几毛钱，改用冷藏车运费翻一倍，涨价卖不动，不涨价这一趟就白跑，蘸一遍药成了整条链上最划算的选项。守规矩的人早被挤走了，剩下的人不这么干就活不下去，一件本该由制度管住的事，最后变成了一笔成本账。同一个产地给出口和会员店供货时自己收着，给国内普通超市供货时换另一套做法，差别在于哪一头还有一道让人害怕的验收。留给普通人的办法只剩一条，在天天要吃要用的那几样上花钱买确定。",
-      "status": "curated",
-      "degree": 14
-    },
-    {
       "id": "episode:EP219",
       "key": "EP219",
       "label": "EP219",
@@ -1694,6 +1705,17 @@
       "type": "episode",
       "route": "episodes/EP146",
       "summary": "央视官宣拿下 2026 到 2031 年四届世界杯转播权，其中两届是女足。社交媒体一片砍价封神。网传 6000 万美元单届价和 1.1 亿美元四届打包价，两个数放在一起算不通。一种看法是单届价是真的，故意放出来压低本届广告商的预期。FIFA 秘书长和温格第一站去的是足协。两天后中央财政宣布 5 亿元校园足球资金，第二天央视官宣，时间点挨得太近。一场商业谈判被包装成民族胜利。央视靠垄断稳赚不赔，观众照样熬夜、看广告、充会员，拿到手的只有一种虚假的自豪感。",
+      "status": "curated",
+      "degree": 13
+    },
+    {
+      "id": "episode:EP152",
+      "key": "EP152",
+      "label": "EP152",
+      "fullLabel": "EP152 · 出口欧盟规规矩矩，内销全是科技狠活！漳州杨梅双标背后的真相",
+      "type": "episode",
+      "route": "episodes/EP152",
+      "summary": "福建漳州杨梅泡药，骂商人黑心、骂监管不力都解决不了问题。杨梅采摘期短，常温放一两天就烂，全程冷链成本翻好几倍，消费者又要便宜又要新鲜。几块钱的违禁保鲜剂能泡几百斤，损耗从 50% 以上降到 5% 以下，整条链系统性违规，人人装看不见。监管要人，人要经费，经费最后摊进杨梅价格，又永远追不上新添加剂，只能选择性执法。同样的杨梅出口欧盟规规矩矩，因为事后索赔没人扛得起。根子在整个社会默认人性本恶，越管越恶，越恶越管。",
       "status": "curated",
       "degree": 13
     },
@@ -1885,6 +1907,17 @@
       "degree": 12
     },
     {
+      "id": "concept:organizational-silence",
+      "key": "organizational-silence",
+      "label": "组织失声",
+      "fullLabel": "组织失声",
+      "type": "concept",
+      "route": "concepts/organizational-silence",
+      "summary": "组织里知道问题的人不再开口，都等着权威表态，错误就没人去改。",
+      "status": null,
+      "degree": 12
+    },
+    {
       "id": "episode:EP040",
       "key": "EP040",
       "label": "EP040",
@@ -1980,17 +2013,6 @@
       "type": "episode",
       "route": "episodes/EP142",
       "summary": "宇树发布 390 万一台的载人机甲 GD01，追觅的俞浩搞了天空工场基金，两件事在同一条线上。两位年轻创业者玩的是科技叙事，量身做给政府引导基金、IPO 估值和新媒体话题。GD01 上不了路也干不了活，买家大约只剩文旅景区、科技馆和政府展示中心，真正的用处是给冲科创板的宇树抬估值。俞浩只出 20%，其余 80% 来自各地引导基金，再拆成 200 个事业部，估值做起来就装回总公司，走的是清华控股当年的路。引导基金当最大的 LP，IPO 是唯一的出口，能展示的科技就比有用的科技更值钱。",
-      "status": "curated",
-      "degree": 12
-    },
-    {
-      "id": "episode:EP152",
-      "key": "EP152",
-      "label": "EP152",
-      "fullLabel": "EP152 · 出口欧盟规规矩矩，内销全是科技狠活！漳州杨梅双标背后的真相",
-      "type": "episode",
-      "route": "episodes/EP152",
-      "summary": "福建漳州杨梅泡药，骂商人黑心、骂监管不力都解决不了问题。杨梅采摘期短，常温放一两天就烂，全程冷链成本翻好几倍，消费者又要便宜又要新鲜。几块钱的违禁保鲜剂能泡几百斤，损耗从 50% 以上降到 5% 以下，整条链系统性违规，人人装看不见。监管要人，人要经费，经费最后摊进杨梅价格，又永远追不上新添加剂，只能选择性执法。同样的杨梅出口欧盟规规矩矩，因为事后索赔没人扛得起。根子在整个社会默认人性本恶，越管越恶，越恶越管。",
       "status": "curated",
       "degree": 12
     },
@@ -2149,13 +2171,13 @@
       "degree": 11
     },
     {
-      "id": "concept:organizational-silence",
-      "key": "organizational-silence",
-      "label": "组织失声",
-      "fullLabel": "组织失声",
+      "id": "concept:liability-firewall",
+      "key": "liability-firewall",
+      "label": "责任隔离墙",
+      "fullLabel": "责任隔离墙",
       "type": "concept",
-      "route": "concepts/organizational-silence",
-      "summary": "组织里知道问题的人不再开口，都等着权威表态，错误就没人去改。",
+      "route": "concepts/liability-firewall",
+      "summary": "主导一门生意的一方不持股、不担保、不当协议主体，债务、对赌和经营风险都落在合作方名下，自己片叶不沾身。",
       "status": null,
       "degree": 11
     },
@@ -2402,17 +2424,6 @@
       "degree": 10
     },
     {
-      "id": "concept:liability-firewall",
-      "key": "liability-firewall",
-      "label": "责任隔离墙",
-      "fullLabel": "责任隔离墙",
-      "type": "concept",
-      "route": "concepts/liability-firewall",
-      "summary": "主导一门生意的一方不持股、不担保、不当协议主体，债务、对赌和经营风险都落在合作方名下，自己片叶不沾身。",
-      "status": null,
-      "degree": 10
-    },
-    {
       "id": "model:institutional-fit",
       "key": "institutional-fit",
       "label": "制度适配",
@@ -2420,6 +2431,17 @@
       "type": "model",
       "route": "models/institutional-fit",
       "summary": "能力能不能兑现，要看组织落在什么样的法律、资本和治理环境里。同一个团队、同一套制度，换个地方结果可能完全不同。",
+      "status": null,
+      "degree": 10
+    },
+    {
+      "id": "model:asset-preservation-architecture",
+      "key": "asset-preservation-architecture",
+      "label": "资产保全架构",
+      "fullLabel": "资产保全架构",
+      "type": "model",
+      "route": "models/asset-preservation-architecture",
+      "summary": "资产保全架构强调财富安全取决于来源、法域、时间前置和退出节奏的组合。",
       "status": null,
       "degree": 10
     },
@@ -2600,6 +2622,17 @@
       "degree": 9
     },
     {
+      "id": "theme:big-government-and-incentive-reversal",
+      "key": "big-government-and-incentive-reversal",
+      "label": "大政府与激励反转",
+      "fullLabel": "大政府与激励反转",
+      "type": "theme",
+      "route": "themes/big-government-and-incentive-reversal",
+      "summary": "大政府失去高速增长的红利后，向前看的发展激励慢慢转成向后看的收缩和回补。",
+      "status": null,
+      "degree": 9
+    },
+    {
       "id": "model:distributed-innovation",
       "key": "distributed-innovation",
       "label": "分布式创新",
@@ -2640,6 +2673,17 @@
       "type": "person",
       "route": "people/lawrence-wong",
       "summary": "黄循财是新加坡第四任总理兼财政部长，2024 年 5 月就任。节目多期借他讲新加坡的对外站位、国家身份、国家信用和执政安排。",
+      "status": null,
+      "degree": 9
+    },
+    {
+      "id": "theme:family-succession-and-governance",
+      "key": "family-succession-and-governance",
+      "label": "家族企业继承与治理断裂",
+      "fullLabel": "家族企业继承与治理断裂",
+      "type": "theme",
+      "route": "themes/family-succession-and-governance",
+      "summary": "创始人家族、接班方式和旧利益安排，把企业从经营问题推成治理问题。",
       "status": null,
       "degree": 9
     },
@@ -2750,17 +2794,6 @@
       "type": "model",
       "route": "models/attention-commerce-loop",
       "summary": "注意力商业闭环解释内容如何先制造注意力，再把注意力结算为品牌、交易或平台收益。",
-      "status": null,
-      "degree": 9
-    },
-    {
-      "id": "model:asset-preservation-architecture",
-      "key": "asset-preservation-architecture",
-      "label": "资产保全架构",
-      "fullLabel": "资产保全架构",
-      "type": "model",
-      "route": "models/asset-preservation-architecture",
-      "summary": "资产保全架构强调财富安全取决于来源、法域、时间前置和退出节奏的组合。",
       "status": null,
       "degree": 9
     },
@@ -3084,17 +3117,6 @@
       "degree": 8
     },
     {
-      "id": "theme:big-government-and-incentive-reversal",
-      "key": "big-government-and-incentive-reversal",
-      "label": "大政府与激励反转",
-      "fullLabel": "大政府与激励反转",
-      "type": "theme",
-      "route": "themes/big-government-and-incentive-reversal",
-      "summary": "大政府失去高速增长的红利后，向前看的发展激励慢慢转成向后看的收缩和回补。",
-      "status": null,
-      "degree": 8
-    },
-    {
       "id": "concept:probabilistic-safety",
       "key": "probabilistic-safety",
       "label": "概率型安全",
@@ -3172,13 +3194,13 @@
       "degree": 8
     },
     {
-      "id": "theme:family-succession-and-governance",
-      "key": "family-succession-and-governance",
-      "label": "家族企业继承与治理断裂",
-      "fullLabel": "家族企业继承与治理断裂",
+      "id": "theme:trust-and-asset-preservation",
+      "key": "trust-and-asset-preservation",
+      "label": "家族信托与资产保全",
+      "fullLabel": "家族信托与资产保全",
       "type": "theme",
-      "route": "themes/family-succession-and-governance",
-      "summary": "创始人家族、接班方式和旧利益安排，把企业从经营问题推成治理问题。",
+      "route": "themes/trust-and-asset-preservation",
+      "summary": "信托、离岸架构、上市和退出要提前搭好，钱的来源要干净，财富才可能穿过周期。",
       "status": null,
       "degree": 8
     },
@@ -3700,6 +3722,17 @@
       "degree": 8
     },
     {
+      "id": "model:kpi-fraud-equilibrium",
+      "key": "kpi-fraud-equilibrium",
+      "label": "KPI造假均衡",
+      "fullLabel": "KPI造假均衡",
+      "type": "model",
+      "route": "models/kpi-fraud-equilibrium",
+      "summary": "达标的好处高于说实话，造假的代价低于合规，同行又都在做，整个系统就会奖励看起来达标的人。",
+      "status": null,
+      "degree": 8
+    },
+    {
       "id": "live:LIVE054",
       "key": "LIVE054",
       "label": "LIVE054",
@@ -3799,6 +3832,17 @@
       "degree": 7
     },
     {
+      "id": "theme:charity-and-moral-capital",
+      "key": "charity-and-moral-capital",
+      "label": "公益、善意与商业失灵",
+      "fullLabel": "公益、善意与商业失灵",
+      "type": "theme",
+      "route": "themes/charity-and-moral-capital",
+      "summary": "做公益攒下的信任怎样在难处兑现，又怎样被挪去背书。公募慈善的钱，为什么到不了具体的人手里。",
+      "status": null,
+      "degree": 7
+    },
+    {
       "id": "concept:compliance-cost-gap",
       "key": "compliance-cost-gap",
       "label": "合规成本落差",
@@ -3806,17 +3850,6 @@
       "type": "concept",
       "route": "concepts/compliance-cost-gap",
       "summary": "不同制度路径让同一市场里的生产者承担完全不同的时间、资金和不确定性成本。",
-      "status": null,
-      "degree": 7
-    },
-    {
-      "id": "theme:trust-and-asset-preservation",
-      "key": "trust-and-asset-preservation",
-      "label": "家族信托与资产保全",
-      "fullLabel": "家族信托与资产保全",
-      "type": "theme",
-      "route": "themes/trust-and-asset-preservation",
-      "summary": "信托、离岸架构、上市和退出要提前搭好，钱的来源要干净，财富才可能穿过周期。",
       "status": null,
       "degree": 7
     },
@@ -4283,17 +4316,6 @@
       "degree": 7
     },
     {
-      "id": "model:kpi-fraud-equilibrium",
-      "key": "kpi-fraud-equilibrium",
-      "label": "KPI造假均衡",
-      "fullLabel": "KPI造假均衡",
-      "type": "model",
-      "route": "models/kpi-fraud-equilibrium",
-      "summary": "达标的好处高于说实话，造假的代价低于合规，同行又都在做，整个系统就会奖励看起来达标的人。",
-      "status": null,
-      "degree": 7
-    },
-    {
       "id": "model:property-defined-rule-domain",
       "key": "property-defined-rule-domain",
       "label": "产权定规则",
@@ -4356,17 +4378,6 @@
       "type": "concept",
       "route": "concepts/truth-indifferent-rhetoric",
       "summary": "说话的人不在乎真假，只在乎能不能打动人、站好队、带起情绪。",
-      "status": null,
-      "degree": 6
-    },
-    {
-      "id": "theme:charity-and-moral-capital",
-      "key": "charity-and-moral-capital",
-      "label": "公益、善意与商业失灵",
-      "fullLabel": "公益、善意与商业失灵",
-      "type": "theme",
-      "route": "themes/charity-and-moral-capital",
-      "summary": "做公益攒下的信任怎样在难处兑现，又怎样被挪去背书。公募慈善的钱，为什么到不了具体的人手里。",
       "status": null,
       "degree": 6
     },
@@ -4987,6 +4998,17 @@
       "degree": 5
     },
     {
+      "id": "concept:signal-price-distortion",
+      "key": "signal-price-distortion",
+      "label": "价格信号扭曲",
+      "fullLabel": "价格信号扭曲",
+      "type": "concept",
+      "route": "concepts/signal-price-distortion",
+      "summary": "价格本应用来传递供需信息，若被流量、叙事或行政力量改写，就会误导生产和消费。",
+      "status": null,
+      "degree": 5
+    },
+    {
       "id": "concept:giant-infant-rights-defense",
       "key": "giant-infant-rights-defense",
       "label": "巨婴式维权",
@@ -5049,6 +5071,17 @@
       "type": "concept",
       "route": "concepts/identity-premium",
       "summary": "商品价格里超出功能的那一截，买的是让别人看出自己属于哪一类人，这一截随着撑它的阶层一起涨落。",
+      "status": null,
+      "degree": 5
+    },
+    {
+      "id": "concept:market-discipline-failure",
+      "key": "market-discipline-failure",
+      "label": "市场惩戒失效",
+      "fullLabel": "市场惩戒失效",
+      "type": "concept",
+      "route": "concepts/market-discipline-failure",
+      "summary": "市场惩戒失效指规则被明显挑战后，法律、监管、审计和价格反应都没有让违规者付出足够代价。",
       "status": null,
       "degree": 5
     },
@@ -5603,17 +5636,6 @@
       "degree": 4
     },
     {
-      "id": "concept:signal-price-distortion",
-      "key": "signal-price-distortion",
-      "label": "价格信号扭曲",
-      "fullLabel": "价格信号扭曲",
-      "type": "concept",
-      "route": "concepts/signal-price-distortion",
-      "summary": "价格本应用来传递供需信息，若被流量、叙事或行政力量改写，就会误导生产和消费。",
-      "status": null,
-      "degree": 4
-    },
-    {
       "id": "person:elon-musk",
       "key": "elon-musk",
       "label": "马斯克",
@@ -5720,17 +5742,6 @@
       "type": "concept",
       "route": "concepts/time-window-reading",
       "summary": "同一个动作放在不同年份，意思完全不同。评价一个人的选择，先看它发生在哪个时间窗口，别拿后来的结果倒推动机。",
-      "status": null,
-      "degree": 4
-    },
-    {
-      "id": "concept:market-discipline-failure",
-      "key": "market-discipline-failure",
-      "label": "市场惩戒失效",
-      "fullLabel": "市场惩戒失效",
-      "type": "concept",
-      "route": "concepts/market-discipline-failure",
-      "summary": "市场惩戒失效指规则被明显挑战后，法律、监管、审计和价格反应都没有让违规者付出足够代价。",
       "status": null,
       "degree": 4
     },
@@ -6593,6 +6604,17 @@
       "degree": 3
     },
     {
+      "id": "concept:malevolence-self-fulfilling",
+      "key": "malevolence-self-fulfilling",
+      "label": "性恶预设的自我实现",
+      "fullLabel": "性恶预设的自我实现",
+      "type": "concept",
+      "route": "concepts/malevolence-self-fulfilling",
+      "summary": "当一个社会集体假定人性本恶并据此层层设防，这种防备本身会催生出它所恐惧的不信任，把假设变成现实。",
+      "status": null,
+      "degree": 3
+    },
+    {
       "id": "concept:academic-shell-game",
       "key": "academic-shell-game",
       "label": "学术空壳化",
@@ -6985,6 +7007,17 @@
       "type": "model",
       "route": "models/symbol-ascension",
       "summary": "不在比价体系里争第一。先划界限，再筛人，最后把自己做成不能议价、也不能调侃的符号。",
+      "status": null,
+      "degree": 2
+    },
+    {
+      "id": "concept:wage-consumption-loop",
+      "key": "wage-consumption-loop",
+      "label": "工资消费循环",
+      "fullLabel": "工资消费循环",
+      "type": "concept",
+      "route": "concepts/wage-consumption-loop",
+      "summary": "工人的工资同时是企业的成本和市场的购买力，收入涨上去，买东西的人才多起来。",
       "status": null,
       "degree": 2
     },
@@ -7616,17 +7649,6 @@
       "degree": 2
     },
     {
-      "id": "concept:malevolence-self-fulfilling",
-      "key": "malevolence-self-fulfilling",
-      "label": "性恶预设的自我实现",
-      "fullLabel": "性恶预设的自我实现",
-      "type": "concept",
-      "route": "concepts/malevolence-self-fulfilling",
-      "summary": "当一个社会集体假定人性本恶并据此层层设防，这种防备本身会催生出它所恐惧的不信任，把假设变成现实。",
-      "status": null,
-      "degree": 2
-    },
-    {
       "id": "concept:false-premise-rigor",
       "key": "false-premise-rigor",
       "label": "虚假前提的严谨偏差",
@@ -8063,17 +8085,6 @@
       "type": "person",
       "route": "people/mattias-grafstrom",
       "summary": "格拉夫斯特伦是瑞典籍足球行政官员，2024 年 5 月起任国际足联秘书长。EP146 讲他 2026 年 5 月和温格来华，第一站去中国足协，三天后央视官宣拿下四届世界杯转播权。",
-      "status": null,
-      "degree": 1
-    },
-    {
-      "id": "concept:wage-consumption-loop",
-      "key": "wage-consumption-loop",
-      "label": "工资消费循环",
-      "fullLabel": "工资消费循环",
-      "type": "concept",
-      "route": "concepts/wage-consumption-loop",
-      "summary": "工人的工资同时是企业的成本和市场的购买力，收入涨上去，买东西的人才多起来。",
       "status": null,
       "degree": 1
     },
@@ -25698,6 +25709,91 @@
     {
       "source": "live:LIVE067",
       "target": "theme:ai-bubble-and-compute-demand",
+      "kind": "live-theme"
+    },
+    {
+      "source": "live:LIVE068",
+      "target": "episode:EP152",
+      "kind": "live-episode"
+    },
+    {
+      "source": "live:LIVE068",
+      "target": "episode:EP204",
+      "kind": "live-episode"
+    },
+    {
+      "source": "live:LIVE068",
+      "target": "concept:market-discipline-failure",
+      "kind": "live-concept"
+    },
+    {
+      "source": "live:LIVE068",
+      "target": "concept:organizational-silence",
+      "kind": "live-concept"
+    },
+    {
+      "source": "live:LIVE068",
+      "target": "concept:signal-price-distortion",
+      "kind": "live-concept"
+    },
+    {
+      "source": "live:LIVE068",
+      "target": "concept:wage-consumption-loop",
+      "kind": "live-concept"
+    },
+    {
+      "source": "live:LIVE068",
+      "target": "concept:liability-firewall",
+      "kind": "live-concept"
+    },
+    {
+      "source": "live:LIVE068",
+      "target": "concept:malevolence-self-fulfilling",
+      "kind": "live-concept"
+    },
+    {
+      "source": "live:LIVE068",
+      "target": "model:kpi-fraud-equilibrium",
+      "kind": "live-model"
+    },
+    {
+      "source": "live:LIVE068",
+      "target": "model:principal-agent",
+      "kind": "live-model"
+    },
+    {
+      "source": "live:LIVE068",
+      "target": "model:asset-preservation-architecture",
+      "kind": "live-model"
+    },
+    {
+      "source": "live:LIVE068",
+      "target": "theme:rule-of-law-boundaries-and-social-trust",
+      "kind": "live-theme"
+    },
+    {
+      "source": "live:LIVE068",
+      "target": "theme:big-government-and-incentive-reversal",
+      "kind": "live-theme"
+    },
+    {
+      "source": "live:LIVE068",
+      "target": "theme:trust-and-asset-preservation",
+      "kind": "live-theme"
+    },
+    {
+      "source": "live:LIVE068",
+      "target": "theme:family-succession-and-governance",
+      "kind": "live-theme"
+    },
+    {
+      "source": "live:LIVE068",
+      "target": "theme:great-power-competition-and-strategic-time",
+      "kind": "live-theme"
+    },
+    {
+      "source": "live:LIVE068",
+      "target": "theme:charity-and-moral-capital",
       "kind": "live-theme"
     },
     {
