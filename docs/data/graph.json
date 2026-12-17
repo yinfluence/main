@@ -2,14 +2,14 @@
   "meta": {
     "title": "颖响力知识图谱",
     "subtitle": "节目、概念、模型、人物、主题之间的可视化连接网络",
-    "nodeCount": 835,
-    "linkCount": 3323,
+    "nodeCount": 836,
+    "linkCount": 3326,
     "typeCounts": {
       "model": 87,
       "concept": 272,
       "live": 68,
       "theme": 92,
-      "episode": 251,
+      "episode": 252,
       "person": 65
     }
   },
@@ -23,7 +23,7 @@
       "route": "models/risk-transfer-chain",
       "summary": "风险很少当场爆掉，多半先在银行、企业、票据、供应链和普通人之间转手、延后，一层层往下沉。",
       "status": null,
-      "degree": 65
+      "degree": 66
     },
     {
       "id": "concept:hidden-debt",
@@ -169,6 +169,17 @@
       "degree": 30
     },
     {
+      "id": "concept:cost-shifting",
+      "key": "cost-shifting",
+      "label": "成本外移",
+      "fullLabel": "成本外移",
+      "type": "concept",
+      "route": "concepts/cost-shifting",
+      "summary": "强势一方把本该自己付的成本，借价格、合同、规则或时间推给没得选的人。",
+      "status": null,
+      "degree": 29
+    },
+    {
       "id": "theme:great-power-competition-and-strategic-time",
       "key": "great-power-competition-and-strategic-time",
       "label": "大国竞争与战略时间",
@@ -189,17 +200,6 @@
       "summary": "躺平不是对抗体系，是一套更高级的非协作体系。",
       "status": "curated",
       "degree": 29
-    },
-    {
-      "id": "concept:cost-shifting",
-      "key": "cost-shifting",
-      "label": "成本外移",
-      "fullLabel": "成本外移",
-      "type": "concept",
-      "route": "concepts/cost-shifting",
-      "summary": "强势一方把本该自己付的成本，借价格、合同、规则或时间推给没得选的人。",
-      "status": null,
-      "degree": 28
     },
     {
       "id": "theme:local-fiscal-stress-and-hidden-debt",
@@ -1874,6 +1874,17 @@
       "degree": 12
     },
     {
+      "id": "concept:liability-firewall",
+      "key": "liability-firewall",
+      "label": "责任隔离墙",
+      "fullLabel": "责任隔离墙",
+      "type": "concept",
+      "route": "concepts/liability-firewall",
+      "summary": "主导一门生意的一方不持股、不担保、不当协议主体，债务、对赌和经营风险都落在合作方名下，自己片叶不沾身。",
+      "status": null,
+      "degree": 12
+    },
+    {
       "id": "concept:long-termism",
       "key": "long-termism",
       "label": "长期主义",
@@ -2167,17 +2178,6 @@
       "type": "model",
       "route": "models/stability-over-growth-trap",
       "summary": "当系统把稳定当作增长的替代品，短期秩序会被保住，长期造血、流动和创新却会被压低。",
-      "status": null,
-      "degree": 11
-    },
-    {
-      "id": "concept:liability-firewall",
-      "key": "liability-firewall",
-      "label": "责任隔离墙",
-      "fullLabel": "责任隔离墙",
-      "type": "concept",
-      "route": "concepts/liability-firewall",
-      "summary": "主导一门生意的一方不持股、不担保、不当协议主体，债务、对赌和经营风险都落在合作方名下，自己片叶不沾身。",
       "status": null,
       "degree": 11
     },
@@ -6820,6 +6820,17 @@
       "type": "episode",
       "route": "episodes/EP085",
       "summary": "新加坡遣返了一位杭州女网红。她连发两条视频，说审查用英语听不懂，隔离区条件差，吃住被区别对待，走时还被收了安保费。新加坡移民局回应说面谈用的是华语，也不向被拒旅客收任何费用。免签只是两国之间的优待，入境与否由对方海关决定。人在别国却要公民待遇，这种巨婴心态闹多了，对方收紧的是所有人的免签。俄罗斯那边黑警和奇葩规定很少上新闻，直到贝加尔湖冰面沉车，七名中国游客和司机遇难。去新加坡日本出一点事就放大，去交战国却被说成为国旅游。真要选，新加坡、日本这类更文明的国家更安全。",
+      "status": "curated",
+      "degree": 3
+    },
+    {
+      "id": "episode:EP252",
+      "key": "EP252",
+      "label": "EP252",
+      "fullLabel": "EP252 · 华删派洗白黑衣人？撕正派遮羞布，逼全江湖一起比烂！",
+      "type": "episode",
+      "route": "episodes/EP252",
+      "summary": "12 月 2 日华为在东莞给鸿蒙团队发奖，6 万多名正式员工获嘉奖之外，9356 名研发 OD 人员也拿到两个月工资的特别激励。OD 的合同签在外包公司，派活、考核、培训和去留却都由华为说了算。干活时随叫随到，出了事责任算在外包公司头上。劳务派遣有一条不超过用工总量一成的线，这回公开受奖的 OD 已占一成三。把名单摆上台面是在试探底线，没人出声，更多正式岗位会换成 OD，守规矩的企业用工成本更高，整个行业被逼着比谁更没底线。",
       "status": "curated",
       "degree": 3
     },
@@ -18280,6 +18291,21 @@
       "source": "episode:EP251",
       "target": "theme:small-state-balancing",
       "kind": "episode-theme"
+    },
+    {
+      "source": "episode:EP252",
+      "target": "concept:liability-firewall",
+      "kind": "episode-concept"
+    },
+    {
+      "source": "episode:EP252",
+      "target": "concept:cost-shifting",
+      "kind": "episode-concept"
+    },
+    {
+      "source": "episode:EP252",
+      "target": "model:risk-transfer-chain",
+      "kind": "episode-model"
     },
     {
       "source": "live:LIVE001",
