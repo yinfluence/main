@@ -1,0 +1,67 @@
+{
+  "id": "temasek",
+  "name": "淡马锡",
+  "kind": "organization",
+  "asOf": "2026-12-19",
+  "sources": [
+    {
+      "title": "Temasek Holdings（英文维基百科）",
+      "url": "https://en.wikipedia.org/wiki/Temasek_Holdings",
+      "note": "核对淡马锡是新加坡政府所有的投资公司、新加坡航空的最大股东、首席执行官为迪兰（Dilhan Pillay Sandrasegara）。"
+    },
+    {
+      "title": "Temasek backs Singapore Airlines' Air India investment（SCMP）",
+      "url": "https://www.scmp.com/news/asia/southeast-asia/article/3365702/temasek-backs-singapore-airlines-air-india-investment-amid-growing-scrutiny",
+      "note": "核对淡马锡公开表态支持新航投资印度航空，称印航转型是多年的过程，未承诺追加资本。"
+    }
+  ],
+  "summary": "淡马锡是新加坡政府所有的投资公司，新加坡航空的最大股东。EP253 拿网上说它的印度裔高层带偏新航投资的传言，讲族裔归因为什么站不住。",
+  "description": "淡马锡成立于 1974 年，由新加坡财政部全资拥有，持有新航、新加坡电信、星展银行等公司的股份，也在海外大量投资。它是新加坡航空的最大股东。首席执行官迪兰是新加坡公民，祖上来自斯里兰卡。新航投资印度航空连年亏损之后，淡马锡公开表态支持这笔投资，说印航转型要好几年，但没有承诺出钱。\n\n在节目语境里，淡马锡是网上族裔传言的靶子，节目用它的人事和投票流程反驳这套说法。",
+  "positionNotes": [
+    "淡马锡以股东身份影响新航，但新航的具体投资由新航董事会和管理层决定。",
+    "按节目的说法，淡马锡自己的投资要经过委员会投票，首席投资官一个人定不了。"
+  ],
+  "programAssociations": [
+    {
+      "title": "族裔传言与投票流程",
+      "episodes": [
+        "EP253"
+      ],
+      "note": "EP253 驳网上把新航巨亏归到淡马锡印度裔高层身上的说法。首席执行官迪兰祖上是斯里兰卡人，首席投资官罗希特确实生在印度，可投资要过委员会投票，淡马锡也不替新航拍板。节目由此认为族裔传言对不上决策流程，新航投印度是商业上的选择。"
+    }
+  ],
+  "exposureNotes": [
+    "新航持续分担印航亏损，淡马锡作为最大股东在新加坡国会和舆论里被追问会不会出钱托底。"
+  ],
+  "signalNotes": [
+    "看到某笔国企或主权基金的投资亏了钱、网上随即翻出经手人的族裔，这多半是把流程问题换成了身份问题。",
+    "淡马锡对旗下公司的投资只表态支持、不承诺出钱，说明它在股东和经营者之间留着距离。",
+    "新加坡反对党议员质疑淡马锡资金托底印航时，讨论的是主权财富该不该为单个公司的海外押注兜底。"
+  ],
+  "extensionNotes": [
+    {
+      "title": "新加坡航空",
+      "note": "淡马锡是它的最大股东，印度那笔投资就是新航做的。"
+    },
+    {
+      "title": "印加坡",
+      "note": "淡马锡高层的族裔被拿来做文章，跟印加坡这个梗是同一套说法。"
+    }
+  ],
+  "aliases": [
+    "淡马锡控股",
+    "Temasek"
+  ],
+  "relatedKeywords": [
+    "singapore-airlines",
+    "air-india",
+    "singapore",
+    "yin-jia-po"
+  ],
+  "episodes": [
+    {
+      "id": "EP253",
+      "note": "网上把新航巨亏算到淡马锡印度裔高层头上，节目用人事和投票流程逐条反驳。"
+    }
+  ]
+}

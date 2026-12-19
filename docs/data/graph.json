@@ -2,14 +2,14 @@
   "meta": {
     "title": "颖响力知识图谱",
     "subtitle": "节目、概念、模型、人物、主题之间的可视化连接网络",
-    "nodeCount": 836,
-    "linkCount": 3326,
+    "nodeCount": 838,
+    "linkCount": 3330,
     "typeCounts": {
       "model": 87,
-      "concept": 272,
+      "concept": 273,
       "live": 68,
       "theme": 92,
-      "episode": 252,
+      "episode": 253,
       "person": 65
     }
   },
@@ -81,6 +81,17 @@
       "degree": 34
     },
     {
+      "id": "theme:singapore-and-small-state-survival",
+      "key": "singapore-and-small-state-survival",
+      "label": "新加坡与小国生存术",
+      "fullLabel": "新加坡与小国生存术",
+      "type": "theme",
+      "route": "themes/singapore-and-small-state-survival",
+      "summary": "讨论新加坡如何把规则、海峡、人才和谨慎外交组合成一套小国长期生存方法。",
+      "status": null,
+      "degree": 33
+    },
+    {
       "id": "live:LIVE037",
       "key": "LIVE037",
       "label": "LIVE037",
@@ -90,17 +101,6 @@
       "summary": "据说上海浦东有个机构，专门把跑到境外的人民币收回来。",
       "status": "published",
       "degree": 33
-    },
-    {
-      "id": "theme:singapore-and-small-state-survival",
-      "key": "singapore-and-small-state-survival",
-      "label": "新加坡与小国生存术",
-      "fullLabel": "新加坡与小国生存术",
-      "type": "theme",
-      "route": "themes/singapore-and-small-state-survival",
-      "summary": "讨论新加坡如何把规则、海峡、人才和谨慎外交组合成一套小国长期生存方法。",
-      "status": null,
-      "degree": 32
     },
     {
       "id": "theme:narrative-speculation-and-retail-traps",
@@ -1654,6 +1654,17 @@
       "degree": 13
     },
     {
+      "id": "concept:long-termism",
+      "key": "long-termism",
+      "label": "长期主义",
+      "fullLabel": "长期主义",
+      "type": "concept",
+      "route": "concepts/long-termism",
+      "summary": "以几十年甚至百年为尺度做决策，前期为长远格局多花成本、多做规划，而不是被短期利益和政绩驱动。",
+      "status": null,
+      "degree": 13
+    },
+    {
       "id": "episode:EP078",
       "key": "EP078",
       "label": "EP078",
@@ -1881,17 +1892,6 @@
       "type": "concept",
       "route": "concepts/liability-firewall",
       "summary": "主导一门生意的一方不持股、不担保、不当协议主体，债务、对赌和经营风险都落在合作方名下，自己片叶不沾身。",
-      "status": null,
-      "degree": 12
-    },
-    {
-      "id": "concept:long-termism",
-      "key": "long-termism",
-      "label": "长期主义",
-      "fullLabel": "长期主义",
-      "type": "concept",
-      "route": "concepts/long-termism",
-      "summary": "以几十年甚至百年为尺度做决策，前期为长远格局多花成本、多做规划，而不是被短期利益和政绩驱动。",
       "status": null,
       "degree": 12
     },
@@ -6076,6 +6076,17 @@
       "degree": 4
     },
     {
+      "id": "episode:EP253",
+      "key": "EP253",
+      "label": "EP253",
+      "fullLabel": "EP253 · 新加坡航空投资印度巨亏30亿，全怪淡马锡印度裔高层？印家坡鬼故事还是顶级战略布局？",
+      "type": "episode",
+      "route": "episodes/EP253",
+      "summary": "新加坡航空持有印度航空 25.1% 的股份，印航连年巨亏，新航跟着分担，网上又传是淡马锡的印度裔高层在背后推动。新航几十年投外国航司几乎没赚过钱，维珍大西洋、新西兰航空和两家澳洲航司都是亏本离场，可它越亏越投。新航没有一条国内航线，客流全靠国际和中转，只守樟宜一个枢纽，增长迟早到头。入股外国航司换来的是航权、机场时刻和当地客流，收益记在新航自己的主干航线上。主业一年赚二三十亿新元，这笔亏损扛得住。族裔传言也对不上淡马锡的人事和投票流程。",
+      "status": "curated",
+      "degree": 4
+    },
+    {
       "id": "theme:safety-vs-comfort",
       "key": "safety-vs-comfort",
       "label": "安全性与舒适性叙事转移",
@@ -7693,6 +7704,17 @@
       "degree": 2
     },
     {
+      "id": "concept:world-as-hinterland",
+      "key": "world-as-hinterland",
+      "label": "以世界为腹地",
+      "fullLabel": "以世界为腹地",
+      "type": "concept",
+      "route": "concepts/world-as-hinterland",
+      "summary": "国土小又没纵深的国家，把港口、航线和金融网络接上全世界，让别国的生意和利益都压在自己身上，靠别人离不开它来换安全。",
+      "status": null,
+      "degree": 2
+    },
+    {
       "id": "concept:language-toolification",
       "key": "language-toolification",
       "label": "语言工具化",
@@ -8639,6 +8661,17 @@
       "degree": 1
     },
     {
+      "id": "concept:entry-ticket-investment",
+      "key": "entry-ticket-investment",
+      "label": "入场券式投资",
+      "fullLabel": "入场券式投资",
+      "type": "concept",
+      "route": "concepts/entry-ticket-investment",
+      "summary": "投资一家公司，图的是借股东身份拿到自己进不去的市场位置，比如航权、机场时刻、当地客流和渠道。",
+      "status": null,
+      "degree": 1
+    },
+    {
       "id": "concept:retail-platform-risk",
       "key": "retail-platform-risk",
       "label": "散户平台风险",
@@ -8932,17 +8965,6 @@
       "type": "concept",
       "route": "concepts/legalistic-power-concentration",
       "summary": "掌权者不靠政变，保留选举和议会的外壳，借修法和合法程序一步步把实权收到自己手里。",
-      "status": null,
-      "degree": 1
-    },
-    {
-      "id": "concept:world-as-hinterland",
-      "key": "world-as-hinterland",
-      "label": "以世界为腹地",
-      "fullLabel": "以世界为腹地",
-      "type": "concept",
-      "route": "concepts/world-as-hinterland",
-      "summary": "国土小又没纵深的国家，把港口、航线和金融网络接上全世界，让别国的生意和利益都压在自己身上，靠别人离不开它来换安全。",
       "status": null,
       "degree": 1
     },
@@ -18306,6 +18328,26 @@
       "source": "episode:EP252",
       "target": "model:risk-transfer-chain",
       "kind": "episode-model"
+    },
+    {
+      "source": "episode:EP253",
+      "target": "concept:entry-ticket-investment",
+      "kind": "episode-concept"
+    },
+    {
+      "source": "episode:EP253",
+      "target": "concept:world-as-hinterland",
+      "kind": "episode-concept"
+    },
+    {
+      "source": "episode:EP253",
+      "target": "concept:long-termism",
+      "kind": "episode-concept"
+    },
+    {
+      "source": "episode:EP253",
+      "target": "theme:singapore-and-small-state-survival",
+      "kind": "episode-theme"
     },
     {
       "source": "live:LIVE001",
