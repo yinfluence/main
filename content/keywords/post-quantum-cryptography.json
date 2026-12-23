@@ -1,0 +1,69 @@
+{
+  "id": "post-quantum-cryptography",
+  "name": "后量子密码",
+  "kind": "product",
+  "asOf": "2026-12-23",
+  "sources": [
+    {
+      "title": "What Is Post-Quantum Cryptography?（NIST）",
+      "url": "https://www.nist.gov/cybersecurity-and-privacy/what-post-quantum-cryptography",
+      "note": "核对后量子密码是能抵御量子计算机破解的加密算法，NIST 在 2024 年发布了首批三项标准。"
+    },
+    {
+      "title": "Frequently Asked Questions about Post-Quantum Cryptography（NIST NCCoE）",
+      "url": "https://pages.nist.gov/nccoe-migration-post-quantum-cryptography/FAQ/",
+      "note": "核对先截存、后破解的风险，以及在大型量子计算机出现之前就要迁移的理由。"
+    },
+    {
+      "title": "The quantum alarm: what changed this week and what comes next（ForkLog）",
+      "url": "https://forklog.com/hub/en/quantum/the-quantum-alarm-what-changed-this-week-and-what-comes-next/",
+      "note": "核对 2026 年 12 月初美国机构和多家科技公司联合呼吁加快迁移后量子密码，同时说明近期进展还不构成立即的大范围威胁。"
+    }
+  ],
+  "summary": "后量子密码是能扛住量子计算机破解的新一代加密算法。EP254 拿美国呼吁加快迁移之后比特币大跌，讲安全在被攻破之前就先被重新定价。",
+  "description": "今天网银、支付和数字资产用的公钥加密，靠的是普通计算机很难算出来的数学难题。足够强的量子计算机能把其中一部分难题算开，所以要提前换成量子计算机也算不动的新算法，这就是后量子密码。美国国家标准与技术研究院 2024 年发布了首批三项标准。\n\n2026 年 12 月初，美国相关机构和多家科技公司联合呼吁加快迁移，同时说明眼下的进展还不构成立即的大范围威胁。比特币随后大跌，市场把两件事连在一起读。",
+  "objectRole": "它是整个数字世界要换的那把新锁。银行、政府和交易所的系统都得逐个改，改的过程本身就是一大笔持续的开支。",
+  "programAssociations": [
+    {
+      "title": "还没被攻破，先被重新定价",
+      "episodes": [
+        "EP254"
+      ],
+      "note": "EP254 讲美国安全部门呼吁迁移后量子密码，比特币随即大跌。到现在没人能用量子计算机破解比特币，市场怕的是 AI 加速密码学研究，以及今天截下的加密数据将来被慢慢破解，所以机构不敢等，必须提前换锁。"
+    }
+  ],
+  "consequenceNotes": [
+    "加密数据今天被截存，将来照样可能被破解，需要长期保密的机构现在就得动手迁移。",
+    "比特币这类靠密码安全撑起价值的资产，升级要多方同意，迁移越慢，市场越紧张。"
+  ],
+  "signalNotes": [
+    "官方机构发出加快迁移的呼吁时，加密资产价格常常跟着波动，跌的是信心，不一定是技术真被攻破了。",
+    "企业开始盘点自己用了哪些加密算法，往往是迁移工程要开始的信号，后面跟着的是长期的改造预算。"
+  ],
+  "extensionNotes": [
+    {
+      "title": "比特币",
+      "note": "价值根基是密码安全，最容易被量子担忧牵动。"
+    },
+    {
+      "title": "网络攻击",
+      "note": "量子风险叠加 AI 攻击，防守一方要换的锁越来越多。"
+    }
+  ],
+  "aliases": [
+    "抗量子密码",
+    "后量子加密",
+    "PQC",
+    "post-quantum cryptography"
+  ],
+  "relatedKeywords": [
+    "bitcoin",
+    "cyberattack"
+  ],
+  "episodes": [
+    {
+      "id": "EP254",
+      "note": "美国呼吁加快迁移后量子密码，比特币随即大跌，密码还没被攻破，安全已经先被重新定价。"
+    }
+  ]
+}

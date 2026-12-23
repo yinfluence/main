@@ -1,0 +1,71 @@
+{
+  "id": "cyberattack",
+  "name": "网络攻击",
+  "kind": "mechanism",
+  "asOf": "2026-12-23",
+  "sources": [
+    {
+      "title": "Advisory on Recent Uptick in Reported Cyber Incidents（新加坡网络安全局 AD-2026-017）",
+      "url": "https://www.csa.gov.sg/alerts-and-advisories/advisories/ad-2026-017/",
+      "note": "核对 2026 年 9 月以来新加坡每月上报的网络安全事件平均是 1 到 8 月月均的三倍。"
+    },
+    {
+      "title": "Opening Address by Minister Josephine Teo at AiSP's The Cybersecurity Awards and Gala Dinner on 11 December 2026（新加坡网络安全局）",
+      "url": "https://www.csa.gov.sg/news-events/speeches/opening-address-by-minister-josephine-teo-at-aisp-s-the-cybersecurity-awards-and-gala-dinner-on-11-december-2026/",
+      "note": "核对部长把这波攻击说成全球性的投机攻击浪潮，不是针对新加坡的行动。"
+    }
+  ],
+  "summary": "网络攻击指通过网络侵入、破坏或勒索别人的系统和数据。EP254 拿东亚东南亚 30 天 7 亿多次攻击，讲 AI 怎样把攻击变成低成本的流水线。",
+  "description": "网络攻击的形式很多，常见的是钓鱼信息骗登录凭证、利用系统漏洞侵入、加密数据后勒索赎金。过去一次像样的攻击要一帮高手，找漏洞、写代码、做钓鱼工具各要专人。AI 工具普及以后，一个技术一般的人也能批量做这些事。\n\n2026 年秋天起新加坡的网络安全事件明显增多，9 月以来每月上报的数量是 1 到 8 月月均的三倍。新加坡网络安全局的看法是，这些事件多半来自第三方系统和暴露在外的基础设施里的常见漏洞，不是冲着新加坡来的统一行动。",
+  "mechanismNotes": [
+    "攻击者往漏洞多、又最怕停工的行业扎，图的是赎金，所以工厂比银行更容易被盯上。",
+    "服务器、账号、工具和动手的人分别由不同的人供应，攻击链跨好几个国家，打掉一段，其余照样运转。",
+    "防守一方要补上所有漏洞，进攻一方只要找到一个，攻守本来就不对等。"
+  ],
+  "programAssociations": [
+    {
+      "title": "AI 把攻击变成流水线",
+      "episodes": [
+        "EP254"
+      ],
+      "note": "EP254 从新加坡 30 天拦下 2200 万次攻击说起，讲 AI 把攻击的技术门槛和试错成本一起打下来，电诈那套人马可能转做 AI 攻击，开源模型又把底座交了出去。防守一方只能加钱升级，安全从锦上添花变成持续付费的刚需。"
+    }
+  ],
+  "signalNotes": [
+    "看到一个国家的攻击次数成倍上涨、官方又说不是针对它的，多半是一波撒网式的攻击，挑的是谁的漏洞没补。",
+    "工厂停产、机场和银行系统出故障的新闻扎堆出现时，背后常有勒索攻击，受害方多半不愿意公开。",
+    "安全公司发布攻击数据的同时推出新的防护服务，数据和生意之间的关系值得多看一眼。"
+  ],
+  "extensionNotes": [
+    {
+      "title": "开源模型",
+      "note": "攻击者拿开源底座微调出专用工具，门槛又低了一截。"
+    },
+    {
+      "title": "AI智能体",
+      "note": "企业用 AI 助理干活之后，骗过助理就能借它的权限进系统。"
+    },
+    {
+      "title": "新加坡",
+      "note": "2026 年秋天起事件数量翻到三倍，是这波全球攻击的一个样本。"
+    }
+  ],
+  "aliases": [
+    "网攻",
+    "网络安全攻击",
+    "勒索攻击",
+    "勒索软件"
+  ],
+  "relatedKeywords": [
+    "singapore",
+    "kaiyuan-moxing",
+    "ai-agent",
+    "post-quantum-cryptography"
+  ],
+  "episodes": [
+    {
+      "id": "EP254",
+      "note": "东亚东南亚 30 天被攻击 7 亿多次，AI 把攻击成本砍到底，攻击者挑最肯掏赎金的制造业下手。"
+    }
+  ]
+}

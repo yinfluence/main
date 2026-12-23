@@ -2,14 +2,14 @@
   "meta": {
     "title": "颖响力知识图谱",
     "subtitle": "节目、概念、模型、人物、主题之间的可视化连接网络",
-    "nodeCount": 838,
-    "linkCount": 3330,
+    "nodeCount": 840,
+    "linkCount": 3334,
     "typeCounts": {
       "model": 87,
-      "concept": 273,
+      "concept": 274,
       "live": 68,
       "theme": 92,
-      "episode": 253,
+      "episode": 254,
       "person": 65
     }
   },
@@ -1159,6 +1159,17 @@
       "degree": 16
     },
     {
+      "id": "theme:ai-bubble-and-compute-demand",
+      "key": "ai-bubble-and-compute-demand",
+      "label": "AI泡沫与算力需求制造",
+      "fullLabel": "AI泡沫与算力需求制造",
+      "type": "theme",
+      "route": "themes/ai-bubble-and-compute-demand",
+      "summary": "资本先把算力和工具铺开，再用补贴和热度把用量做出来，拿用量讲估值。",
+      "status": null,
+      "degree": 16
+    },
+    {
       "id": "episode:EP001",
       "key": "EP001",
       "label": "EP001",
@@ -1331,17 +1342,6 @@
       "type": "model",
       "route": "models/sanction-parallel-market",
       "summary": "制裁如果没有消灭需求，就会把交易推向更高风险、更高利润、更难监管的平行市场。",
-      "status": null,
-      "degree": 15
-    },
-    {
-      "id": "theme:ai-bubble-and-compute-demand",
-      "key": "ai-bubble-and-compute-demand",
-      "label": "AI泡沫与算力需求制造",
-      "fullLabel": "AI泡沫与算力需求制造",
-      "type": "theme",
-      "route": "themes/ai-bubble-and-compute-demand",
-      "summary": "资本先把算力和工具铺开，再用补贴和热度把用量做出来，拿用量讲估值。",
       "status": null,
       "degree": 15
     },
@@ -6087,6 +6087,28 @@
       "degree": 4
     },
     {
+      "id": "episode:EP254",
+      "key": "EP254",
+      "label": "EP254",
+      "fullLabel": "EP254 · 新加坡2200万次网络攻击下的万亿生意！AI公司成背后推手？30天7亿次网攻是电诈升级版！",
+      "type": "episode",
+      "route": "episodes/EP254",
+      "summary": "过去 30 天，东亚和东南亚被网络攻击 7 亿多次，新加坡一地就拦下 2200 万次。没有证据说哪家主流 AI 公司在故意放毒、组织勒索，可 AI 把攻击的成本砍到了底。技术平平的人借工具就能批量写钓鱼信息、找漏洞、谈赎金，搞电诈的人马换个行当就能接着干，开源模型又把底座直接交了出去。防守一方只能加钱升级，量子计算还悬在密码体系头上，比特币已经先跌了一轮。安全从锦上添花变成按月交钱的刚需，有人赚创新的钱，有人赚恐惧的钱。",
+      "status": "curated",
+      "degree": 4
+    },
+    {
+      "id": "concept:token-consumption-loop",
+      "key": "token-consumption-loop",
+      "label": "Token消耗闭环",
+      "fullLabel": "Token消耗闭环",
+      "type": "concept",
+      "route": "concepts/token-consumption-loop",
+      "summary": "平台把用户的试用和生成变成算力消耗，再把消耗量讲成增长和估值。",
+      "status": null,
+      "degree": 4
+    },
+    {
       "id": "theme:safety-vs-comfort",
       "key": "safety-vs-comfort",
       "label": "安全性与舒适性叙事转移",
@@ -6402,6 +6424,17 @@
       "type": "concept",
       "route": "concepts/clean-label-myth",
       "summary": "把某个高端品牌想象成完全无添加、绝对干净的净土，是消费者自己造出来的误区。再好的品牌，商品也两极分化。",
+      "status": null,
+      "degree": 3
+    },
+    {
+      "id": "concept:barrier-collapse",
+      "key": "barrier-collapse",
+      "label": "门槛塌陷",
+      "fullLabel": "门槛塌陷",
+      "type": "concept",
+      "route": "concepts/barrier-collapse",
+      "summary": "一个行业靠来收费的经验和硬成本，被工具打包成人人可用的功能。入行门槛归零，能比的只剩谁更能压价、谁更能熬。",
       "status": null,
       "degree": 3
     },
@@ -6843,17 +6876,6 @@
       "route": "episodes/EP252",
       "summary": "12 月 2 日华为在东莞给鸿蒙团队发奖，6 万多名正式员工获嘉奖之外，9356 名研发 OD 人员也拿到两个月工资的特别激励。OD 的合同签在外包公司，派活、考核、培训和去留却都由华为说了算。干活时随叫随到，出了事责任算在外包公司头上。劳务派遣有一条不超过用工总量一成的线，这回公开受奖的 OD 已占一成三。把名单摆上台面是在试探底线，没人出声，更多正式岗位会换成 OD，守规矩的企业用工成本更高，整个行业被逼着比谁更没底线。",
       "status": "curated",
-      "degree": 3
-    },
-    {
-      "id": "concept:token-consumption-loop",
-      "key": "token-consumption-loop",
-      "label": "Token消耗闭环",
-      "fullLabel": "Token消耗闭环",
-      "type": "concept",
-      "route": "concepts/token-consumption-loop",
-      "summary": "平台把用户的试用和生成变成算力消耗，再把消耗量讲成增长和估值。",
-      "status": null,
       "degree": 3
     },
     {
@@ -7315,17 +7337,6 @@
       "type": "concept",
       "route": "concepts/belle-epoque-ending",
       "summary": "一个地区几十年的和平繁荣走到头，大国争端、小国林立、民族问题和地下的钱叠在一起，冲突开始找出口。",
-      "status": null,
-      "degree": 2
-    },
-    {
-      "id": "concept:barrier-collapse",
-      "key": "barrier-collapse",
-      "label": "门槛塌陷",
-      "fullLabel": "门槛塌陷",
-      "type": "concept",
-      "route": "concepts/barrier-collapse",
-      "summary": "一个行业靠来收费的经验和硬成本，被工具打包成人人可用的功能。入行门槛归零，能比的只剩谁更能压价、谁更能熬。",
       "status": null,
       "degree": 2
     },
@@ -8316,6 +8327,17 @@
       "type": "concept",
       "route": "concepts/tech-for-good-veneer",
       "summary": "企业靠 AI 和自动化裁员降本，再把这件事说成科技向善、为了下一代，省下的工资进了公司口袋，被裁的人自己想办法。",
+      "status": null,
+      "degree": 1
+    },
+    {
+      "id": "concept:fear-business",
+      "key": "fear-business",
+      "label": "恐惧生意",
+      "fullLabel": "恐惧生意",
+      "type": "concept",
+      "route": "concepts/fear-business",
+      "summary": "把人对损失的害怕做成要一直续费的产品，危险每被提起一次，就多一个付钱的理由。",
       "status": null,
       "degree": 1
     },
@@ -18347,6 +18369,26 @@
     {
       "source": "episode:EP253",
       "target": "theme:singapore-and-small-state-survival",
+      "kind": "episode-theme"
+    },
+    {
+      "source": "episode:EP254",
+      "target": "concept:barrier-collapse",
+      "kind": "episode-concept"
+    },
+    {
+      "source": "episode:EP254",
+      "target": "concept:token-consumption-loop",
+      "kind": "episode-concept"
+    },
+    {
+      "source": "episode:EP254",
+      "target": "concept:fear-business",
+      "kind": "episode-concept"
+    },
+    {
+      "source": "episode:EP254",
+      "target": "theme:ai-bubble-and-compute-demand",
       "kind": "episode-theme"
     },
     {
