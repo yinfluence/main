@@ -1400,5 +1400,26 @@
       "platform": "youtube",
       "url": "https://www.youtube.com/watch?v=knTIkr_Uvv0"
     }
+  },
+  "EP255": {
+    "bilibili": {
+      "platform": "bilibili",
+      "url": "https://www.bilibili.com/video/BV1XdStzGExY/",
+      "access": "member"
+    },
+    "youtube": {
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=jexOjMOzViw"
+    }
+  },
+  "EP256": {
+    "bilibili": {
+      "platform": "bilibili",
+      "url": "https://www.bilibili.com/video/BV1k82jzSEW5/"
+    },
+    "youtube": {
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=qI4GG54GPNU"
+    }
   }
 }
