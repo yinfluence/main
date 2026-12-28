@@ -2,12 +2,12 @@
   "meta": {
     "title": "颖响力知识图谱",
     "subtitle": "节目、概念、模型、人物、主题之间的可视化连接网络",
-    "nodeCount": 843,
-    "linkCount": 3343,
+    "nodeCount": 846,
+    "linkCount": 3394,
     "typeCounts": {
       "model": 87,
       "concept": 275,
-      "live": 68,
+      "live": 71,
       "theme": 92,
       "episode": 256,
       "person": 65
@@ -34,7 +34,7 @@
       "route": "concepts/hidden-debt",
       "summary": "表外、体外和合作链条里的债务不在显性报表中充分呈现，却会在危机时重新压回主体。",
       "status": null,
-      "degree": 36
+      "degree": 37
     },
     {
       "id": "live:LIVE002",
@@ -169,6 +169,17 @@
       "degree": 30
     },
     {
+      "id": "theme:great-power-competition-and-strategic-time",
+      "key": "great-power-competition-and-strategic-time",
+      "label": "大国竞争与战略时间",
+      "fullLabel": "大国竞争与战略时间",
+      "type": "theme",
+      "route": "themes/great-power-competition-and-strategic-time",
+      "summary": "大国之间拼武器，也拼谁更能熬、谁先把成本降下来、谁抓住了时间窗口。",
+      "status": null,
+      "degree": 30
+    },
+    {
       "id": "live:LIVE033",
       "key": "LIVE033",
       "label": "LIVE033",
@@ -178,17 +189,6 @@
       "summary": "照这场的推演，一百个亿的项目掏二三十亿就能开工，剩下的钱从你买的那份理财里出。",
       "status": "curated",
       "degree": 30
-    },
-    {
-      "id": "theme:great-power-competition-and-strategic-time",
-      "key": "great-power-competition-and-strategic-time",
-      "label": "大国竞争与战略时间",
-      "fullLabel": "大国竞争与战略时间",
-      "type": "theme",
-      "route": "themes/great-power-competition-and-strategic-time",
-      "summary": "大国之间拼武器，也拼谁更能熬、谁先把成本降下来、谁抓住了时间窗口。",
-      "status": null,
-      "degree": 29
     },
     {
       "id": "live:LIVE003",
@@ -210,7 +210,18 @@
       "route": "themes/local-fiscal-stress-and-hidden-debt",
       "summary": "地方财政吃紧后，系统会通过更复杂的融资、资产包装和风险转移来维持运转。",
       "status": null,
-      "degree": 27
+      "degree": 28
+    },
+    {
+      "id": "episode:EP156",
+      "key": "EP156",
+      "label": "EP156",
+      "fullLabel": "EP156 · 老中产吸干财富，新中产锁定基本盘。香港不再是避风港？新加坡或成最大赢家？",
+      "type": "episode",
+      "route": "episodes/EP156",
+      "summary": "5月22日，八部门印发方案整治非法跨境券商。证监会同一天对富途、老虎、长桥立案，富途和老虎合计罚没约22亿。香港金管局当天发通函，银行要倒查可疑开户，新开户要声明钱不来自内地。6月初公布的837号令，又把居民个人、技术和人员出境纳入对外投资监管。这几件事指向同一批人，老中产和高净值人群放在境外的财富。两头跑的人得选边，要么留在国内受严管，要么走了别再回来。人和钱都在新加坡的，受影响最小。靠国家拨款和国企资金的新中产会顶上来，置换要走五到十年。",
+      "status": "curated",
+      "degree": 28
     },
     {
       "id": "model:leverage-backfire",
@@ -232,17 +243,6 @@
       "route": "models/narrative-instrumentalization",
       "summary": "叙事工具化模型解释叙事的主要功能从解释现实转向组织情绪和划分阵营。",
       "status": null,
-      "degree": 27
-    },
-    {
-      "id": "episode:EP156",
-      "key": "EP156",
-      "label": "EP156",
-      "fullLabel": "EP156 · 老中产吸干财富，新中产锁定基本盘。香港不再是避风港？新加坡或成最大赢家？",
-      "type": "episode",
-      "route": "episodes/EP156",
-      "summary": "5月22日，八部门印发方案整治非法跨境券商。证监会同一天对富途、老虎、长桥立案，富途和老虎合计罚没约22亿。香港金管局当天发通函，银行要倒查可疑开户，新开户要声明钱不来自内地。6月初公布的837号令，又把居民个人、技术和人员出境纳入对外投资监管。这几件事指向同一批人，老中产和高净值人群放在境外的财富。两头跑的人得选边，要么留在国内受严管，要么走了别再回来。人和钱都在新加坡的，受影响最小。靠国家拨款和国企资金的新中产会顶上来，置换要走五到十年。",
-      "status": "curated",
       "degree": 27
     },
     {
@@ -367,6 +367,17 @@
       "degree": 26
     },
     {
+      "id": "theme:southeast-asia-fragmentation-and-bloc-competition",
+      "key": "southeast-asia-fragmentation-and-bloc-competition",
+      "label": "东南亚裂变与集团竞争",
+      "fullLabel": "东南亚裂变与集团竞争",
+      "type": "theme",
+      "route": "themes/southeast-asia-fragmentation-and-bloc-competition",
+      "summary": "讨论东南亚如何从缓冲地带变成各方拉扯、重新站队和内部裂变并行发生的高风险区域。",
+      "status": null,
+      "degree": 25
+    },
+    {
       "id": "live:LIVE014",
       "key": "LIVE014",
       "label": "LIVE014",
@@ -411,17 +422,6 @@
       "degree": 25
     },
     {
-      "id": "theme:southeast-asia-fragmentation-and-bloc-competition",
-      "key": "southeast-asia-fragmentation-and-bloc-competition",
-      "label": "东南亚裂变与集团竞争",
-      "fullLabel": "东南亚裂变与集团竞争",
-      "type": "theme",
-      "route": "themes/southeast-asia-fragmentation-and-bloc-competition",
-      "summary": "讨论东南亚如何从缓冲地带变成各方拉扯、重新站队和内部裂变并行发生的高风险区域。",
-      "status": null,
-      "degree": 24
-    },
-    {
       "id": "person:donald-trump",
       "key": "donald-trump",
       "label": "特朗普",
@@ -458,7 +458,7 @@
       "id": "live:LIVE012",
       "key": "LIVE012",
       "label": "LIVE012",
-      "fullLabel": "LIVE012 · 为什么这次不可能有几十年冷战？出生人口从1700万掉到600万，天平撑不住",
+      "fullLabel": "LIVE012 · 为什么这次不可能有几十年冷战？出生人口从1700万掉到700多万，天平撑不住",
       "type": "live",
       "route": "lives/LIVE012",
       "summary": "对手不会等你二十年，他会在这二十年里一直逗弄你。",
@@ -505,7 +505,7 @@
       "fullLabel": "LIVE035 · 总统亲手做大的检察厅，为什么最后被检察官出身的总统敲响了丧钟？",
       "type": "live",
       "route": "lives/LIVE035",
-      "summary": "7 月 31 号那一票拿走了检察官的侦查权，10 月 2 日旧机构正式摘牌。",
+      "summary": "7 月 31 号那一票拿走了检察官的侦查权，10 月 2 日接手的两个新机构挂牌。",
       "status": "curated",
       "degree": 24
     },
@@ -552,6 +552,17 @@
       "summary": "南京按分摊的地来算，一套高层公寓落到地面上只有零点六平米。",
       "status": "published",
       "degree": 24
+    },
+    {
+      "id": "theme:middle-class-descent-and-stratification",
+      "key": "middle-class-descent-and-stratification",
+      "label": "中产下坠与分层社会",
+      "fullLabel": "中产下坠与分层社会",
+      "type": "theme",
+      "route": "themes/middle-class-descent-and-stratification",
+      "summary": "当中间层缺乏缓冲带时，经济下行会迅速转成身份下坠、关系断裂和社会分层加固。",
+      "status": null,
+      "degree": 23
     },
     {
       "id": "live:LIVE034",
@@ -620,17 +631,6 @@
       "degree": 22
     },
     {
-      "id": "theme:middle-class-descent-and-stratification",
-      "key": "middle-class-descent-and-stratification",
-      "label": "中产下坠与分层社会",
-      "fullLabel": "中产下坠与分层社会",
-      "type": "theme",
-      "route": "themes/middle-class-descent-and-stratification",
-      "summary": "当中间层缺乏缓冲带时，经济下行会迅速转成身份下坠、关系断裂和社会分层加固。",
-      "status": null,
-      "degree": 22
-    },
-    {
       "id": "episode:EP144",
       "key": "EP144",
       "label": "EP144",
@@ -667,7 +667,7 @@
       "id": "live:LIVE010",
       "key": "LIVE010",
       "label": "LIVE010",
-      "fullLabel": "LIVE010 · 一支能开公司的军队有多可怕：古巴的糖从600万吨掉到20万吨",
+      "fullLabel": "LIVE010 · 一支能开公司的军队有多可怕：古巴的糖从一年八百万吨掉到不到二十万吨",
       "type": "live",
       "route": "lives/LIVE010",
       "summary": "军队的车没人敢收路桥费，它的成本别人永远比不了。",
@@ -766,7 +766,7 @@
       "id": "live:LIVE066",
       "key": "LIVE066",
       "label": "LIVE066",
-      "fullLabel": "LIVE066 · 华人厨师命丧布鲁克林，真是排华吗？拆解纽约少年司法：打死人的13岁嫌犯最多关18个月！",
+      "fullLabel": "LIVE066 · 华人厨师命丧布鲁克林，真是排华吗？拆解纽约少年司法：打死人的12岁嫌犯最多关18个月！",
       "type": "live",
       "route": "lives/LIVE066",
       "summary": "围殴他的三个少年没问他是哪国人，只挑看着好欺负的下手。",
@@ -803,6 +803,17 @@
       "type": "episode",
       "route": "episodes/EP161",
       "summary": "重提三个月前的黄金逻辑，反驳美元反比、战争避险和美联储加息三种说法。它们连暴涨都解释不了。真正的推手是灰色贸易。离岸人民币在灰色石油和商品贸易里需要背书，弃美元改用黄金。中国和灰贸伙伴为此大量囤金，金价才从1810美元一路冲到5598美元。美元在石油和商品结算里的份额被挤掉，这才走弱。\n\n随后特朗普沿巴拿马、委内瑞拉、伊朗切断灰贸。金价失去支撑转入阴跌，美元顺势回流走强。国内突然铺开推黄金投资，暗示的是帮大量囤金的央行把阴跌风险转给散户，也就是为国背债。",
+      "status": "curated",
+      "degree": 20
+    },
+    {
+      "id": "episode:EP168",
+      "key": "EP168",
+      "label": "EP168",
+      "fullLabel": "EP168 · 美伊协议谁赢了？油价为何没涨到300美元？",
+      "type": "episode",
+      "route": "episodes/EP168",
+      "summary": "美伊协议签下来，主流叙事是美国出了问题、川普急着收场、伊朗大获成功。这份协议不是认输，是委内瑞拉模式的 2.0 版。美国要的是打掉最高领导人，换一个能谈的，脏活交给以色列。没换到合适的，就先签协议，做时间的朋友。\n\n封了霍尔木兹，油价也只在 100 美元上下，需求也许本来就被高估，美国还可能趁高价放自己的库存，等委内瑞拉的油回补。真正被盯住的是灰色贸易，逼伊朗回SWIFT和美元体系才是开战动机。中期选举对第二任的川普没那么要紧，更在意的是万斯。",
       "status": "curated",
       "degree": 20
     },
@@ -873,17 +884,6 @@
       "degree": 19
     },
     {
-      "id": "episode:EP168",
-      "key": "EP168",
-      "label": "EP168",
-      "fullLabel": "EP168 · 美伊协议谁赢了？油价为何没涨到300美元？",
-      "type": "episode",
-      "route": "episodes/EP168",
-      "summary": "美伊协议签下来，主流叙事是美国出了问题、川普急着收场、伊朗大获成功。这份协议不是认输，是委内瑞拉模式的 2.0 版。美国要的是打掉最高领导人，换一个能谈的，脏活交给以色列。没换到合适的，就先签协议，做时间的朋友。\n\n封了霍尔木兹，油价也只在 100 美元上下，需求也许本来就被高估，美国还可能趁高价放自己的库存，等委内瑞拉的油回补。真正被盯住的是灰色贸易，逼伊朗回SWIFT和美元体系才是开战动机。中期选举对第二任的川普没那么要紧，更在意的是万斯。",
-      "status": "curated",
-      "degree": 19
-    },
-    {
       "id": "episode:EP180",
       "key": "EP180",
       "label": "EP180",
@@ -931,7 +931,7 @@
       "id": "live:LIVE043",
       "key": "LIVE043",
       "label": "LIVE043",
-      "fullLabel": "LIVE043 · 打了四年死掉上百万，为什么没人上街？征兵名单上从来没有首都的人",
+      "fullLabel": "LIVE043 · 打了四年，死亡说法从几十万到一百五十万，为什么没人上街？征兵名单上几乎没有首都的人",
       "type": "live",
       "route": "lives/LIVE043",
       "summary": "军官私下把士兵叫作灰色的牲口，死一个再从家里抓下一个。",
@@ -957,6 +957,17 @@
       "type": "live",
       "route": "lives/LIVE051",
       "summary": "一辆普通大小的车里，塞进了整套喷气控制系统，还留着空。",
+      "status": "published",
+      "degree": 19
+    },
+    {
+      "id": "live:LIVE069",
+      "key": "LIVE069",
+      "label": "LIVE069",
+      "fullLabel": "LIVE069 · 2027国际形势预测",
+      "type": "live",
+      "route": "lives/LIVE069",
+      "summary": "推翻否决的那次投票是记名的，共和党两院加起来只有十几个人没投赞成。",
       "status": "published",
       "degree": 19
     },
@@ -1027,6 +1038,17 @@
       "degree": 18
     },
     {
+      "id": "episode:EP155",
+      "key": "EP155",
+      "label": "EP155",
+      "fullLabel": "EP155 · 赫格塞斯新加坡香会“围栏论”真相（下）：依赖时代结束！第一岛链守墙人名单出炉！新加坡是东南亚核心",
+      "type": "episode",
+      "route": "episodes/EP155",
+      "summary": "围栏划在第一岛链之后，接下来是谁来守。赫格塞斯还有一句被媒体一笔带过的话，美国要利益对齐的真正盟友，依赖时代已经结束。七十年的单向保护改写成守墙合同，出钱出力多的当模范盟友，想偷懒的可能被抛弃。欧洲被点名要把军费提到GDP的5%，那就是亚太盟友的明天。按这里的推断，沿着岛链排下来，日本守北段，新加坡当东南亚枢纽兼守马六甲。韩国牵制北方，菲律宾开放基地，澳大利亚做大后方，越南决定墙往南建到哪。美国收紧拳头，把防务成本转给盟友，让时间站到自己这边。",
+      "status": "curated",
+      "degree": 18
+    },
+    {
       "id": "live:LIVE067",
       "key": "LIVE067",
       "label": "LIVE067",
@@ -1060,6 +1082,17 @@
       "degree": 17
     },
     {
+      "id": "model:wall-and-gray-trade-crackdown",
+      "key": "wall-and-gray-trade-crackdown",
+      "label": "建墙与打灰模型",
+      "fullLabel": "建墙与打灰模型",
+      "type": "model",
+      "route": "models/wall-and-gray-trade-crackdown",
+      "summary": "川普这一届对外有两条主线：建墙分清敌我，打击灰色贸易，把交易逼回美元。",
+      "status": null,
+      "degree": 17
+    },
+    {
       "id": "model:balance-sheet-maintenance",
       "key": "balance-sheet-maintenance",
       "label": "资产负债表维持",
@@ -1082,17 +1115,6 @@
       "degree": 17
     },
     {
-      "id": "episode:EP155",
-      "key": "EP155",
-      "label": "EP155",
-      "fullLabel": "EP155 · 赫格塞斯新加坡香会“围栏论”真相（下）：依赖时代结束！第一岛链守墙人名单出炉！新加坡是东南亚核心",
-      "type": "episode",
-      "route": "episodes/EP155",
-      "summary": "围栏划在第一岛链之后，接下来是谁来守。赫格塞斯还有一句被媒体一笔带过的话，美国要利益对齐的真正盟友，依赖时代已经结束。七十年的单向保护改写成守墙合同，出钱出力多的当模范盟友，想偷懒的可能被抛弃。欧洲被点名要把军费提到GDP的5%，那就是亚太盟友的明天。按这里的推断，沿着岛链排下来，日本守北段，新加坡当东南亚枢纽兼守马六甲。韩国牵制北方，菲律宾开放基地，澳大利亚做大后方，越南决定墙往南建到哪。美国收紧拳头，把防务成本转给盟友，让时间站到自己这边。",
-      "status": "curated",
-      "degree": 17
-    },
-    {
       "id": "episode:EP189",
       "key": "EP189",
       "label": "EP189",
@@ -1101,6 +1123,17 @@
       "route": "episodes/EP189",
       "summary": "石油进口量断崖式世界第一的中国，日均消耗近1500万桶。美以与伊朗的军事行动展开、霍尔木兹海峡被封后，进口在三四个月内减少三成多。短期油价、新能源替代和动用战略储备，这三种主流解释都算不平这笔账。剩下最可能的解释，是它的真实需求只有进口量的三分之二左右，多出的部分多年来一直在转成战备储油。海峡一封，它只是停止增储，退回真实需求，所以进口大跌，工业没受什么破坏。按个人估计，台海一旦升级成中大型战争，石油最少要按两年来储。这套储备眼看建成，冲突偏偏在这时爆发，从此永远差一点。",
       "status": "curated",
+      "degree": 17
+    },
+    {
+      "id": "live:LIVE049",
+      "key": "LIVE049",
+      "label": "LIVE049",
+      "fullLabel": "LIVE049 · 剑柄断了照样抢着买！拆解华删派的辟邪剑谱：这把剑是挤进婆罗门的入场券！车圈笑傲江湖",
+      "type": "live",
+      "route": "lives/LIVE049",
+      "summary": "高端款只做十台，经手的人每台要的回扣比普通款高一百倍。",
+      "status": "published",
       "degree": 17
     },
     {
@@ -1135,17 +1168,6 @@
       "summary": "厂里的检验签字永远是同一个人，早上八点是他，半夜两点还是他。",
       "status": "published",
       "degree": 17
-    },
-    {
-      "id": "model:wall-and-gray-trade-crackdown",
-      "key": "wall-and-gray-trade-crackdown",
-      "label": "建墙与打灰模型",
-      "fullLabel": "建墙与打灰模型",
-      "type": "model",
-      "route": "models/wall-and-gray-trade-crackdown",
-      "summary": "川普这一届对外有两条主线：建墙分清敌我，打击灰色贸易，把交易逼回美元。",
-      "status": null,
-      "degree": 16
     },
     {
       "id": "model:principal-agent",
@@ -1225,17 +1247,6 @@
       "degree": 16
     },
     {
-      "id": "live:LIVE049",
-      "key": "LIVE049",
-      "label": "LIVE049",
-      "fullLabel": "LIVE049 · 剑柄断了照样抢着买！拆解华删派的辟邪剑谱：这把剑是挤进婆罗门的入场券！车圈笑傲江湖",
-      "type": "live",
-      "route": "lives/LIVE049",
-      "summary": "高端款只做十台，经手的人每台要的回扣比普通款高一百倍。",
-      "status": "published",
-      "degree": 16
-    },
-    {
       "id": "live:LIVE055",
       "key": "LIVE055",
       "label": "LIVE055",
@@ -1264,7 +1275,18 @@
       "fullLabel": "LIVE060 · 星舰二级飞船首次被筷子夹住！拆解太空算力：运费砍到1%，地面算力中心的贷款还回得来吗？",
       "type": "live",
       "route": "lives/LIVE060",
-      "summary": "飞船叫 42 号，取自《银河系漫游指南》里超级计算机算出的终极答案。",
+      "summary": "原话说飞船叫 42 号，取自《银河系漫游指南》里超级计算机算出的终极答案。",
+      "status": "published",
+      "degree": 16
+    },
+    {
+      "id": "live:LIVE070",
+      "key": "LIVE070",
+      "label": "LIVE070",
+      "fullLabel": "LIVE070 · 2027国内形势预测",
+      "type": "live",
+      "route": "lives/LIVE070",
+      "summary": "新加坡《联合早报》给这一年挑的字是熬。",
       "status": "published",
       "degree": 16
     },
@@ -1423,6 +1445,17 @@
       "degree": 15
     },
     {
+      "id": "episode:EP225",
+      "key": "EP225",
+      "label": "EP225",
+      "fullLabel": "EP225 · 华删派“断剑”丧事喜办！“免费升级”辟邪剑谱合规持剑人！车圈笑傲江湖群魔乱舞！",
+      "type": "episode",
+      "route": "episodes/EP225",
+      "summary": "2026 年 10 月 8 日，懂车帝发布一段测试，三台尊界 V800 连续急刹，刹车踏板支架在第二到第四脚之间全部断裂。尊界是华为系最贵的一档车，厂家回应说标准比国标还严，给已交车的用户免费升级。车断了照样有人买，因为很多人买的是圈子里的身份，车本身倒在其次。支架为什么会断，要看钱往哪里流。华为把利润留在自己手里，生产层层外包，配件厂的账期被拖到几个月甚至大半年，越贵的车配件越没人用心。人人想走捷径的时候，这样的车最好卖。",
+      "status": "curated",
+      "degree": 15
+    },
+    {
       "id": "live:LIVE042",
       "key": "LIVE042",
       "label": "LIVE042",
@@ -1463,6 +1496,17 @@
       "type": "live",
       "route": "lives/LIVE064",
       "summary": "起步只要一块钱，学员替他做了几百个账号，还倒交学费。",
+      "status": "published",
+      "degree": 15
+    },
+    {
+      "id": "live:LIVE071",
+      "key": "LIVE071",
+      "label": "LIVE071",
+      "fullLabel": "LIVE071 · 从南北战争到排X法案：道德与利益的双重真相",
+      "type": "live",
+      "route": "lives/LIVE071",
+      "summary": "解放黑奴之后 17 年，美国出了排华法案。",
       "status": "published",
       "degree": 15
     },
@@ -1511,6 +1555,17 @@
       "degree": 14
     },
     {
+      "id": "concept:long-termism",
+      "key": "long-termism",
+      "label": "长期主义",
+      "fullLabel": "长期主义",
+      "type": "concept",
+      "route": "concepts/long-termism",
+      "summary": "以几十年甚至百年为尺度做决策，前期为长远格局多花成本、多做规划，而不是被短期利益和政绩驱动。",
+      "status": null,
+      "degree": 14
+    },
+    {
       "id": "episode:EP015",
       "key": "EP015",
       "label": "EP015",
@@ -1551,6 +1606,17 @@
       "type": "episode",
       "route": "episodes/EP124",
       "summary": "广州地铁四期申报 175 公里，最终能批的大约只有 60 公里，深圳 18 号线被直接打回。最能赚钱的两座一线城市砍地铁，是因为撑着地铁的两个逻辑都没了。地产不行了，有的地铁口开出来周边一片荒凉，靠大基建拉 GDP 的钱也传不到下面。转移支付的问题藏得更深，营改增之后钱往上收得多。打个比方，广州赚一块钱只留两毛五，多数省份靠拨款过日子。拨款大到能保命，后进地区就不再自己使劲，县城的中产也从小老板换成了吃财政饭的人。输血撑着虚假的繁荣，养不出有竞争力的城市。",
+      "status": "curated",
+      "degree": 14
+    },
+    {
+      "id": "episode:EP165",
+      "key": "EP165",
+      "label": "EP165",
+      "fullLabel": "EP165 · 从亩产万斤到高中生火箭：为什么越\"严谨\"的数据越容易骗人？",
+      "type": "episode",
+      "route": "episodes/EP165",
+      "summary": "黑龙江五个高二学生“手搓火箭”，青海冷湖发射成功。自媒体捧成中国少年天才吊打西方。发射场、空域审批、固体发动机和燃料都靠商业机构冷湖实验室托底。学生做的是整体设计和参数调整，像夏令营走流程。理科生的吹牛套着数据外壳。建立在虚假前提上的严谨推导，偏差反而最大。钱学森当年用光合作用算亩产上限，文章以他本人名义见报，成了“亩产万斤”的背书。自卑与自大是一体两面，都靠跟人比。真正的自信是平视自己和他人。普通人要保留质疑能力。",
       "status": "curated",
       "degree": 14
     },
@@ -1643,6 +1709,17 @@
       "degree": 13
     },
     {
+      "id": "theme:ev-safety-and-consumer-testing",
+      "key": "ev-safety-and-consumer-testing",
+      "label": "新能源安全边界与消费者测试",
+      "fullLabel": "新能源安全边界与消费者测试",
+      "type": "theme",
+      "route": "themes/ev-safety-and-consumer-testing",
+      "summary": "讨论新能源车与相关电池系统如何把安全验证不足的代价，转移到真实用户和真实事故里。",
+      "status": null,
+      "degree": 13
+    },
+    {
       "id": "theme:film-industry-and-traffic-logic",
       "key": "film-industry-and-traffic-logic",
       "label": "影视工业与流量逻辑",
@@ -1654,13 +1731,13 @@
       "degree": 13
     },
     {
-      "id": "concept:long-termism",
-      "key": "long-termism",
-      "label": "长期主义",
-      "fullLabel": "长期主义",
-      "type": "concept",
-      "route": "concepts/long-termism",
-      "summary": "以几十年甚至百年为尺度做决策，前期为长远格局多花成本、多做规划，而不是被短期利益和政绩驱动。",
+      "id": "model:political-embedded-enterprise",
+      "key": "political-embedded-enterprise",
+      "label": "政企嵌入企业模型",
+      "fullLabel": "政企嵌入企业模型",
+      "type": "model",
+      "route": "models/political-embedded-enterprise",
+      "summary": "企业一旦把自身命运深嵌进地方政府或国资体系，短期会更能续命，长期却更容易沦为政策工具。",
       "status": null,
       "degree": 13
     },
@@ -1742,17 +1819,6 @@
       "degree": 13
     },
     {
-      "id": "episode:EP165",
-      "key": "EP165",
-      "label": "EP165",
-      "fullLabel": "EP165 · 从亩产万斤到高中生火箭：为什么越\"严谨\"的数据越容易骗人？",
-      "type": "episode",
-      "route": "episodes/EP165",
-      "summary": "黑龙江五个高二学生“手搓火箭”，青海冷湖发射成功。自媒体捧成中国少年天才吊打西方。发射场、空域审批、固体发动机和燃料都靠商业机构冷湖实验室托底。学生做的是整体设计和参数调整，像夏令营走流程。理科生的吹牛套着数据外壳。建立在虚假前提上的严谨推导，偏差反而最大。钱学森当年用光合作用算亩产上限，文章以他本人名义见报，成了“亩产万斤”的背书。自卑与自大是一体两面，都靠跟人比。真正的自信是平视自己和他人。普通人要保留质疑能力。",
-      "status": "curated",
-      "degree": 13
-    },
-    {
       "id": "episode:EP207",
       "key": "EP207",
       "label": "EP207",
@@ -1760,6 +1826,17 @@
       "type": "episode",
       "route": "episodes/EP207",
       "summary": "个人住房贷款最长年限从三十年放宽到四十年，房地产股应声就涨，各路解读都说月供大降。按一百万算，每月少还616块，总利息却从61.66万涨到85.95万，多付二十四万。利率和本金都没变，变的只有时间，这叫负债延期。银行一分钱没损失，扛不住月供的家庭被接住，坏账率稳了，还多收十年利息。这像奥德修斯过海峡，躲开漩涡就得让六头海怪叼走六个船员，被牺牲的是只能选四十年的年轻人。苏联勃列日涅夫那十八年也是这样拖过来的。定这个年限的人，不用还这笔贷款。",
+      "status": "curated",
+      "degree": 13
+    },
+    {
+      "id": "episode:EP213",
+      "key": "EP213",
+      "label": "EP213",
+      "fullLabel": "EP213 · 账面好看背后藏巨雷？中国银行保险3600亿增资与828地产新政的底层真相",
+      "type": "episode",
+      "route": "episodes/EP213",
+      "summary": "八家中央金融企业集体补充资本，合计 3600 亿元，国有大行、保险公司和政策性机构都在里面。这些机构的资本充足率和偿付能力都远高于监管线，缺的东西在账面下面。新房卖不动以后，地方让自家平台接盘托住地价，拿地去银行抵押贷款，贷款又变回出让金。钱花掉了，地冻成一座没人接的堰塞湖，风险顺着同业、理财和债券传到大行和险企。注资不去拆这座湖，只给下游的银行和险企多备一笔能吃下损失的本钱。8 月 28 日的地产新政，收紧的也正是这套拿地抵押的玩法。",
       "status": "curated",
       "degree": 13
     },
@@ -1775,24 +1852,13 @@
       "degree": 13
     },
     {
-      "id": "episode:EP225",
-      "key": "EP225",
-      "label": "EP225",
-      "fullLabel": "EP225 · 华删派“断剑”丧事喜办！“免费升级”辟邪剑谱合规持剑人！车圈笑傲江湖群魔乱舞！",
-      "type": "episode",
-      "route": "episodes/EP225",
-      "summary": "2026 年 10 月 8 日，懂车帝发布一段测试，三台尊界 V800 连续急刹，刹车踏板支架在第二到第四脚之间全部断裂。尊界是华为系最贵的一档车，厂家回应说标准比国标还严，给已交车的用户免费升级。车断了照样有人买，因为很多人买的是圈子里的身份，车本身倒在其次。支架为什么会断，要看钱往哪里流。华为把利润留在自己手里，生产层层外包，配件厂的账期被拖到几个月甚至大半年，越贵的车配件越没人用心。人人想走捷径的时候，这样的车最好卖。",
-      "status": "curated",
-      "degree": 13
-    },
-    {
       "id": "live:LIVE008",
       "key": "LIVE008",
       "label": "LIVE008",
       "fullLabel": "LIVE008 · 上了一桌子凉菜，唯独主菜没上：那条管线为什么签不成",
       "type": "live",
       "route": "lives/LIVE008",
-      "summary": "灰色贸易的油三四十，按正常价签就是八十一百，这中间差着三成。",
+      "summary": "灰色贸易的油三四十就能拿到，按正常价签得八十一百，这个价钱没法签。",
       "status": "curated",
       "degree": 13
     },
@@ -1841,6 +1907,17 @@
       "degree": 13
     },
     {
+      "id": "theme:east-asia-security-realignment",
+      "key": "east-asia-security-realignment",
+      "label": "东亚安全重组与日本转向",
+      "fullLabel": "东亚安全重组与日本转向",
+      "type": "theme",
+      "route": "themes/east-asia-security-realignment",
+      "summary": "美国往后退，日本走到前台，台海压力外溢到岛链上的各国，东亚安全安排在重排。",
+      "status": null,
+      "degree": 12
+    },
+    {
       "id": "concept:delayed-price-discovery",
       "key": "delayed-price-discovery",
       "label": "价格发现延迟",
@@ -1863,17 +1940,6 @@
       "degree": 12
     },
     {
-      "id": "theme:ev-safety-and-consumer-testing",
-      "key": "ev-safety-and-consumer-testing",
-      "label": "新能源安全边界与消费者测试",
-      "fullLabel": "新能源安全边界与消费者测试",
-      "type": "theme",
-      "route": "themes/ev-safety-and-consumer-testing",
-      "summary": "讨论新能源车与相关电池系统如何把安全验证不足的代价，转移到真实用户和真实事故里。",
-      "status": null,
-      "degree": 12
-    },
-    {
       "id": "concept:phantom-sales",
       "key": "phantom-sales",
       "label": "虚假销售",
@@ -1892,17 +1958,6 @@
       "type": "concept",
       "route": "concepts/liability-firewall",
       "summary": "主导一门生意的一方不持股、不担保、不当协议主体，债务、对赌和经营风险都落在合作方名下，自己片叶不沾身。",
-      "status": null,
-      "degree": 12
-    },
-    {
-      "id": "model:political-embedded-enterprise",
-      "key": "political-embedded-enterprise",
-      "label": "政企嵌入企业模型",
-      "fullLabel": "政企嵌入企业模型",
-      "type": "model",
-      "route": "models/political-embedded-enterprise",
-      "summary": "企业一旦把自身命运深嵌进地方政府或国资体系，短期会更能续命，长期却更容易沦为政策工具。",
       "status": null,
       "degree": 12
     },
@@ -2039,6 +2094,17 @@
       "degree": 12
     },
     {
+      "id": "episode:EP186",
+      "key": "EP186",
+      "label": "EP186",
+      "fullLabel": "EP186 · 百年大火里的选择题：人命、效率与一个国家的出路……",
+      "type": "episode",
+      "route": "episodes/EP186",
+      "summary": "1911 年三角内衣厂大火烧死 146 人，多数是女工。逃生门被锁着，消防云梯只够到七楼。两个老板无罪释放，还从保险里多赚了上万美元。事后成立的独立调查委员会催出 60 条左右的安全法律。目击者帕金斯二十多年后成了美国首位女内阁成员，她把工时、最低工资和社保写进罗斯福新政。\n\n新政之前矿工拿起武器和私人武装开战，大萧条里还有人想拉将军搞政变，美国夹在苏联式革命和法西斯之间。新政走的是第三条路，把钱还给工人，养起国内的消费市场。这场火烧出一条红线，人命和尊严排在效率前面。今天好像又站在同一个路口。",
+      "status": "curated",
+      "degree": 12
+    },
+    {
       "id": "episode:EP199",
       "key": "EP199",
       "label": "EP199",
@@ -2083,17 +2149,6 @@
       "degree": 12
     },
     {
-      "id": "episode:EP213",
-      "key": "EP213",
-      "label": "EP213",
-      "fullLabel": "EP213 · 账面好看背后藏巨雷？中国银行保险3600亿增资与828地产新政的底层真相",
-      "type": "episode",
-      "route": "episodes/EP213",
-      "summary": "八家中央金融企业集体补充资本，合计 3600 亿元，国有大行、保险公司和政策性机构都在里面。这些机构的资本充足率和偿付能力都远高于监管线，缺的东西在账面下面。新房卖不动以后，地方让自家平台接盘托住地价，拿地去银行抵押贷款，贷款又变回出让金。钱花掉了，地冻成一座没人接的堰塞湖，风险顺着同业、理财和债券传到大行和险企。注资不去拆这座湖，只给下游的银行和险企多备一笔能吃下损失的本钱。8 月 28 日的地产新政，收紧的也正是这套拿地抵押的玩法。",
-      "status": "curated",
-      "degree": 12
-    },
-    {
       "id": "episode:EP220",
       "key": "EP220",
       "label": "EP220",
@@ -2116,6 +2171,17 @@
       "degree": 12
     },
     {
+      "id": "episode:EP241",
+      "key": "EP241",
+      "label": "EP241",
+      "fullLabel": "EP241 · 红果新神《持械入宋》：为什么火的是开滴滴、带娃的外行？",
+      "type": "episode",
+      "route": "episodes/EP241",
+      "summary": "红果上的 AI 短剧《持械入宋》两个多月出了十季，全网播放量报到了 120 亿。做剧的是一群从没学过影视的普通人。里面有开网约车的、送货的、要接孩子的宝妈，团队说自己一分钱都没投流。画面有不少瑕疵，穿越剧情也常见，真正吸引人的是做剧的这群人。平台要的正是这个故事。它想让大批外行带着工具和积蓄进场，再绕开那层能跟平台讲价的中间制作公司。从赛马里跑出来的只是极少数，后来的人多半要花钱买流量，规则一直握在平台手里。",
+      "status": "curated",
+      "degree": 12
+    },
+    {
       "id": "live:LIVE053",
       "key": "LIVE053",
       "label": "LIVE053",
@@ -2134,17 +2200,6 @@
       "type": "concept",
       "route": "concepts/price-war-trap",
       "summary": "极致低价可以快速突袭，却可能在长期竞争中压缩技术升级、利润和战略空间。",
-      "status": null,
-      "degree": 11
-    },
-    {
-      "id": "theme:east-asia-security-realignment",
-      "key": "east-asia-security-realignment",
-      "label": "东亚安全重组与日本转向",
-      "fullLabel": "东亚安全重组与日本转向",
-      "type": "theme",
-      "route": "themes/east-asia-security-realignment",
-      "summary": "美国往后退，日本走到前台，台海压力外溢到岛链上的各国，东亚安全安排在重排。",
       "status": null,
       "degree": 11
     },
@@ -2182,6 +2237,17 @@
       "degree": 11
     },
     {
+      "id": "episode:EP063",
+      "key": "EP063",
+      "label": "EP063",
+      "fullLabel": "EP063 · 成为“男人”的三个阶段，“断亲”背后的真相，如何从辛巴变成木法沙……",
+      "type": "episode",
+      "route": "episodes/EP063",
+      "summary": "男人长成自己要过精神上的三关，弑母、弑父、弑自己。弑要先把亲情、权威和自己吃进去看清，再吐出来还它理解和尊重，光切断不算。现在流行的断亲多半只做到离远一点，看清了却吐不出来。弑父这关在中国能过的人只有百分之几。过不去的人见到领导的威严就把自己放低，当了领导又这样对下属。弑自己更难，要看清自己身上所有毛病，还能接受自己。很多心理课程上来就让人剖析自己，前两关没过的人会被掏空，变成别人塑出来的空壳。三关都过了还有一关，理解死亡，向死而生。",
+      "status": "curated",
+      "degree": 11
+    },
+    {
       "id": "episode:EP130",
       "key": "EP130",
       "label": "EP130",
@@ -2211,17 +2277,6 @@
       "type": "episode",
       "route": "episodes/EP166",
       "summary": "山姆中国被市场监管总局约谈，又火速换掉采购与品控负责人，冲上热搜。约谈不等于品控崩塌。山姆是商超顶流，付费会员破千万，自带放大镜，同样的食安问题被无限放大。真正的病根是五年门店翻倍、狂奔百店，管理和品控没跟上。它比普通超市好，但不是零添加净土。合规只是及格线，会员卡图的是超出及格线的放心。约谈反而倒逼它把品控做高。别把信任交给任何品牌。能去还得去，有 Costco 优先 Costco，进门还是要看配料表。",
-      "status": "curated",
-      "degree": 11
-    },
-    {
-      "id": "episode:EP186",
-      "key": "EP186",
-      "label": "EP186",
-      "fullLabel": "EP186 · 百年大火里的选择题：人命、效率与一个国家的出路……",
-      "type": "episode",
-      "route": "episodes/EP186",
-      "summary": "1911 年三角内衣厂大火烧死 146 人，多数是女工。逃生门被锁着，消防云梯只够到七楼。两个老板无罪释放，还从保险里多赚了上万美元。事后成立的独立调查委员会催出 60 条左右的安全法律。目击者帕金斯二十多年后成了美国首位女内阁成员，她把工时、最低工资和社保写进罗斯福新政。\n\n新政之前矿工拿起武器和私人武装开战，大萧条里还有人想拉将军搞政变，美国夹在苏联式革命和法西斯之间。新政走的是第三条路，把钱还给工人，养起国内的消费市场。这场火烧出一条红线，人命和尊严排在效率前面。今天好像又站在同一个路口。",
       "status": "curated",
       "degree": 11
     },
@@ -2314,15 +2369,15 @@
       "degree": 11
     },
     {
-      "id": "episode:EP241",
-      "key": "EP241",
-      "label": "EP241",
-      "fullLabel": "EP241 · 红果新神《持械入宋》：为什么火的是开滴滴、带娃的外行？",
-      "type": "episode",
-      "route": "episodes/EP241",
-      "summary": "红果上的 AI 短剧《持械入宋》两个多月出了十季，全网播放量报到了 120 亿。做剧的是一群从没学过影视的普通人。里面有开网约车的、送货的、要接孩子的宝妈，团队说自己一分钱都没投流。画面有不少瑕疵，穿越剧情也常见，真正吸引人的是做剧的这群人。平台要的正是这个故事。它想让大批外行带着工具和积蓄进场，再绕开那层能跟平台讲价的中间制作公司。从赛马里跑出来的只是极少数，后来的人多半要花钱买流量，规则一直握在平台手里。",
-      "status": "curated",
-      "degree": 11
+      "id": "theme:big-government-and-incentive-reversal",
+      "key": "big-government-and-incentive-reversal",
+      "label": "大政府与激励反转",
+      "fullLabel": "大政府与激励反转",
+      "type": "theme",
+      "route": "themes/big-government-and-incentive-reversal",
+      "summary": "大政府失去高速增长的红利后，向前看的发展激励慢慢转成向后看的收缩和回补。",
+      "status": null,
+      "degree": 10
     },
     {
       "id": "model:follower-advantage-collapse",
@@ -2332,6 +2387,17 @@
       "type": "model",
       "route": "models/follower-advantage-collapse",
       "summary": "增量时代跟着别人走最赚钱，进入存量博弈后，同一批跟随者从吃红利的人变成摊成本的人。",
+      "status": null,
+      "degree": 10
+    },
+    {
+      "id": "concept:phantom-growth",
+      "key": "phantom-growth",
+      "label": "幻象增长",
+      "fullLabel": "幻象增长",
+      "type": "concept",
+      "route": "concepts/phantom-growth",
+      "summary": "系统通过报表、交易、融资和场面把增长做出来，但真实产业和真实利润并没有同步长出来。",
       "status": null,
       "degree": 10
     },
@@ -2376,6 +2442,17 @@
       "type": "model",
       "route": "models/time-arbitrage-model",
       "summary": "两方比的不只是眼下谁强，还有谁拖得起。能把时间拉长的一方，往往不用抢先出手。",
+      "status": null,
+      "degree": 10
+    },
+    {
+      "id": "theme:data-cosmetics-and-false-prosperity",
+      "key": "data-cosmetics-and-false-prosperity",
+      "label": "数据粉饰与虚假繁荣",
+      "fullLabel": "数据粉饰与虚假繁荣",
+      "type": "theme",
+      "route": "themes/data-cosmetics-and-false-prosperity",
+      "summary": "地方、企业和学术圈用账面数字制造景气，真实风险留在黑箱里。",
       "status": null,
       "degree": 10
     },
@@ -2475,17 +2552,6 @@
       "type": "episode",
       "route": "episodes/EP062",
       "summary": "小米靠亲民起家，在车圈被叫作丐帮。卢伟冰（推测）去欧洲说，那边的人爱开快车，要给他们准备更坚固的车。他还说到 2027 年才能基本准备好。国内车主于是成了测试员，拿自己的性命替欧洲人试车。雷军嘴上骂黑公关，转身花钱招安黑子，钱不花在车主和产品上。出了事说是新媒体害的。刹车盘太小、车门打不开这些产品问题都不认，又造出丢轮保车这种新词。车一年卖了这么多，利润大了，小米就忘了本。有一天毁掉它的，会是看明白了的米粉。",
-      "status": "curated",
-      "degree": 10
-    },
-    {
-      "id": "episode:EP063",
-      "key": "EP063",
-      "label": "EP063",
-      "fullLabel": "EP063 · 成为“男人”的三个阶段，“断亲”背后的真相，如何从辛巴变成木法沙……",
-      "type": "episode",
-      "route": "episodes/EP063",
-      "summary": "男人长成自己要过精神上的三关，弑母、弑父、弑自己。弑要先把亲情、权威和自己吃进去看清，再吐出来还它理解和尊重，光切断不算。现在流行的断亲多半只做到离远一点，看清了却吐不出来。弑父这关在中国能过的人只有百分之几。过不去的人见到领导的威严就把自己放低，当了领导又这样对下属。弑自己更难，要看清自己身上所有毛病，还能接受自己。很多心理课程上来就让人剖析自己，前两关没过的人会被掏空，变成别人塑出来的空壳。三关都过了还有一关，理解死亡，向死而生。",
       "status": "curated",
       "degree": 10
     },
@@ -2633,17 +2699,6 @@
       "degree": 9
     },
     {
-      "id": "theme:big-government-and-incentive-reversal",
-      "key": "big-government-and-incentive-reversal",
-      "label": "大政府与激励反转",
-      "fullLabel": "大政府与激励反转",
-      "type": "theme",
-      "route": "themes/big-government-and-incentive-reversal",
-      "summary": "大政府失去高速增长的红利后，向前看的发展激励慢慢转成向后看的收缩和回补。",
-      "status": null,
-      "degree": 9
-    },
-    {
       "id": "model:distributed-innovation",
       "key": "distributed-innovation",
       "label": "分布式创新",
@@ -2651,6 +2706,17 @@
       "type": "model",
       "route": "models/distributed-innovation",
       "summary": "分布式创新强调多中心试错、失败吸收和真实反馈比单一大计划更能产生韧性。",
+      "status": null,
+      "degree": 9
+    },
+    {
+      "id": "model:individuation-three-stage",
+      "key": "individuation-three-stage",
+      "label": "个体化三阶段模型",
+      "fullLabel": "个体化三阶段模型",
+      "type": "model",
+      "route": "models/individuation-three-stage",
+      "summary": "成长要依次过三关，消化亲情，消化权威，再面对自己，一次觉醒过不完。",
       "status": null,
       "degree": 9
     },
@@ -2666,17 +2732,6 @@
       "degree": 9
     },
     {
-      "id": "concept:phantom-growth",
-      "key": "phantom-growth",
-      "label": "幻象增长",
-      "fullLabel": "幻象增长",
-      "type": "concept",
-      "route": "concepts/phantom-growth",
-      "summary": "系统通过报表、交易、融资和场面把增长做出来，但真实产业和真实利润并没有同步长出来。",
-      "status": null,
-      "degree": 9
-    },
-    {
       "id": "person:lawrence-wong",
       "key": "lawrence-wong",
       "label": "黄循财",
@@ -2684,6 +2739,17 @@
       "type": "person",
       "route": "people/lawrence-wong",
       "summary": "黄循财是新加坡第四任总理兼财政部长，2024 年 5 月就任。节目多期借他讲新加坡的对外站位、国家身份、国家信用和执政安排。",
+      "status": null,
+      "degree": 9
+    },
+    {
+      "id": "concept:technical-shortcut",
+      "key": "technical-shortcut",
+      "label": "技术捷径",
+      "fullLabel": "技术捷径",
+      "type": "concept",
+      "route": "concepts/technical-shortcut",
+      "summary": "抄近路的技术选择能早一步落地、早一步赚钱，代价往往留到后面，变成甩不掉的包袱。",
       "status": null,
       "degree": 9
     },
@@ -2743,13 +2809,13 @@
       "degree": 9
     },
     {
-      "id": "theme:data-cosmetics-and-false-prosperity",
-      "key": "data-cosmetics-and-false-prosperity",
-      "label": "数据粉饰与虚假繁荣",
-      "fullLabel": "数据粉饰与虚假繁荣",
+      "id": "theme:cash-optionality-and-liquidity-anxiety",
+      "key": "cash-optionality-and-liquidity-anxiety",
+      "label": "现金为王与流动性焦虑",
+      "fullLabel": "现金为王与流动性焦虑",
       "type": "theme",
-      "route": "themes/data-cosmetics-and-false-prosperity",
-      "summary": "地方、企业和学术圈用账面数字制造景气，真实风险留在黑箱里。",
+      "route": "themes/cash-optionality-and-liquidity-anxiety",
+      "summary": "波动大、信任低的时候，手里随时能用的现金比账面资产更能给人安全。",
       "status": null,
       "degree": 9
     },
@@ -2806,6 +2872,17 @@
       "route": "concepts/balance-sheet-support",
       "summary": "通过维持估值、价格和名义成交，先保住报表与抵押体系，再把真实压力向后延。",
       "status": null,
+      "degree": 9
+    },
+    {
+      "id": "episode:EP008",
+      "key": "EP008",
+      "label": "EP008",
+      "fullLabel": "EP008 · 上海千亿企业爆雷背后真相，均和集团与政府地方债的阴谋。",
+      "type": "episode",
+      "route": "episodes/EP008",
+      "summary": "均和集团是地方政府的新宠。它不做真产业，只做匹配地方需求的生意。自称一年做 2300 亿大宗贸易，跟城投按 51/49 合资。空对空贸易抬高营业额，偿债能力做大，地方债多发。再落一个产业园把假戏做真。银行、信托、高净值个人被卷进龙卷风式现金流。没有真实利润，钱却持续出境。上交所要求贸易收入占比超三成的发债城投说清客户和供应商是不是关联方，关联交易被穿透，2025 年正式暴雷。地方政府也怀疑过，可一任只有五年，比均和还急着吃这块烧饼。增长的需求和现实差得越远，这类骗子越容易被当成新的增长动力。",
+      "status": "curated",
       "degree": 9
     },
     {
@@ -2974,6 +3051,17 @@
       "degree": 9
     },
     {
+      "id": "episode:EP116",
+      "key": "EP116",
+      "label": "EP116",
+      "fullLabel": "EP116 · 新加坡总理访中不回祖宅，藏在背后的政治智慧与人生格局。吾心安处即故乡？",
+      "type": "episode",
+      "route": "episodes/EP116",
+      "summary": "据说新加坡领导人访问中国已超过五十次，中文说得好，也都说自己是华人后裔，却几乎没有人回过祖籍地、进过自家祖宅。黄循财到海南开论坛，离祖籍地文昌只有几十公里，照样没去。网上有人因此骂他们忘本，可对一个华人占七成四的多民族小国，领导人回乡认祖，会被国内少数族裔和周边的穆斯林国家读成种族站队，几十年攒下的中立一次就破，这是关乎国家生死的大事。放到个人身上也一样，知道自己从哪里来和选择到哪里去是两件事，心安、能创造价值的地方就是故乡。",
+      "status": "curated",
+      "degree": 9
+    },
+    {
       "id": "episode:EP118",
       "key": "EP118",
       "label": "EP118",
@@ -3095,6 +3183,50 @@
       "degree": 9
     },
     {
+      "id": "episode:EP231",
+      "key": "EP231",
+      "label": "EP231",
+      "fullLabel": "EP231 · 华删派神剑撞杆起火！139公里时速的剑冢疑点重重，“爱国”门派还是“害国”团伙？",
+      "type": "episode",
+      "route": "episodes/EP231",
+      "summary": "2026 年 10 月 17 日深夜，陕西神木一辆问界撞上路口的交通灯立柱，两三秒火就包住了整辆车，司机没能逃出来。问界的说明是人工驾驶、车速 139.1 公里、起火来自线路短路和油液泄漏，跟电池无关，言下之意全是开车人的错。可监控画面里车一直在刹车减速，撞杆时看着只有三四十公里，铁杆子一点没弯，车却烧到只剩架子。速度是真是假，质量都说不过去。一年前余承东（推测）还在讽刺别家起火，如今轮到自己就怪司机。拿爱国给一家企业撑腰，耗掉的是大家对国产品牌的信任。",
+      "status": "curated",
+      "degree": 9
+    },
+    {
+      "id": "episode:EP233",
+      "key": "EP233",
+      "label": "EP233",
+      "fullLabel": "EP233 · 武契奇败选！不是票仓崩了，是塞尔维亚沉默的大多数终于出手了！",
+      "type": "episode",
+      "route": "episodes/EP233",
+      "summary": "塞尔维亚 10 月 25 日提前举行议会选举，执政十几年的武契奇和前进党丢掉了议会多数，学生名单拿下 250 席里的 140 席。前进党的铁杆票仓其实没怎么丢，变的是投票率，从上一届的五成多涨到将近七成。多出来的一成多选民，原来觉得投了也没用，这次几乎都投给了学生。学生没钱也没成熟的竞选团队，骑着自行车一个村一个村去找老百姓聊，补上了老党离基层越来越远留下的空当。执政越久积怨越多，能用选票换掉执政党，积怨就有了不流血的去处。",
+      "status": "curated",
+      "degree": 9
+    },
+    {
+      "id": "episode:EP235",
+      "key": "EP235",
+      "label": "EP235",
+      "fullLabel": "EP235 · 先有法还是先有国？波兰政坛动荡对照韩国危机，看懂东西政治文明底层逻辑。",
+      "type": "episode",
+      "route": "episodes/EP235",
+      "summary": "2026 年 10 月底，波兰宪法法院乱成一团。议会今年选出八名新法官，总统纳夫罗茨基拒绝为其中五人主持宣誓，执政联盟和总统一方互指对方夺权，楼里还起了推搡。可两边争的始终是规则怎么解释，没人想靠军队拿下对方。两年前韩国总统尹锡悦同样被朝野对立困住，第一反应却是宣布戒严，跳出制度去压平矛盾。两国宪政转型都只有三四十年，危机里走向相反，差别在文明底色。欧洲先有法后有国，东亚先有国后有法。制度可以照搬，对规则的敬畏要上百年才攒得下来，危机时刻守得住法治才算成熟。",
+      "status": "curated",
+      "degree": 9
+    },
+    {
+      "id": "episode:EP236",
+      "key": "EP236",
+      "label": "EP236",
+      "fullLabel": "EP236 · 人民币大升值！是什么原因？背后有什么逻辑？对普通人有什么影响？",
+      "type": "episode",
+      "route": "episodes/EP236",
+      "summary": "今年以来人民币对美元累计涨了 4.5% 以上，一度创下近三年新高。按课本上的利率平价，这波行情说不通。中国十年期国债收益率 1.63%，美国还在 5% 以上，利差倒挂约 350 个基点，人民币本该承压贬值。企业扎堆结汇是升值预期的产物，算不上源头。国内要靠低利率化债，利率加不上去，钱就有往外跑吃利息的动力，剩下的办法是让人民币每年稳步升值，正好抵掉利差。聪明钱看懂方向后从离岸市场抢跑，涨得比计划快，央行反过来给升值降温。对普通人来说，追涨杀跌是最大的误区。",
+      "status": "curated",
+      "degree": 9
+    },
+    {
       "id": "episode:EP251",
       "key": "EP251",
       "label": "EP251",
@@ -3128,17 +3260,6 @@
       "degree": 8
     },
     {
-      "id": "model:individuation-three-stage",
-      "key": "individuation-three-stage",
-      "label": "个体化三阶段模型",
-      "fullLabel": "个体化三阶段模型",
-      "type": "model",
-      "route": "models/individuation-three-stage",
-      "summary": "成长要依次过三关，消化亲情，消化权威，再面对自己，一次觉醒过不完。",
-      "status": null,
-      "degree": 8
-    },
-    {
       "id": "concept:toolified-history",
       "key": "toolified-history",
       "label": "工具化历史",
@@ -3168,17 +3289,6 @@
       "type": "model",
       "route": "models/black-box-assetization",
       "summary": "把本来难以估值、难以穿透甚至本该暴露风险的东西，装进平台、基金或体外结构里，重新包装成可融资、可讲故事、可继续吸钱的资产。",
-      "status": null,
-      "degree": 8
-    },
-    {
-      "id": "concept:technical-shortcut",
-      "key": "technical-shortcut",
-      "label": "技术捷径",
-      "fullLabel": "技术捷径",
-      "type": "concept",
-      "route": "concepts/technical-shortcut",
-      "summary": "抄近路的技术选择能早一步落地、早一步赚钱，代价往往留到后面，变成甩不掉的包袱。",
       "status": null,
       "degree": 8
     },
@@ -3260,13 +3370,13 @@
       "degree": 8
     },
     {
-      "id": "theme:cash-optionality-and-liquidity-anxiety",
-      "key": "cash-optionality-and-liquidity-anxiety",
-      "label": "现金为王与流动性焦虑",
-      "fullLabel": "现金为王与流动性焦虑",
-      "type": "theme",
-      "route": "themes/cash-optionality-and-liquidity-anxiety",
-      "summary": "波动大、信任低的时候，手里随时能用的现金比账面资产更能给人安全。",
+      "id": "model:middle-class-replacement-cycle",
+      "key": "middle-class-replacement-cycle",
+      "label": "新旧中产置换",
+      "fullLabel": "新旧中产置换",
+      "type": "model",
+      "route": "models/middle-class-replacement-cycle",
+      "summary": "新旧中产置换解释一个社会怎样用更可控的体制型中产，替换掉靠市场打拼、财富外流不可控的老中产，从而把财富和消费重新锚定在国内。",
       "status": null,
       "degree": 8
     },
@@ -3344,17 +3454,6 @@
       "type": "episode",
       "route": "episodes/EP007",
       "summary": "王健林被限高一天又解除。他这代企业家手里没有技术，会的是跟政府、地方和银行达成潜规则，替各方扛着杠杆和风险，是变相的政府工具。这套认知已经跟社会脱节。王健林式的人并没有消失，均和集团的何旗做产业园，把国家、地方和银行想要的揉成一个故事，拿到钱就跑到了国外。赔了小一千亿的电车老板，也还有各方捧着。限高更像地方上一股势力在试探，像鬣狗看大象虚弱到什么程度。这代老板早把一部分财富转去国外，真正难熬的是精神上的反噬。",
-      "status": "curated",
-      "degree": 8
-    },
-    {
-      "id": "episode:EP008",
-      "key": "EP008",
-      "label": "EP008",
-      "fullLabel": "EP008 · 上海千亿企业爆雷背后真相，均和集团与政府地方债的阴谋。",
-      "type": "episode",
-      "route": "episodes/EP008",
-      "summary": "均和集团是地方政府的新宠。它不做真产业，只做匹配地方需求的生意。自称一年做 2300 亿大宗贸易，跟城投按 51/49 合资。空对空贸易抬高营业额，偿债能力做大，地方债多发。再落一个产业园把假戏做真。银行、信托、高净值个人被卷进龙卷风式现金流。没有真实利润，钱却持续出境。上交所要求贸易收入占比超三成的发债城投说清客户和供应商是不是关联方，关联交易被穿透，2025 年正式暴雷。地方政府也怀疑过，可一任只有五年，比均和还急着吃这块烧饼。增长的需求和现实差得越远，这类骗子越容易被当成新的增长动力。",
       "status": "curated",
       "degree": 8
     },
@@ -3513,17 +3612,6 @@
       "degree": 8
     },
     {
-      "id": "episode:EP116",
-      "key": "EP116",
-      "label": "EP116",
-      "fullLabel": "EP116 · 新加坡总理访中不回祖宅，藏在背后的政治智慧与人生格局。吾心安处即故乡？",
-      "type": "episode",
-      "route": "episodes/EP116",
-      "summary": "据说新加坡领导人访问中国已超过五十次，中文说得好，也都说自己是华人后裔，却几乎没有人回过祖籍地、进过自家祖宅。黄循财到海南开论坛，离祖籍地文昌只有几十公里，照样没去。网上有人因此骂他们忘本，可对一个华人占七成四的多民族小国，领导人回乡认祖，会被国内少数族裔和周边的穆斯林国家读成种族站队，几十年攒下的中立一次就破，这是关乎国家生死的大事。放到个人身上也一样，知道自己从哪里来和选择到哪里去是两件事，心安、能创造价值的地方就是故乡。",
-      "status": "curated",
-      "degree": 8
-    },
-    {
       "id": "episode:EP122",
       "key": "EP122",
       "label": "EP122",
@@ -3667,17 +3755,6 @@
       "degree": 8
     },
     {
-      "id": "episode:EP231",
-      "key": "EP231",
-      "label": "EP231",
-      "fullLabel": "EP231 · 华删派神剑撞杆起火！139公里时速的剑冢疑点重重，“爱国”门派还是“害国”团伙？",
-      "type": "episode",
-      "route": "episodes/EP231",
-      "summary": "2026 年 10 月 17 日深夜，陕西神木一辆问界撞上路口的交通灯立柱，两三秒火就包住了整辆车，司机没能逃出来。问界的说明是人工驾驶、车速 139.1 公里、起火来自线路短路和油液泄漏，跟电池无关，言下之意全是开车人的错。可监控画面里车一直在刹车减速，撞杆时看着只有三四十公里，铁杆子一点没弯，车却烧到只剩架子。速度是真是假，质量都说不过去。一年前余承东（推测）还在讽刺别家起火，如今轮到自己就怪司机。拿爱国给一家企业撑腰，耗掉的是大家对国产品牌的信任。",
-      "status": "curated",
-      "degree": 8
-    },
-    {
       "id": "episode:EP232",
       "key": "EP232",
       "label": "EP232",
@@ -3689,35 +3766,13 @@
       "degree": 8
     },
     {
-      "id": "episode:EP233",
-      "key": "EP233",
-      "label": "EP233",
-      "fullLabel": "EP233 · 武契奇败选！不是票仓崩了，是塞尔维亚沉默的大多数终于出手了！",
+      "id": "episode:EP248",
+      "key": "EP248",
+      "label": "EP248",
+      "fullLabel": "EP248 · 车圈“桃谷六仙”是谁？从手撕烂车到奉旨评测，五行山还是紧箍咒？",
       "type": "episode",
-      "route": "episodes/EP233",
-      "summary": "塞尔维亚 10 月 25 日提前举行议会选举，执政十几年的武契奇和前进党丢掉了议会多数，学生名单拿下 250 席里的 140 席。前进党的铁杆票仓其实没怎么丢，变的是投票率，从上一届的五成多涨到将近七成。多出来的一成多选民，原来觉得投了也没用，这次几乎都投给了学生。学生没钱也没成熟的竞选团队，骑着自行车一个村一个村去找老百姓聊，补上了老党离基层越来越远留下的空当。执政越久积怨越多，能用选票换掉执政党，积怨就有了不流血的去处。",
-      "status": "curated",
-      "degree": 8
-    },
-    {
-      "id": "episode:EP235",
-      "key": "EP235",
-      "label": "EP235",
-      "fullLabel": "EP235 · 先有法还是先有国？波兰政坛动荡对照韩国危机，看懂东西政治文明底层逻辑。",
-      "type": "episode",
-      "route": "episodes/EP235",
-      "summary": "2026 年 10 月底，波兰宪法法院乱成一团。议会今年选出八名新法官，总统纳夫罗茨基拒绝为其中五人主持宣誓，执政联盟和总统一方互指对方夺权，楼里还起了推搡。可两边争的始终是规则怎么解释，没人想靠军队拿下对方。两年前韩国总统尹锡悦同样被朝野对立困住，第一反应却是宣布戒严，跳出制度去压平矛盾。两国宪政转型都只有三四十年，危机里走向相反，差别在文明底色。欧洲先有法后有国，东亚先有国后有法。制度可以照搬，对规则的敬畏要上百年才攒得下来，危机时刻守得住法治才算成熟。",
-      "status": "curated",
-      "degree": 8
-    },
-    {
-      "id": "episode:EP236",
-      "key": "EP236",
-      "label": "EP236",
-      "fullLabel": "EP236 · 人民币大升值！是什么原因？背后有什么逻辑？对普通人有什么影响？",
-      "type": "episode",
-      "route": "episodes/EP236",
-      "summary": "今年以来人民币对美元累计涨了 4.5% 以上，一度创下近三年新高。按课本上的利率平价，这波行情说不通。中国十年期国债收益率 1.63%，美国还在 5% 以上，利差倒挂约 350 个基点，人民币本该承压贬值。企业扎堆结汇是升值预期的产物，算不上源头。国内要靠低利率化债，利率加不上去，钱就有往外跑吃利息的动力，剩下的办法是让人民币每年稳步升值，正好抵掉利差。聪明钱看懂方向后从离岸市场抢跑，涨得比计划快，央行反过来给升值降温。对普通人来说，追涨杀跌是最大的误区。",
+      "route": "episodes/EP248",
+      "summary": "汽车圈里有一类评测平台，不造车也不站队，专门花钱做急刹和碰撞这种破坏性测试，懂车帝（推测）是最出名的一家。10 月它测出尊界 V800 刹车踏板支架断裂，华为系最贵的车当众出了问题，平台随后被重点针对。11 月下旬，懂车帝按 6 月出台的《网络测评活动规范》改了发布规则，个人体验要全程标注，硬核实测要有资质或跟持证机构合作。车企急着弯道超车，像二战日本的零式战斗机一样先砍掉防护，替开车的人验货的那一方，反倒先被管了起来。",
       "status": "curated",
       "degree": 8
     },
@@ -3843,6 +3898,17 @@
       "degree": 7
     },
     {
+      "id": "theme:homeland-and-civic-belonging",
+      "key": "homeland-and-civic-belonging",
+      "label": "故乡想象与公民归属",
+      "fullLabel": "故乡想象与公民归属",
+      "type": "theme",
+      "route": "themes/homeland-and-civic-belonging",
+      "summary": "祖籍、血缘和现在住的地方，哪一个才算故乡。一个人可以自己选，一个国家的领导人往往选不了。",
+      "status": null,
+      "degree": 7
+    },
+    {
       "id": "concept:compliance-cost-gap",
       "key": "compliance-cost-gap",
       "label": "合规成本落差",
@@ -3905,17 +3971,6 @@
       "type": "theme",
       "route": "themes/hidden-costs",
       "summary": "消费者付的价格里，有多少在承担企业和产业链背后看不见的成本。",
-      "status": null,
-      "degree": 7
-    },
-    {
-      "id": "model:middle-class-replacement-cycle",
-      "key": "middle-class-replacement-cycle",
-      "label": "新旧中产置换",
-      "fullLabel": "新旧中产置换",
-      "type": "model",
-      "route": "models/middle-class-replacement-cycle",
-      "summary": "新旧中产置换解释一个社会怎样用更可控的体制型中产，替换掉靠市场打拼、财富外流不可控的老中产，从而把财富和消费重新锚定在国内。",
       "status": null,
       "degree": 7
     },
@@ -4316,13 +4371,13 @@
       "degree": 7
     },
     {
-      "id": "episode:EP248",
-      "key": "EP248",
-      "label": "EP248",
-      "fullLabel": "EP248 · 车圈“桃谷六仙”是谁？从手撕烂车到奉旨评测，五行山还是紧箍咒？",
+      "id": "episode:EP250",
+      "key": "EP250",
+      "label": "EP250",
+      "fullLabel": "EP250 · 印尼扣中国出发货船！405吨火箭原料+数百万SIM卡，东南亚火药桶引信已燃！",
       "type": "episode",
-      "route": "episodes/EP248",
-      "summary": "汽车圈里有一类评测平台，不造车也不站队，专门花钱做急刹和碰撞这种破坏性测试，懂车帝（推测）是最出名的一家。10 月它测出尊界 V800 刹车踏板支架断裂，华为系最贵的车当众出了问题，平台随后被重点针对。11 月下旬，懂车帝按 6 月出台的《网络测评活动规范》改了发布规则，个人体验要全程标注，硬核实测要有资质或跟持证机构合作。车企急着弯道超车，像二战日本的零式战斗机一样先砍掉防护，替开车的人验货的那一方，反倒先被管了起来。",
+      "route": "episodes/EP250",
+      "summary": "2026 年 11 月，印尼海军在北苏门答腊外海扣下一艘从连云港出发的杂货船，船上有 405 吨高氯酸钠和几百万张空白 SIM 卡。舆论一边说中国出口违禁品被抓，一边说印尼故意设伏，两种说法都没碰到要害。这艘船登记被暂停，十几天的航程漂了两个月，申报的孟加拉国也没收到它的进口舱单，是一艘典型的影子船。两样货放在一起，指向低烈度冲突里的炸药和通信。东南亚的灰色贸易已经做到世界级体量，出问题的国家越来越多，亚洲正走近欧洲一战前的那个关口。",
       "status": "curated",
       "degree": 7
     },
@@ -4345,6 +4400,17 @@
       "type": "theme",
       "route": "themes/bullshit-politics-and-historical-narratives",
       "summary": "不在乎真假、只在乎立场和情绪的说法，怎样被拿来讲历史、讲国家输赢，煽起一阵情绪。",
+      "status": null,
+      "degree": 6
+    },
+    {
+      "id": "theme:growth-and-family-boundaries",
+      "key": "growth-and-family-boundaries",
+      "label": "成长与亲情边界",
+      "fullLabel": "成长与亲情边界",
+      "type": "theme",
+      "route": "themes/growth-and-family-boundaries",
+      "summary": "一个人怎样从父母和权威里长出来，父母又怎样在孩子面前守住或者交出自己的位置。",
       "status": null,
       "degree": 6
     },
@@ -4393,13 +4459,13 @@
       "degree": 6
     },
     {
-      "id": "theme:homeland-and-civic-belonging",
-      "key": "homeland-and-civic-belonging",
-      "label": "故乡想象与公民归属",
-      "fullLabel": "故乡想象与公民归属",
-      "type": "theme",
-      "route": "themes/homeland-and-civic-belonging",
-      "summary": "祖籍、血缘和现在住的地方，哪一个才算故乡。一个人可以自己选，一个国家的领导人往往选不了。",
+      "id": "concept:wage-demand-loop",
+      "key": "wage-demand-loop",
+      "label": "工资需求循环",
+      "fullLabel": "工资需求循环",
+      "type": "concept",
+      "route": "concepts/wage-demand-loop",
+      "summary": "工资对单个企业是成本，所有企业的工资加起来是整个市场的购买力。把工资压到底，压掉的是自己的买家。",
       "status": null,
       "degree": 6
     },
@@ -4789,13 +4855,13 @@
       "degree": 6
     },
     {
-      "id": "episode:EP250",
-      "key": "EP250",
-      "label": "EP250",
-      "fullLabel": "EP250 · 印尼扣中国出发货船！405吨火箭原料+数百万SIM卡，东南亚火药桶引信已燃！",
+      "id": "episode:EP247",
+      "key": "EP247",
+      "label": "EP247",
+      "fullLabel": "EP247 · 中国失欧盟最亲密伙伴，西班牙贸易投资电车迎巨大变数！",
       "type": "episode",
-      "route": "episodes/EP250",
-      "summary": "2026 年 11 月，印尼海军在北苏门答腊外海扣下一艘从连云港出发的杂货船，船上有 405 吨高氯酸钠和几百万张空白 SIM 卡。舆论一边说中国出口违禁品被抓，一边说印尼故意设伏，两种说法都没碰到要害。这艘船登记被暂停，十几天的航程漂了两个月，申报的孟加拉国也没收到它的进口舱单，是一艘典型的影子船。两样货放在一起，指向低烈度冲突里的炸药和通信。东南亚的灰色贸易已经做到世界级体量，出问题的国家越来越多，亚洲正走近欧洲一战前的那个关口。",
+      "route": "episodes/EP247",
+      "summary": "11 月 29 日西班牙提前大选，执政八年的桑切斯认输，中右翼人民党和极右翼呼声党合起来拿下议会过半席位，呼声党有望成为佛朗哥之后第一个进中央政府的极右翼。过去八年，西班牙是欧盟大国里对中国最温和的一个，对接一带一路，欢迎中国车企和电池厂落地，欧盟表决电车关税时投了弃权。新政府大概率向欧盟主流路线靠拢，贸易、投资和电车都要重新定价。地方上的右翼照样替宁德时代的电池厂说话，就业排在意识形态前面，脱钩不会一夜发生。欧洲右转已经落地，极右翼进入主流还在半路上。",
       "status": "curated",
       "degree": 6
     },
@@ -4829,17 +4895,6 @@
       "type": "concept",
       "route": "concepts/property-boundary-literacy",
       "summary": "进一个地方、买一件东西之前，先弄清它归谁，由此判断谁有权定规矩、规矩什么时候可以挑战。",
-      "status": null,
-      "degree": 5
-    },
-    {
-      "id": "theme:growth-and-family-boundaries",
-      "key": "growth-and-family-boundaries",
-      "label": "成长与亲情边界",
-      "fullLabel": "成长与亲情边界",
-      "type": "theme",
-      "route": "themes/growth-and-family-boundaries",
-      "summary": "一个人怎样从父母和权威里长出来，父母又怎样在孩子面前守住或者交出自己的位置。",
       "status": null,
       "degree": 5
     },
@@ -4895,17 +4950,6 @@
       "type": "concept",
       "route": "concepts/welfare-ratchet",
       "summary": "补贴和福利只能加不能减。经济做好选民不一定加分，砍福利一定下台，政客被锁进透支未来的短期维稳。",
-      "status": null,
-      "degree": 5
-    },
-    {
-      "id": "concept:wage-demand-loop",
-      "key": "wage-demand-loop",
-      "label": "工资需求循环",
-      "fullLabel": "工资需求循环",
-      "type": "concept",
-      "route": "concepts/wage-demand-loop",
-      "summary": "工资对单个企业是成本，所有企业的工资加起来是整个市场的购买力。把工资压到底，压掉的是自己的买家。",
       "status": null,
       "degree": 5
     },
@@ -5082,6 +5126,17 @@
       "type": "concept",
       "route": "concepts/market-discipline-failure",
       "summary": "市场惩戒失效指规则被明显挑战后，法律、监管、审计和价格反应都没有让违规者付出足够代价。",
+      "status": null,
+      "degree": 5
+    },
+    {
+      "id": "concept:data-fetishism",
+      "key": "data-fetishism",
+      "label": "数据崇拜",
+      "fullLabel": "数据崇拜",
+      "type": "concept",
+      "route": "concepts/data-fetishism",
+      "summary": "把数据、表格、术语和科学的样子当成真理本身，有数字、有来源就信。",
       "status": null,
       "degree": 5
     },
@@ -5471,17 +5526,6 @@
       "degree": 5
     },
     {
-      "id": "episode:EP247",
-      "key": "EP247",
-      "label": "EP247",
-      "fullLabel": "EP247 · 中国失欧盟最亲密伙伴，西班牙贸易投资电车迎巨大变数！",
-      "type": "episode",
-      "route": "episodes/EP247",
-      "summary": "11 月 29 日西班牙提前大选，执政八年的桑切斯认输，中右翼人民党和极右翼呼声党合起来拿下议会过半席位，呼声党有望成为佛朗哥之后第一个进中央政府的极右翼。过去八年，西班牙是欧盟大国里对中国最温和的一个，对接一带一路，欢迎中国车企和电池厂落地，欧盟表决电车关税时投了弃权。新政府大概率向欧盟主流路线靠拢，贸易、投资和电车都要重新定价。地方上的右翼照样替宁德时代的电池厂说话，就业排在意识形态前面，脱钩不会一夜发生。欧洲右转已经落地，极右翼进入主流还在半路上。",
-      "status": "curated",
-      "degree": 5
-    },
-    {
       "id": "episode:EP249",
       "key": "EP249",
       "label": "EP249",
@@ -5489,6 +5533,17 @@
       "type": "episode",
       "route": "episodes/EP249",
       "summary": "泰国在外人眼里是沙滩、寺庙和微笑，政治却已经走到一个危险的关口。拉玛十世继位后王室威望一路往下掉，王室、军方和老贵族靠法院和军队守着旧秩序。他信家族一次次赢下选举，又一次次被推翻，2026 年 2 月大选跌到第三。自豪泰党成了第一大党，年轻人撑起的人民党稳居第二。2025 年泰柬边境两度大规模交火，正赶上佩通坦录音门，民族主义情绪帮保守派赢了大选。年轻人的不满找不到制度出口，泰国成了东南亚最不稳的变量之一。",
+      "status": "curated",
+      "degree": 5
+    },
+    {
+      "id": "episode:EP254",
+      "key": "EP254",
+      "label": "EP254",
+      "fullLabel": "EP254 · 新加坡2200万次网络攻击下的万亿生意！AI公司成背后推手？30天7亿次网攻是电诈升级版！",
+      "type": "episode",
+      "route": "episodes/EP254",
+      "summary": "过去 30 天，东亚和东南亚被网络攻击 7 亿多次，新加坡一地就拦下 2200 万次。没有证据说哪家主流 AI 公司在故意放毒、组织勒索，可 AI 把攻击的成本砍到了底。技术平平的人借工具就能批量写钓鱼信息、找漏洞、谈赎金，搞电诈的人马换个行当就能接着干，开源模型又把底座直接交了出去。防守一方只能加钱升级，量子计算还悬在密码体系头上，比特币已经先跌了一轮。安全从锦上添花变成按月交钱的刚需，有人赚创新的钱，有人赚恐惧的钱。",
       "status": "curated",
       "degree": 5
     },
@@ -5610,6 +5665,17 @@
       "type": "model",
       "route": "models/layered-market",
       "summary": "分层市场说明同一大市场内部，不同层级拥有不同价格、流动性和预期。",
+      "status": null,
+      "degree": 4
+    },
+    {
+      "id": "theme:public-service-downgrading",
+      "key": "public-service-downgrading",
+      "label": "公共服务降标与治理后果",
+      "fullLabel": "公共服务降标与治理后果",
+      "type": "theme",
+      "route": "themes/public-service-downgrading",
+      "summary": "公共医疗的水平怎样被一步步压低。有的是为了把医保的账做平，有的是追责把风险全压到了一线医生身上。",
       "status": null,
       "degree": 4
     },
@@ -5775,17 +5841,6 @@
       "type": "concept",
       "route": "concepts/honest-player-exit",
       "summary": "一个行业里守规矩的人先亏钱、先退出，留下来的人未必更坏，是被筛出来的那一批。",
-      "status": null,
-      "degree": 4
-    },
-    {
-      "id": "concept:data-fetishism",
-      "key": "data-fetishism",
-      "label": "数据崇拜",
-      "fullLabel": "数据崇拜",
-      "type": "concept",
-      "route": "concepts/data-fetishism",
-      "summary": "把数据、表格、术语和科学的样子当成真理本身，有数字、有来源就信。",
       "status": null,
       "degree": 4
     },
@@ -6109,6 +6164,17 @@
       "degree": 4
     },
     {
+      "id": "episode:EP252",
+      "key": "EP252",
+      "label": "EP252",
+      "fullLabel": "EP252 · 华删派洗白黑衣人？撕正派遮羞布，逼全江湖一起比烂！",
+      "type": "episode",
+      "route": "episodes/EP252",
+      "summary": "12 月 2 日华为在东莞给鸿蒙团队发奖，6 万多名正式员工工资升一等，9356 名研发 OD 人员拿到相当于两个月工资的特别激励。OD 的合同签在外包公司，派活、考核、培训和去留却都由华为说了算。干活时随叫随到，出了事责任算在外包公司头上。劳务派遣有一条不超过用工总量一成的线，这回公开受奖的 OD 已占一成三。把名单摆上台面是在试探底线，没人出声，更多正式岗位会换成 OD，守规矩的企业用工成本更高，整个行业被逼着比谁更没底线。",
+      "status": "curated",
+      "degree": 4
+    },
+    {
       "id": "episode:EP253",
       "key": "EP253",
       "label": "EP253",
@@ -6116,17 +6182,6 @@
       "type": "episode",
       "route": "episodes/EP253",
       "summary": "新加坡航空持有印度航空 25.1% 的股份，印航连年巨亏，新航跟着分担，网上又传是淡马锡的印度裔高层在背后推动。新航几十年投外国航司几乎没赚过钱，维珍大西洋、新西兰航空和两家澳洲航司都是亏本离场，可它越亏越投。新航没有一条国内航线，客流全靠国际和中转，只守樟宜一个枢纽，增长迟早到头。入股外国航司换来的是航权、机场时刻和当地客流，收益记在新航自己的主干航线上。主业一年赚二三十亿新元，这笔亏损扛得住。族裔传言也对不上淡马锡的人事和投票流程。",
-      "status": "curated",
-      "degree": 4
-    },
-    {
-      "id": "episode:EP254",
-      "key": "EP254",
-      "label": "EP254",
-      "fullLabel": "EP254 · 新加坡2200万次网络攻击下的万亿生意！AI公司成背后推手？30天7亿次网攻是电诈升级版！",
-      "type": "episode",
-      "route": "episodes/EP254",
-      "summary": "过去 30 天，东亚和东南亚被网络攻击 7 亿多次，新加坡一地就拦下 2200 万次。没有证据说哪家主流 AI 公司在故意放毒、组织勒索，可 AI 把攻击的成本砍到了底。技术平平的人借工具就能批量写钓鱼信息、找漏洞、谈赎金，搞电诈的人马换个行当就能接着干，开源模型又把底座直接交了出去。防守一方只能加钱升级，量子计算还悬在密码体系头上，比特币已经先跌了一轮。安全从锦上添花变成按月交钱的刚需，有人赚创新的钱，有人赚恐惧的钱。",
       "status": "curated",
       "degree": 4
     },
@@ -6307,13 +6362,13 @@
       "degree": 3
     },
     {
-      "id": "theme:public-service-downgrading",
-      "key": "public-service-downgrading",
-      "label": "公共服务降标与治理后果",
-      "fullLabel": "公共服务降标与治理后果",
-      "type": "theme",
-      "route": "themes/public-service-downgrading",
-      "summary": "公共医疗的水平怎样被一步步压低。有的是为了把医保的账做平，有的是追责把风险全压到了一线医生身上。",
+      "id": "concept:wage-consumption-loop",
+      "key": "wage-consumption-loop",
+      "label": "工资消费循环",
+      "fullLabel": "工资消费循环",
+      "type": "concept",
+      "route": "concepts/wage-consumption-loop",
+      "summary": "工人的工资同时是企业的成本和市场的购买力，收入涨上去，买东西的人才多起来。",
       "status": null,
       "degree": 3
     },
@@ -6417,6 +6472,17 @@
       "degree": 3
     },
     {
+      "id": "concept:invoice-economy",
+      "key": "invoice-economy",
+      "label": "开票经济",
+      "fullLabel": "开票经济",
+      "type": "concept",
+      "route": "concepts/invoice-economy",
+      "summary": "空壳公司、虚开发票和税收返还能堆出漂亮数字，却未必创造真实商品、服务和财富。",
+      "status": null,
+      "degree": 3
+    },
+    {
       "id": "concept:inventory-banking",
       "key": "inventory-banking",
       "label": "库存银行化",
@@ -6457,6 +6523,17 @@
       "type": "theme",
       "route": "themes/elder-support-and-distributive-justice",
       "summary": "养老金涨多少、钱先给谁，看得出一个社会怎样对待老去的普通人。",
+      "status": null,
+      "degree": 3
+    },
+    {
+      "id": "model:two-step-rightward-shift",
+      "key": "two-step-rightward-shift",
+      "label": "两步右转",
+      "fullLabel": "两步右转",
+      "type": "model",
+      "route": "models/two-step-rightward-shift",
+      "summary": "欧洲政坛往右走分两步，先是中左翼退场、中右翼接盘，再是中右翼被民粹带着继续往右，极右翼从配角变成主角。",
       "status": null,
       "degree": 3
     },
@@ -6611,6 +6688,17 @@
       "type": "concept",
       "route": "concepts/lying-flat-country",
       "summary": "大量绝缘个体以相似生存逻辑和价值判断形成的无形退出共同体。",
+      "status": null,
+      "degree": 3
+    },
+    {
+      "id": "concept:pseudo-confidence",
+      "key": "pseudo-confidence",
+      "label": "伪自信",
+      "fullLabel": "伪自信",
+      "type": "concept",
+      "route": "concepts/pseudo-confidence",
+      "summary": "看着强硬，底下靠别人的确认和攻击姿态来盖住自己的不安。",
       "status": null,
       "degree": 3
     },
@@ -6890,17 +6978,6 @@
       "degree": 3
     },
     {
-      "id": "episode:EP252",
-      "key": "EP252",
-      "label": "EP252",
-      "fullLabel": "EP252 · 华删派洗白黑衣人？撕正派遮羞布，逼全江湖一起比烂！",
-      "type": "episode",
-      "route": "episodes/EP252",
-      "summary": "12 月 2 日华为在东莞给鸿蒙团队发奖，6 万多名正式员工工资升一等，9356 名研发 OD 人员拿到相当于两个月工资的特别激励。OD 的合同签在外包公司，派活、考核、培训和去留却都由华为说了算。干活时随叫随到，出了事责任算在外包公司头上。劳务派遣有一条不超过用工总量一成的线，这回公开受奖的 OD 已占一成三。把名单摆上台面是在试探底线，没人出声，更多正式岗位会换成 OD，守规矩的企业用工成本更高，整个行业被逼着比谁更没底线。",
-      "status": "curated",
-      "degree": 3
-    },
-    {
       "id": "concept:haven-inversion",
       "key": "haven-inversion",
       "label": "避风港反转",
@@ -6930,6 +7007,17 @@
       "type": "theme",
       "route": "themes/catering-pricing-logic",
       "summary": "一家餐厅的菜价里，除了食材和人工，还压着咨询费、品牌符号和背后资本的退出时间表。",
+      "status": null,
+      "degree": 2
+    },
+    {
+      "id": "concept:testing-licensing",
+      "key": "testing-licensing",
+      "label": "测评准入",
+      "fullLabel": "测评准入",
+      "type": "concept",
+      "route": "concepts/testing-licensing",
+      "summary": "公开说一样产品好不好的资格，被收到持证机构手里，没证的人只能讲个人感受。",
       "status": null,
       "degree": 2
     },
@@ -7077,17 +7165,6 @@
       "degree": 2
     },
     {
-      "id": "concept:wage-consumption-loop",
-      "key": "wage-consumption-loop",
-      "label": "工资消费循环",
-      "fullLabel": "工资消费循环",
-      "type": "concept",
-      "route": "concepts/wage-consumption-loop",
-      "summary": "工人的工资同时是企业的成本和市场的购买力，收入涨上去，买东西的人才多起来。",
-      "status": null,
-      "degree": 2
-    },
-    {
       "id": "concept:corporate-identity-shift",
       "key": "corporate-identity-shift",
       "label": "公司身份迁移",
@@ -7187,6 +7264,17 @@
       "degree": 2
     },
     {
+      "id": "concept:rate-gap-offset-appreciation",
+      "key": "rate-gap-offset-appreciation",
+      "label": "汇率补利差",
+      "fullLabel": "汇率补利差",
+      "type": "concept",
+      "route": "concepts/rate-gap-offset-appreciation",
+      "summary": "本国利率比外国低又不能加息时，让本币按大致等于利差的速度慢慢升值，换成外币多拿的利息被汇率吃掉，钱就没有理由往外跑。",
+      "status": null,
+      "degree": 2
+    },
+    {
       "id": "concept:envy-driven-smear",
       "key": "envy-driven-smear",
       "label": "嫉妒驱动的污名化",
@@ -7238,17 +7326,6 @@
       "type": "concept",
       "route": "concepts/education-outsourcing",
       "summary": "父母把管教孩子的责任连同判断一起交给学校或机构，用付钱和配合换取免责。",
-      "status": null,
-      "degree": 2
-    },
-    {
-      "id": "concept:invoice-economy",
-      "key": "invoice-economy",
-      "label": "开票经济",
-      "fullLabel": "开票经济",
-      "type": "concept",
-      "route": "concepts/invoice-economy",
-      "summary": "空壳公司、虚开发票和税收返还能堆出漂亮数字，却未必创造真实商品、服务和财富。",
       "status": null,
       "degree": 2
     },
@@ -7330,17 +7407,6 @@
       "degree": 2
     },
     {
-      "id": "model:two-step-rightward-shift",
-      "key": "two-step-rightward-shift",
-      "label": "两步右转",
-      "fullLabel": "两步右转",
-      "type": "model",
-      "route": "models/two-step-rightward-shift",
-      "summary": "欧洲政坛往右走分两步，先是中左翼退场、中右翼接盘，再是中右翼被民粹带着继续往右，极右翼从配角变成主角。",
-      "status": null,
-      "degree": 2
-    },
-    {
       "id": "concept:pendulum-trap",
       "key": "pendulum-trap",
       "label": "两极摇摆困局",
@@ -7348,6 +7414,17 @@
       "type": "concept",
       "route": "concepts/pendulum-trap",
       "summary": "社会在不公的自由和低效的监管之间来回摆，两头挨打的都是普通人。EP186 给的出路是一条红线，人的生命和尊严排在效率前面。",
+      "status": null,
+      "degree": 2
+    },
+    {
+      "id": "concept:rooting-in-place",
+      "key": "rooting-in-place",
+      "label": "落地生根胜过落叶归根",
+      "fullLabel": "落地生根胜过落叶归根",
+      "type": "concept",
+      "route": "concepts/rooting-in-place",
+      "summary": "一个人的根不在祖先生活过的故土，而在对自己好、能真正生活下去的地方。",
       "status": null,
       "degree": 2
     },
@@ -7627,17 +7704,6 @@
       "degree": 2
     },
     {
-      "id": "concept:pseudo-confidence",
-      "key": "pseudo-confidence",
-      "label": "伪自信",
-      "fullLabel": "伪自信",
-      "type": "concept",
-      "route": "concepts/pseudo-confidence",
-      "summary": "看着强硬，底下靠别人的确认和攻击姿态来盖住自己的不安。",
-      "status": null,
-      "degree": 2
-    },
-    {
       "id": "concept:civilization-culture-split",
       "key": "civilization-culture-split",
       "label": "文化与文明分离",
@@ -7744,6 +7810,17 @@
       "type": "concept",
       "route": "concepts/world-as-hinterland",
       "summary": "国土小又没纵深的国家，把港口、航线和金融网络接上全世界，让别国的生意和利益都压在自己身上，靠别人离不开它来换安全。",
+      "status": null,
+      "degree": 2
+    },
+    {
+      "id": "concept:price-without-market",
+      "key": "price-without-market",
+      "label": "有价无市资产",
+      "fullLabel": "有价无市资产",
+      "type": "concept",
+      "route": "concepts/price-without-market",
+      "summary": "账面上有一个评估价，市场上却没有人按这个价买，想卖卖不掉的资产。",
       "status": null,
       "degree": 2
     },
@@ -7964,17 +8041,6 @@
       "type": "concept",
       "route": "concepts/table-order-shift",
       "summary": "酒桌上由谁定喝什么，从官最大、岁数最大的人，换成了年轻人先问同桌女生。白酒的销量跟着这套规矩一起变。",
-      "status": null,
-      "degree": 1
-    },
-    {
-      "id": "concept:testing-licensing",
-      "key": "testing-licensing",
-      "label": "测评准入",
-      "fullLabel": "测评准入",
-      "type": "concept",
-      "route": "concepts/testing-licensing",
-      "summary": "公开说一样产品好不好的资格，被收到持证机构手里，没证的人只能讲个人感受。",
       "status": null,
       "degree": 1
     },
@@ -8276,17 +8342,6 @@
       "degree": 1
     },
     {
-      "id": "concept:rate-gap-offset-appreciation",
-      "key": "rate-gap-offset-appreciation",
-      "label": "汇率补利差",
-      "fullLabel": "汇率补利差",
-      "type": "concept",
-      "route": "concepts/rate-gap-offset-appreciation",
-      "summary": "本国利率比外国低又不能加息时，让本币按大致等于利差的速度慢慢升值，换成外币多拿的利息被汇率吃掉，钱就没有理由往外跑。",
-      "status": null,
-      "degree": 1
-    },
-    {
       "id": "concept:currency-credit-collapse",
       "key": "currency-credit-collapse",
       "label": "货币信用崩塌",
@@ -8514,17 +8569,6 @@
       "type": "concept",
       "route": "concepts/liquidity-lockup",
       "summary": "用一点补贴或优惠，把普通家庭随时能用的现金换成房子、长期存单这类一时拿不出来的资产，金融体系再拿这笔被锁住的钱做底子往外放大。",
-      "status": null,
-      "degree": 1
-    },
-    {
-      "id": "concept:rooting-in-place",
-      "key": "rooting-in-place",
-      "label": "落地生根胜过落叶归根",
-      "fullLabel": "落地生根胜过落叶归根",
-      "type": "concept",
-      "route": "concepts/rooting-in-place",
-      "summary": "一个人的根不在祖先生活过的故土，而在对自己好、能真正生活下去的地方。",
       "status": null,
       "degree": 1
     },
@@ -9053,17 +9097,6 @@
       "type": "concept",
       "route": "concepts/hidden-labor-subsidy",
       "summary": "项目看似低成本，实际靠基层人员、志愿者和公共部门的隐形时间来补贴。",
-      "status": null,
-      "degree": 1
-    },
-    {
-      "id": "concept:price-without-market",
-      "key": "price-without-market",
-      "label": "有价无市资产",
-      "fullLabel": "有价无市资产",
-      "type": "concept",
-      "route": "concepts/price-without-market",
-      "summary": "账面上有一个评估价，市场上却没有人按这个价买，想卖卖不掉的资产。",
       "status": null,
       "degree": 1
     },
@@ -19311,6 +19344,11 @@
     },
     {
       "source": "live:LIVE006",
+      "target": "episode:EP141",
+      "kind": "live-episode"
+    },
+    {
+      "source": "live:LIVE006",
       "target": "concept:chokepoint-leverage",
       "kind": "live-concept"
     },
@@ -19353,11 +19391,6 @@
       "source": "live:LIVE006",
       "target": "theme:local-government-financialization",
       "kind": "live-theme"
-    },
-    {
-      "source": "live:LIVE006",
-      "target": "episode:EP141",
-      "kind": "live-episode"
     },
     {
       "source": "live:LIVE007",
@@ -24365,6 +24398,11 @@
       "kind": "live-theme"
     },
     {
+      "source": "live:LIVE049",
+      "target": "episode:EP225",
+      "kind": "live-episode"
+    },
+    {
       "source": "live:LIVE050",
       "target": "episode:EP044",
       "kind": "live-episode"
@@ -25982,6 +26020,256 @@
     {
       "source": "live:LIVE068",
       "target": "theme:charity-and-moral-capital",
+      "kind": "live-theme"
+    },
+    {
+      "source": "live:LIVE069",
+      "target": "episode:EP155",
+      "kind": "live-episode"
+    },
+    {
+      "source": "live:LIVE069",
+      "target": "episode:EP168",
+      "kind": "live-episode"
+    },
+    {
+      "source": "live:LIVE069",
+      "target": "episode:EP225",
+      "kind": "live-episode"
+    },
+    {
+      "source": "live:LIVE069",
+      "target": "episode:EP231",
+      "kind": "live-episode"
+    },
+    {
+      "source": "live:LIVE069",
+      "target": "episode:EP233",
+      "kind": "live-episode"
+    },
+    {
+      "source": "live:LIVE069",
+      "target": "episode:EP235",
+      "kind": "live-episode"
+    },
+    {
+      "source": "live:LIVE069",
+      "target": "episode:EP247",
+      "kind": "live-episode"
+    },
+    {
+      "source": "live:LIVE069",
+      "target": "episode:EP248",
+      "kind": "live-episode"
+    },
+    {
+      "source": "live:LIVE069",
+      "target": "episode:EP250",
+      "kind": "live-episode"
+    },
+    {
+      "source": "live:LIVE069",
+      "target": "episode:EP254",
+      "kind": "live-episode"
+    },
+    {
+      "source": "live:LIVE069",
+      "target": "concept:testing-licensing",
+      "kind": "live-concept"
+    },
+    {
+      "source": "live:LIVE069",
+      "target": "concept:technical-shortcut",
+      "kind": "live-concept"
+    },
+    {
+      "source": "live:LIVE069",
+      "target": "model:wall-and-gray-trade-crackdown",
+      "kind": "live-model"
+    },
+    {
+      "source": "live:LIVE069",
+      "target": "model:two-step-rightward-shift",
+      "kind": "live-model"
+    },
+    {
+      "source": "live:LIVE069",
+      "target": "model:political-embedded-enterprise",
+      "kind": "live-model"
+    },
+    {
+      "source": "live:LIVE069",
+      "target": "theme:east-asia-security-realignment",
+      "kind": "live-theme"
+    },
+    {
+      "source": "live:LIVE069",
+      "target": "theme:southeast-asia-fragmentation-and-bloc-competition",
+      "kind": "live-theme"
+    },
+    {
+      "source": "live:LIVE069",
+      "target": "theme:great-power-competition-and-strategic-time",
+      "kind": "live-theme"
+    },
+    {
+      "source": "live:LIVE069",
+      "target": "theme:ev-safety-and-consumer-testing",
+      "kind": "live-theme"
+    },
+    {
+      "source": "live:LIVE070",
+      "target": "episode:EP008",
+      "kind": "live-episode"
+    },
+    {
+      "source": "live:LIVE070",
+      "target": "episode:EP156",
+      "kind": "live-episode"
+    },
+    {
+      "source": "live:LIVE070",
+      "target": "episode:EP213",
+      "kind": "live-episode"
+    },
+    {
+      "source": "live:LIVE070",
+      "target": "episode:EP236",
+      "kind": "live-episode"
+    },
+    {
+      "source": "live:LIVE070",
+      "target": "concept:rate-gap-offset-appreciation",
+      "kind": "live-concept"
+    },
+    {
+      "source": "live:LIVE070",
+      "target": "concept:phantom-growth",
+      "kind": "live-concept"
+    },
+    {
+      "source": "live:LIVE070",
+      "target": "concept:invoice-economy",
+      "kind": "live-concept"
+    },
+    {
+      "source": "live:LIVE070",
+      "target": "concept:hidden-debt",
+      "kind": "live-concept"
+    },
+    {
+      "source": "live:LIVE070",
+      "target": "concept:price-without-market",
+      "kind": "live-concept"
+    },
+    {
+      "source": "live:LIVE070",
+      "target": "model:middle-class-replacement-cycle",
+      "kind": "live-model"
+    },
+    {
+      "source": "live:LIVE070",
+      "target": "theme:local-fiscal-stress-and-hidden-debt",
+      "kind": "live-theme"
+    },
+    {
+      "source": "live:LIVE070",
+      "target": "theme:data-cosmetics-and-false-prosperity",
+      "kind": "live-theme"
+    },
+    {
+      "source": "live:LIVE070",
+      "target": "theme:big-government-and-incentive-reversal",
+      "kind": "live-theme"
+    },
+    {
+      "source": "live:LIVE070",
+      "target": "theme:public-service-downgrading",
+      "kind": "live-theme"
+    },
+    {
+      "source": "live:LIVE070",
+      "target": "theme:middle-class-descent-and-stratification",
+      "kind": "live-theme"
+    },
+    {
+      "source": "live:LIVE070",
+      "target": "theme:cash-optionality-and-liquidity-anxiety",
+      "kind": "live-theme"
+    },
+    {
+      "source": "live:LIVE071",
+      "target": "episode:EP063",
+      "kind": "live-episode"
+    },
+    {
+      "source": "live:LIVE071",
+      "target": "episode:EP116",
+      "kind": "live-episode"
+    },
+    {
+      "source": "live:LIVE071",
+      "target": "episode:EP165",
+      "kind": "live-episode"
+    },
+    {
+      "source": "live:LIVE071",
+      "target": "episode:EP186",
+      "kind": "live-episode"
+    },
+    {
+      "source": "live:LIVE071",
+      "target": "episode:EP241",
+      "kind": "live-episode"
+    },
+    {
+      "source": "live:LIVE071",
+      "target": "episode:EP252",
+      "kind": "live-episode"
+    },
+    {
+      "source": "live:LIVE071",
+      "target": "concept:long-termism",
+      "kind": "live-concept"
+    },
+    {
+      "source": "live:LIVE071",
+      "target": "concept:wage-demand-loop",
+      "kind": "live-concept"
+    },
+    {
+      "source": "live:LIVE071",
+      "target": "concept:wage-consumption-loop",
+      "kind": "live-concept"
+    },
+    {
+      "source": "live:LIVE071",
+      "target": "concept:rooting-in-place",
+      "kind": "live-concept"
+    },
+    {
+      "source": "live:LIVE071",
+      "target": "concept:pseudo-confidence",
+      "kind": "live-concept"
+    },
+    {
+      "source": "live:LIVE071",
+      "target": "concept:data-fetishism",
+      "kind": "live-concept"
+    },
+    {
+      "source": "live:LIVE071",
+      "target": "model:individuation-three-stage",
+      "kind": "live-model"
+    },
+    {
+      "source": "live:LIVE071",
+      "target": "theme:homeland-and-civic-belonging",
+      "kind": "live-theme"
+    },
+    {
+      "source": "live:LIVE071",
+      "target": "theme:growth-and-family-boundaries",
       "kind": "live-theme"
     },
     {
