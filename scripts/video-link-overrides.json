@@ -1421,5 +1421,15 @@
       "platform": "youtube",
       "url": "https://www.youtube.com/watch?v=qI4GG54GPNU"
     }
+  },
+  "EP257": {
+    "bilibili": {
+      "platform": "bilibili",
+      "url": "https://www.bilibili.com/video/BV1Rx2KzkE9E/"
+    },
+    "youtube": {
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=6GwSXiOHRak"
+    }
   }
 }

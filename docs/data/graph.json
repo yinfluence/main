@@ -2,14 +2,14 @@
   "meta": {
     "title": "颖响力知识图谱",
     "subtitle": "节目、概念、模型、人物、主题之间的可视化连接网络",
-    "nodeCount": 846,
-    "linkCount": 3394,
+    "nodeCount": 848,
+    "linkCount": 3398,
     "typeCounts": {
       "model": 87,
-      "concept": 275,
+      "concept": 276,
       "live": 71,
       "theme": 92,
-      "episode": 256,
+      "episode": 257,
       "person": 65
     }
   },
@@ -279,6 +279,17 @@
       "degree": 27
     },
     {
+      "id": "theme:southeast-asia-fragmentation-and-bloc-competition",
+      "key": "southeast-asia-fragmentation-and-bloc-competition",
+      "label": "东南亚裂变与集团竞争",
+      "fullLabel": "东南亚裂变与集团竞争",
+      "type": "theme",
+      "route": "themes/southeast-asia-fragmentation-and-bloc-competition",
+      "summary": "讨论东南亚如何从缓冲地带变成各方拉扯、重新站队和内部裂变并行发生的高风险区域。",
+      "status": null,
+      "degree": 26
+    },
+    {
       "id": "concept:gray-oil-network",
       "key": "gray-oil-network",
       "label": "灰色石油网络",
@@ -365,17 +376,6 @@
       "summary": "一种猜测是，投资机构能用的手段只剩一个，把内部会议稿放出来敲打一下。",
       "status": "curated",
       "degree": 26
-    },
-    {
-      "id": "theme:southeast-asia-fragmentation-and-bloc-competition",
-      "key": "southeast-asia-fragmentation-and-bloc-competition",
-      "label": "东南亚裂变与集团竞争",
-      "fullLabel": "东南亚裂变与集团竞争",
-      "type": "theme",
-      "route": "themes/southeast-asia-fragmentation-and-bloc-competition",
-      "summary": "讨论东南亚如何从缓冲地带变成各方拉扯、重新站队和内部裂变并行发生的高风险区域。",
-      "status": null,
-      "degree": 25
     },
     {
       "id": "live:LIVE014",
@@ -6197,6 +6197,17 @@
       "degree": 4
     },
     {
+      "id": "episode:EP257",
+      "key": "EP257",
+      "label": "EP257",
+      "fullLabel": "EP257 · 马来西亚政坛巨震！安华还能撑多久？三大国接连爆雷，东南亚火药桶已来！",
+      "type": "episode",
+      "route": "episodes/EP257",
+      "summary": "12 月 21 日，马来西亚副首相扎希宣布巫统和国阵不再支持首相安华，国阵部长集体请辞。六天后国阵奉元首谕令留任，裂痕却没有补上。往外看，印尼副总统吉布兰 11 月辞职，菲律宾副总统莎拉 12 月被弹劾定罪，终身不得担任公职。一个多月里，三个被当成稳定的国家，高层接连翻脸。东南亚政治过去靠关起门分利益，有矛盾也留着面子。现在大选临近，各家都想先把对手清出去，对抗开了头就很难收手。外部的资本和大国再各押一边，政策会越来越说变就变。",
+      "status": "curated",
+      "degree": 4
+    },
+    {
       "id": "concept:token-consumption-loop",
       "key": "token-consumption-loop",
       "label": "Token消耗闭环",
@@ -6989,6 +7000,17 @@
       "degree": 2
     },
     {
+      "id": "concept:surface-chaos-deep-order",
+      "key": "surface-chaos-deep-order",
+      "label": "表面乱局深层秩序",
+      "fullLabel": "表面乱局深层秩序",
+      "type": "concept",
+      "route": "concepts/surface-chaos-deep-order",
+      "summary": "政坛天天吵，吵的是上层谁分得多。立国的底层规则没人碰，碰了的人会被整个体制清出去。",
+      "status": null,
+      "degree": 2
+    },
+    {
       "id": "model:opaque-withdrawal-governance",
       "key": "opaque-withdrawal-governance",
       "label": "不可读退出治理模型",
@@ -7425,6 +7447,17 @@
       "type": "concept",
       "route": "concepts/rooting-in-place",
       "summary": "一个人的根不在祖先生活过的故土，而在对自己好、能真正生活下去的地方。",
+      "status": null,
+      "degree": 2
+    },
+    {
+      "id": "person:ferdinand-marcos-jr",
+      "key": "ferdinand-marcos-jr",
+      "label": "马科斯",
+      "fullLabel": "马科斯",
+      "type": "person",
+      "route": "people/ferdinand-marcos-jr",
+      "summary": "马科斯是菲律宾第 17 任总统，前总统老马科斯之子，2022 年就任。EP149 拿他 2026 年 5 月的台海表态，说明东南亚国家越来越难站在中间。",
       "status": null,
       "degree": 2
     },
@@ -7979,17 +8012,6 @@
       "degree": 1
     },
     {
-      "id": "concept:surface-chaos-deep-order",
-      "key": "surface-chaos-deep-order",
-      "label": "表面乱局深层秩序",
-      "fullLabel": "表面乱局深层秩序",
-      "type": "concept",
-      "route": "concepts/surface-chaos-deep-order",
-      "summary": "政坛天天吵，吵的是上层谁分得多。立国的底层规则没人碰，碰了的人会被整个体制清出去。",
-      "status": null,
-      "degree": 1
-    },
-    {
       "id": "concept:unpriceable-risk",
       "key": "unpriceable-risk",
       "label": "不可定价风险",
@@ -8408,6 +8430,17 @@
       "degree": 1
     },
     {
+      "id": "concept:elite-compromise",
+      "key": "elite-compromise",
+      "label": "精英妥协",
+      "fullLabel": "精英妥协",
+      "type": "concept",
+      "route": "concepts/elite-compromise",
+      "summary": "几派有势力的人关起门分好职位和利益，换来表面的和平。分得拢就稳，分不拢就散。",
+      "status": null,
+      "degree": 1
+    },
+    {
       "id": "concept:tech-for-good-veneer",
       "key": "tech-for-good-veneer",
       "label": "科技向善遮羞布",
@@ -8569,17 +8602,6 @@
       "type": "concept",
       "route": "concepts/liquidity-lockup",
       "summary": "用一点补贴或优惠，把普通家庭随时能用的现金换成房子、长期存单这类一时拿不出来的资产，金融体系再拿这笔被锁住的钱做底子往外放大。",
-      "status": null,
-      "degree": 1
-    },
-    {
-      "id": "person:ferdinand-marcos-jr",
-      "key": "ferdinand-marcos-jr",
-      "label": "马科斯",
-      "fullLabel": "马科斯",
-      "type": "person",
-      "route": "people/ferdinand-marcos-jr",
-      "summary": "马科斯是菲律宾第 17 任总统，前总统老马科斯之子，2022 年就任。EP149 拿他 2026 年 5 月的台海表态，说明东南亚国家越来越难站在中间。",
       "status": null,
       "degree": 1
     },
@@ -18500,6 +18522,26 @@
     {
       "source": "episode:EP256",
       "target": "theme:hidden-costs",
+      "kind": "episode-theme"
+    },
+    {
+      "source": "episode:EP257",
+      "target": "concept:elite-compromise",
+      "kind": "episode-concept"
+    },
+    {
+      "source": "episode:EP257",
+      "target": "concept:surface-chaos-deep-order",
+      "kind": "episode-concept"
+    },
+    {
+      "source": "episode:EP257",
+      "target": "person:ferdinand-marcos-jr",
+      "kind": "episode-person"
+    },
+    {
+      "source": "episode:EP257",
+      "target": "theme:southeast-asia-fragmentation-and-bloc-competition",
       "kind": "episode-theme"
     },
     {
