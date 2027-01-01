@@ -2,14 +2,14 @@
   "meta": {
     "title": "颖响力知识图谱",
     "subtitle": "节目、概念、模型、人物、主题之间的可视化连接网络",
-    "nodeCount": 850,
-    "linkCount": 3435,
+    "nodeCount": 852,
+    "linkCount": 3444,
     "typeCounts": {
       "model": 87,
-      "concept": 276,
+      "concept": 277,
       "live": 73,
       "theme": 92,
-      "episode": 257,
+      "episode": 258,
       "person": 65
     }
   },
@@ -114,6 +114,17 @@
       "degree": 31
     },
     {
+      "id": "theme:great-power-competition-and-strategic-time",
+      "key": "great-power-competition-and-strategic-time",
+      "label": "大国竞争与战略时间",
+      "fullLabel": "大国竞争与战略时间",
+      "type": "theme",
+      "route": "themes/great-power-competition-and-strategic-time",
+      "summary": "大国之间拼武器，也拼谁更能熬、谁先把成本降下来、谁抓住了时间窗口。",
+      "status": null,
+      "degree": 31
+    },
+    {
       "id": "theme:rule-of-law-boundaries-and-social-trust",
       "key": "rule-of-law-boundaries-and-social-trust",
       "label": "法治边界与社会信任",
@@ -167,17 +178,6 @@
       "summary": "空调打不开，扶手箱打不开，导航没了，得把护照行驶证传回国内等对方放行。",
       "status": "curated",
       "degree": 31
-    },
-    {
-      "id": "theme:great-power-competition-and-strategic-time",
-      "key": "great-power-competition-and-strategic-time",
-      "label": "大国竞争与战略时间",
-      "fullLabel": "大国竞争与战略时间",
-      "type": "theme",
-      "route": "themes/great-power-competition-and-strategic-time",
-      "summary": "大国之间拼武器，也拼谁更能熬、谁先把成本降下来、谁抓住了时间窗口。",
-      "status": null,
-      "degree": 30
     },
     {
       "id": "live:LIVE033",
@@ -235,6 +235,17 @@
       "degree": 28
     },
     {
+      "id": "theme:dollar-system-and-gray-trade",
+      "key": "dollar-system-and-gray-trade",
+      "label": "美元体系与灰色贸易",
+      "fullLabel": "美元体系与灰色贸易",
+      "type": "theme",
+      "route": "themes/dollar-system-and-gray-trade",
+      "summary": "讨论石油美元的真实脆弱点，究竟藏在公开统计之外的哪些灰色交易链条里。",
+      "status": null,
+      "degree": 27
+    },
+    {
       "id": "model:narrative-instrumentalization",
       "key": "narrative-instrumentalization",
       "label": "叙事工具化模型",
@@ -242,6 +253,17 @@
       "type": "model",
       "route": "models/narrative-instrumentalization",
       "summary": "叙事工具化模型解释叙事的主要功能从解释现实转向组织情绪和划分阵营。",
+      "status": null,
+      "degree": 27
+    },
+    {
+      "id": "theme:sanctions-and-power-containment",
+      "key": "sanctions-and-power-containment",
+      "label": "制裁、遏制与集团竞争",
+      "fullLabel": "制裁、遏制与集团竞争",
+      "type": "theme",
+      "route": "themes/sanctions-and-power-containment",
+      "summary": "讨论制裁、门罗主义、海峡与联盟如何共同服务于压制对手集团的全球布局。",
       "status": null,
       "degree": 27
     },
@@ -301,28 +323,6 @@
       "degree": 26
     },
     {
-      "id": "theme:dollar-system-and-gray-trade",
-      "key": "dollar-system-and-gray-trade",
-      "label": "美元体系与灰色贸易",
-      "fullLabel": "美元体系与灰色贸易",
-      "type": "theme",
-      "route": "themes/dollar-system-and-gray-trade",
-      "summary": "讨论石油美元的真实脆弱点，究竟藏在公开统计之外的哪些灰色交易链条里。",
-      "status": null,
-      "degree": 26
-    },
-    {
-      "id": "theme:sanctions-and-power-containment",
-      "key": "sanctions-and-power-containment",
-      "label": "制裁、遏制与集团竞争",
-      "fullLabel": "制裁、遏制与集团竞争",
-      "type": "theme",
-      "route": "themes/sanctions-and-power-containment",
-      "summary": "讨论制裁、门罗主义、海峡与联盟如何共同服务于压制对手集团的全球布局。",
-      "status": null,
-      "degree": 26
-    },
-    {
       "id": "episode:EP154",
       "key": "EP154",
       "label": "EP154",
@@ -378,6 +378,17 @@
       "degree": 26
     },
     {
+      "id": "person:donald-trump",
+      "key": "donald-trump",
+      "label": "特朗普",
+      "fullLabel": "特朗普",
+      "type": "person",
+      "route": "people/donald-trump",
+      "summary": "特朗普是美国共和党政治人物，第 45 任和第 47 任美国总统。节目讲美国战略时最常拿他说事：新门罗主义收缩防线，让盟友出钱守墙，再沿巴拿马、委内瑞拉、伊朗一路打灰色贸易。",
+      "status": null,
+      "degree": 25
+    },
+    {
       "id": "live:LIVE014",
       "key": "LIVE014",
       "label": "LIVE014",
@@ -420,17 +431,6 @@
       "summary": "巨额财产来源不明罪的门槛刚从三十万提到三百万，有人还没高兴完。",
       "status": "curated",
       "degree": 25
-    },
-    {
-      "id": "person:donald-trump",
-      "key": "donald-trump",
-      "label": "特朗普",
-      "fullLabel": "特朗普",
-      "type": "person",
-      "route": "people/donald-trump",
-      "summary": "特朗普是美国共和党政治人物，第 45 任和第 47 任美国总统。节目讲美国战略时最常拿他说事：新门罗主义收缩防线，让盟友出钱守墙，再沿巴拿马、委内瑞拉、伊朗一路打灰色贸易。",
-      "status": null,
-      "degree": 24
     },
     {
       "id": "concept:chokepoint-leverage",
@@ -862,6 +862,17 @@
       "degree": 19
     },
     {
+      "id": "model:wall-and-gray-trade-crackdown",
+      "key": "wall-and-gray-trade-crackdown",
+      "label": "建墙与打灰模型",
+      "fullLabel": "建墙与打灰模型",
+      "type": "model",
+      "route": "models/wall-and-gray-trade-crackdown",
+      "summary": "川普这一届对外有两条主线：建墙分清敌我，打击灰色贸易，把交易逼回美元。",
+      "status": null,
+      "degree": 19
+    },
+    {
       "id": "theme:state-business-entanglement",
       "key": "state-business-entanglement",
       "label": "政企嵌入与企业存续",
@@ -1012,17 +1023,6 @@
       "type": "model",
       "route": "models/value-capture",
       "summary": "一条商业链条上，创造了价值和留下了价值是两回事，要看钱最后落在谁手里。",
-      "status": null,
-      "degree": 18
-    },
-    {
-      "id": "model:wall-and-gray-trade-crackdown",
-      "key": "wall-and-gray-trade-crackdown",
-      "label": "建墙与打灰模型",
-      "fullLabel": "建墙与打灰模型",
-      "type": "model",
-      "route": "models/wall-and-gray-trade-crackdown",
-      "summary": "川普这一届对外有两条主线：建墙分清敌我，打击灰色贸易，把交易逼回美元。",
       "status": null,
       "degree": 18
     },
@@ -2270,6 +2270,17 @@
       "degree": 11
     },
     {
+      "id": "model:time-arbitrage-model",
+      "key": "time-arbitrage-model",
+      "label": "时间套利模型",
+      "fullLabel": "时间套利模型",
+      "type": "model",
+      "route": "models/time-arbitrage-model",
+      "summary": "两方比的不只是眼下谁强，还有谁拖得起。能把时间拉长的一方，往往不用抢先出手。",
+      "status": null,
+      "degree": 11
+    },
+    {
       "id": "model:stability-over-growth-trap",
       "key": "stability-over-growth-trap",
       "label": "稳定替代增长陷阱",
@@ -2475,17 +2486,6 @@
       "type": "model",
       "route": "models/regional-denial-model",
       "summary": "把对手长期压在几个区域里，让它在每一块都占不了上风，各块之间也连不起来，长不成能跨区域联动的集团。",
-      "status": null,
-      "degree": 10
-    },
-    {
-      "id": "model:time-arbitrage-model",
-      "key": "time-arbitrage-model",
-      "label": "时间套利模型",
-      "fullLabel": "时间套利模型",
-      "type": "model",
-      "route": "models/time-arbitrage-model",
-      "summary": "两方比的不只是眼下谁强，还有谁拖得起。能把时间拉长的一方，往往不用抢先出手。",
       "status": null,
       "degree": 10
     },
@@ -2882,6 +2882,17 @@
       "type": "model",
       "route": "models/ex-post-accountability-governance",
       "summary": "治理可以事前管住每个人，也可以先给自由、事后让违规者付出扛不起的代价。后一条往往更省钱，也更管用。",
+      "status": null,
+      "degree": 9
+    },
+    {
+      "id": "concept:pragmatic-legitimacy",
+      "key": "pragmatic-legitimacy",
+      "label": "务实合法性",
+      "fullLabel": "务实合法性",
+      "type": "concept",
+      "route": "concepts/pragmatic-legitimacy",
+      "summary": "一个政权让人认，靠的是普通人的日子看得见地变好，收入、住房、护照和安全都算在里面。",
       "status": null,
       "degree": 9
     },
@@ -3293,6 +3304,17 @@
       "degree": 9
     },
     {
+      "id": "episode:EP258",
+      "key": "EP258",
+      "label": "EP258",
+      "fullLabel": "EP258 · 川普对付古巴，一杯长岛冰茶的试探，撩妹第二式与委内瑞拉3.0",
+      "type": "episode",
+      "route": "episodes/EP258",
+      "summary": "12 月 28 日凌晨，美军四架 F-35 朝哈瓦那港的海军造船厂投下 32 枚炸弹，炸完川普就说没打算接着打。这更像一次低成本试探，先动一下手，再看古巴内部有谁肯站出来谈。同一套做法今年用过两轮。在委内瑞拉抓走马杜罗，在伊朗又加上贸易围困和心理施压，古巴算第三版。小布什打下阿富汗和伊拉克，还得花钱替人重建。川普不肯付这笔钱，宁可拖着等。古巴停电缺药，最先松动的可能是内部。老百姓的日子过得下去，外面再怎么压也撬不动。",
+      "status": "curated",
+      "degree": 9
+    },
+    {
       "id": "model:safety-valve-governance",
       "key": "safety-valve-governance",
       "label": "安全阀治理模型",
@@ -3414,17 +3436,6 @@
       "degree": 8
     },
     {
-      "id": "concept:pragmatic-legitimacy",
-      "key": "pragmatic-legitimacy",
-      "label": "务实合法性",
-      "fullLabel": "务实合法性",
-      "type": "concept",
-      "route": "concepts/pragmatic-legitimacy",
-      "summary": "一个政权让人认，靠的是普通人的日子看得见地变好，收入、住房、护照和安全都算在里面。",
-      "status": null,
-      "degree": 8
-    },
-    {
       "id": "model:middle-class-replacement-cycle",
       "key": "middle-class-replacement-cycle",
       "label": "新旧中产置换",
@@ -3454,6 +3465,17 @@
       "type": "concept",
       "route": "concepts/new-media-politician",
       "summary": "靠新媒体直接连接受众、绕过传统组织和选举路径崛起的新型权力人物。",
+      "status": null,
+      "degree": 8
+    },
+    {
+      "id": "model:regime-replacement-playbook",
+      "key": "regime-replacement-playbook",
+      "label": "政权更替剧本",
+      "fullLabel": "政权更替剧本",
+      "type": "model",
+      "route": "models/regime-replacement-playbook",
+      "summary": "不推翻整套政权，只反复换掉最高领导人，直到换上一个肯合作的人。",
       "status": null,
       "degree": 8
     },
@@ -4048,17 +4070,6 @@
       "type": "theme",
       "route": "themes/war-system-and-succession-risk",
       "summary": "俄罗斯打成长期消耗战以后，兵源、动员、前线信息和接班人四件事一起出了问题。",
-      "status": null,
-      "degree": 7
-    },
-    {
-      "id": "model:regime-replacement-playbook",
-      "key": "regime-replacement-playbook",
-      "label": "政权更替剧本",
-      "fullLabel": "政权更替剧本",
-      "type": "model",
-      "route": "models/regime-replacement-playbook",
-      "summary": "不推翻整套政权，只反复换掉最高领导人，直到换上一个肯合作的人。",
       "status": null,
       "degree": 7
     },
@@ -8173,6 +8184,17 @@
       "type": "concept",
       "route": "concepts/proxy-sponsor-shift",
       "summary": "代理人战争中真正出钱撑盘的后台换了人，所有旁观者原本的获利位置和敌我关系随之被迫重写。",
+      "status": null,
+      "degree": 1
+    },
+    {
+      "id": "concept:low-cost-probing",
+      "key": "low-cost-probing",
+      "label": "低成本试探",
+      "fullLabel": "低成本试探",
+      "type": "concept",
+      "route": "concepts/low-cost-probing",
+      "summary": "先用很小的代价动一下手，看对方怎么反应，再决定要不要往前走。",
       "status": null,
       "degree": 1
     },
@@ -18564,6 +18586,51 @@
     {
       "source": "episode:EP257",
       "target": "theme:southeast-asia-fragmentation-and-bloc-competition",
+      "kind": "episode-theme"
+    },
+    {
+      "source": "episode:EP258",
+      "target": "concept:low-cost-probing",
+      "kind": "episode-concept"
+    },
+    {
+      "source": "episode:EP258",
+      "target": "concept:pragmatic-legitimacy",
+      "kind": "episode-concept"
+    },
+    {
+      "source": "episode:EP258",
+      "target": "model:regime-replacement-playbook",
+      "kind": "episode-model"
+    },
+    {
+      "source": "episode:EP258",
+      "target": "model:time-arbitrage-model",
+      "kind": "episode-model"
+    },
+    {
+      "source": "episode:EP258",
+      "target": "model:wall-and-gray-trade-crackdown",
+      "kind": "episode-model"
+    },
+    {
+      "source": "episode:EP258",
+      "target": "person:donald-trump",
+      "kind": "episode-person"
+    },
+    {
+      "source": "episode:EP258",
+      "target": "theme:sanctions-and-power-containment",
+      "kind": "episode-theme"
+    },
+    {
+      "source": "episode:EP258",
+      "target": "theme:great-power-competition-and-strategic-time",
+      "kind": "episode-theme"
+    },
+    {
+      "source": "episode:EP258",
+      "target": "theme:dollar-system-and-gray-trade",
       "kind": "episode-theme"
     },
     {

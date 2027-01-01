@@ -1,0 +1,44 @@
+{
+  "id": "low-cost-probing",
+  "name": "低成本试探",
+  "summary": "先用很小的代价动一下手，看对方怎么反应，再决定要不要往前走。",
+  "definition": "低成本试探指强的一方不急着把事情办完，先做一个花费小、随时能停的动作，把选择推给对方。对方有人松动，就顺势加码。对方没有动静，停下来也不算输。它成立要有两个条件，一是停手不丢面子，二是对方没有能力狠狠还击。缺了哪一个，试探都可能变成真打。",
+  "importance": "它帮人分清一次小规模动手是开战的前奏，还是在收集反应。看目标重不重要、用了多少兵力、打完怎么说，比看口气更准。",
+  "episodes": [
+    {
+      "id": "EP258",
+      "note": "四架飞机炸几座仓库，打完就说没有后续计划，再等古巴内部有谁肯出来谈。"
+    }
+  ],
+  "signals": [
+    "目标挑在边缘，不碰首都要害和最高领导人。",
+    "动手以后马上公开说不打算继续，同时留一句还可能再来。",
+    "停在附近的兵力适合突袭和撤走，撑不起长期占领。"
+  ],
+  "boundaries": [
+    "代价低是对出手的一方说的，挨打的人要承担伤亡、停电和恐慌。",
+    "对方也可能看错，把试探当成开战的信号，然后全力还击。",
+    "事后看着像算好的试探，当时也可能只是没想清楚，要有别的证据才能下结论。"
+  ],
+  "questions": [
+    "如果对方一直没有反应，出手的一方会停下，还是会把代价一次次加上去？",
+    "哪些回应会让试探的人觉得可以继续？"
+  ],
+  "context": "颖响力用它解读 2026 年 12 月美国空袭哈瓦那港。EP136 也提过一种看法，说川普先拿巴拿马运河投石问路，再动委内瑞拉和伊朗，用的是同一路办法。",
+  "relatedConcepts": [
+    "time-asymmetry",
+    "verbal-intervention",
+    "pressure-backfire"
+  ],
+  "relatedModels": [
+    "regime-replacement-playbook",
+    "time-arbitrage-model"
+  ],
+  "relatedThemes": [
+    "sanctions-and-power-containment",
+    "great-power-competition-and-strategic-time"
+  ],
+  "relatedPeople": [
+    "donald-trump"
+  ]
+}
